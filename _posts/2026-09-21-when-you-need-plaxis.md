@@ -8,7 +8,7 @@ related:
 service_page: "/geotechnical-fea/"
 ---
 
-PLAXIS is a geotechnical finite element program that is available in 2D and 3D versions. It models soil as a continuous material with realistic stress-dependent behavior, together with the structures in and on the soil, the groundwater, and the sequence of construction. It is a capable program and I use it regularly. Many problems do not require it, and I tell a client when that is the case, because a full finite element analysis of a problem that does not require one increases the fee for an answer that a simpler method provides.
+PLAXIS is a geotechnical finite element program that is available in 2D and 3D versions. It models soil as a continuous material with realistic stress-dependent behavior, together with the structures in and on the soil, the groundwater, and the sequence of construction. It is a capable program, and I use it regularly in my [geotechnical finite element work](/geotechnical-fea/). Many problems do not require it, and I tell a client when that is the case, because a full finite element analysis of a problem that does not require one increases the fee for an answer that a simpler method provides.
 
 ## Problems that do not need PLAXIS
 
@@ -16,20 +16,19 @@ Engineers have solved most routine geotechnical problems with closed-form method
 
 ## Problems that need PLAXIS
 
-The cost of a PLAXIS analysis is justified when the problem includes interactions that simpler methods cannot represent accurately.
+The cost of a PLAXIS analysis is justified when the problem includes interactions that simpler methods cannot represent accurately. The following kinds of problems meet that condition:
 
-The clearest case is soil-structure interaction. Examples are a deep excavation with bracing or tieback anchors, a tunnel, a complex retaining system, and an integral abutment. In each of these, the soil and the structure apply load to each other, and the result depends on their combined stiffness.
+- Soil-structure interaction occurs in a deep excavation with bracing or tieback anchors, a tunnel, a complex retaining system, and an integral abutment. In each of these, the soil and the structure apply load to each other, and the result depends on their combined stiffness.
+- Some designs are controlled by deformation. Limit-equilibrium analysis provides a factor of safety against failure, but it cannot predict how much the soil or the structure will move. When tolerable settlement or wall deflection controls the design, the engineer uses finite element analysis, because it computes displacements.
+- Staged or time-dependent problems include an embankment built in lifts over soft ground, consolidation settlement that develops over months or years, and loads applied in a sequence that changes the result.
+- A slope with complicated geometry, layered strata, pore pressures, or reinforcement is often beyond what a limit-equilibrium model can represent, and it requires a continuum analysis.
 
-The second case is a design that is controlled by deformation. Limit-equilibrium analysis provides a factor of safety against failure, but it cannot predict how much the soil or the structure will move. When tolerable settlement or wall deflection controls the design, the engineer uses finite element analysis, because it computes displacements.
+## The soil model and its parameters
 
-The third case is a staged or time-dependent problem: an embankment built in lifts over soft ground, consolidation settlement that develops over months or years, or loads applied in a sequence that changes the result. The fourth case is a slope with complicated geometry, layered strata, pore pressures, or reinforcement. These slopes are often beyond what a limit-equilibrium model can represent, and they require a continuum analysis.
-
-## The soil model and its parameters determine the quality of the analysis
-
-A program of this kind produces a result and well-rendered graphics from any set of inputs, including inputs that the soil data do not justify. The quality of the analysis depends on the soil constitutive model and its parameters. A simple Mohr-Coulomb model is adequate for some problems and badly misleading for others, where a Hardening Soil model or another advanced formulation is needed to represent how stiffness changes with stress and strain. The engineering work consists of choosing the model and justifying the parameters, ideally against the actual soil data. PLAXIS then performs the calculation with those inputs.
+A program of this kind produces a result and well-rendered graphics from any set of inputs, including inputs that the soil data do not justify. The quality of the analysis depends on the soil constitutive model and its parameters. A simple Mohr-Coulomb model is adequate for some problems and badly misleading for others, where a Hardening Soil model or another advanced formulation is needed to represent how stiffness changes with stress and strain. The engineering work consists of choosing the model and justifying the parameters, ideally against the actual soil data, before PLAXIS performs the calculation with those inputs.
 
 ## How PLAXIS relates to the other analysis programs
 
 PLAXIS is a general-purpose geotechnical finite element program. [CANDE](/articles/what-is-cande/) is a specialized finite element program for buried structures. The two programs are based on the same physics, and they almost never apply to the same problem. Part of scoping a job is determining which program the problem requires. PLAXIS also complements the geotechnical work described in my earlier articles. I might model [improved ground](/articles/ground-improvement/) directly to predict its settlement, or run a continuum analysis to corroborate a [laterally loaded shaft](/articles/laterally-loaded-piles/) result in unusual soil.
 
-If someone has told you that your project needs finite element geotechnical analysis, I recommend confirming that the project requires it. Some projects do require it, and for those projects the analysis is the right use of the budget. On other projects a design chart and a few hours of hand calculation are sufficient, and I tell the client when that is the case. Both kinds of work are part of my [geotechnical finite element services](/geotechnical-fea/).
+If someone has told you that your project needs finite element geotechnical analysis, I recommend confirming that the project requires it. Some projects do require it, and for those projects the analysis is the right use of the budget. On other projects a design chart and a few hours of hand calculation are sufficient.

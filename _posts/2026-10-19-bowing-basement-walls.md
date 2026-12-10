@@ -8,13 +8,13 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-Older houses and small apartment buildings in the Dayton, Springfield, and Columbus areas, where I make site visits, often have basement walls built of hollow concrete block. When one of those walls begins to lean or bow inward, a home inspector notices it, a buyer or an agent reads the word "bowing" in the report, and somebody calls a structural engineer, often with a purchase deadline approaching. This article explains what is happening in that wall and what the realistic options are.
+Older houses and small apartment buildings in the Dayton, Springfield, and Columbus areas, where I make site visits, often have basement walls built of hollow concrete block. When one of those walls begins to lean or bow inward, a home inspector notices it, a buyer or an agent reads the word "bowing" in the report, and somebody calls a structural engineer, often with a purchase deadline approaching.
 
-## How the wall resists soil pressure
+## Resistance of the wall to soil pressure
 
 A basement wall is a vertical slab with soil pressing against one face. It is supported at the top by the floor framing that bears on it and at the bottom by the footing and the floor slab, and the soil pressure bends it between those supports the way a floor joist bends under the weight placed on it. Where the floor joists run parallel to the wall, the top of the wall may have little support unless blocking ties it to several joists.
 
-A hollow block wall resists that bending poorly. The mortar joints have very little tensile strength, and many older walls have little or no reinforcing steel in the block cells. When the bending exceeds what the wall can resist, it cracks on the inside face, where the tension is greatest, and the wall begins to move inward at that crack.
+A hollow block wall resists that bending poorly. The mortar joints have little tensile strength, and many older walls have little or no reinforcing steel in the block cells. When the bending exceeds what the wall can resist, it cracks on the inside face, where the tension is greatest, and the wall begins to move inward at that crack.
 
 ## What the cracks indicate
 
@@ -32,7 +32,7 @@ I measure how far the wall has moved and record the measurements. I set a string
 
 I also examine the framing at the top of the wall: whether the floor framing still bears fully on the sill plate, whether the sill plate is anchored to the wall, and whether the top of the wall has pulled away from the framing. A wall that has separated from the floor framing at the top has lost one of its two supports, so I can no longer analyze it as a wall supported at both the top and the bottom.
 
-## Why the soil pushes harder now
+## Causes of increased soil pressure
 
 The wall was presumably adequate for many decades, so some condition around it has changed. The usual cause is water in the soil behind the wall. Saturated soil pushes harder than dry soil, and clay soil that absorbs water can swell and push harder still. Water reaches the soil behind the wall from clogged gutters, downspouts that discharge at the foundation, buried downspout lines that have broken or filled with debris, and grading that slopes toward the house.
 
@@ -44,7 +44,7 @@ Whatever structural repair is selected, it does not address the cause if water c
 
 ## Repair options in general terms
 
-There are a few general types of repair. The appropriate type depends on how far the wall has moved, whether it is still moving, whether it is bending or sliding, and the access available.
+The appropriate repair depends on how far the wall has moved, whether it is still moving, whether it is bending or sliding, and the access available.
 
 Steel bracing against the inside face spans from the basement floor to the floor framing above. It requires sound connections at both ends, and the engineer has to check the floor framing for the force the brace delivers to it.
 
@@ -62,8 +62,8 @@ A home inspection establishes that a wall is bowed. It cannot establish whether 
 
 Evidence on site helps to establish whether the wall is still moving: weathered or sharp crack edges, patching that has cracked again, and debris collected inside the crack. When the evidence is not conclusive, I recommend monitoring the wall. Crack gauges or marked measurement points, read through a wet season, show whether the movement is continuing.
 
-## What to send me
+## Information to send
 
-If an inspection report mentions a bowing basement wall, send me the report, photographs of the inside face showing the whole wall as well as the cracks, photographs of the outside along the same wall showing the gutters, downspouts, and grading, and the approximate age of the building. That material often shows whether a site visit is necessary at all.
+If an inspection report mentions a bowing basement wall, send me the report, photographs of the inside face showing the whole wall as well as the cracks, photographs of the outside along the same wall showing the gutters, downspouts, and grading, and the approximate age of the building. That material often shows whether a site visit is necessary.
 
-Where a visit is necessary, the visit and a written findings letter are the kind of [bounded engagement](/articles/small-projects/) I set up the practice to take, and they follow the approach to [assessing an existing structure](/articles/condition-assessment/) described earlier in this series. My [condition assessment page](/condition-assessment/) describes the scope and what to expect.
+Where a visit is necessary, the visit and a written findings letter are the kind of [bounded engagement](/articles/small-projects/) I set up the practice to take, and they follow the approach to [assessing an existing structure](/articles/condition-assessment/) described earlier in this series. The scope of that engagement is described on my [condition assessment page](/condition-assessment/).

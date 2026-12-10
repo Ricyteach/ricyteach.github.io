@@ -8,7 +8,7 @@ related:
 service_page: "/structural-engineering/"
 ---
 
-The most common mistake I see engineers make with cold-formed steel is designing it as a small hot-rolled section, with the same design practice and the same code assumptions applied to thinner metal. That approach produces design errors, and those errors are often unconservative. Cold-formed steel is a separate discipline with its own specification, and several of the differences produce an incorrect design when the engineer applies hot-rolled practice.
+The most common mistake I see engineers make with cold-formed steel is designing it as a small hot-rolled section, with the same design practice and the same code assumptions applied to thinner metal. That approach produces design errors, and those errors are often unconservative. Cold-formed steel is a separate discipline with its own specification.
 
 ## A different specification with different premises
 
@@ -16,9 +16,9 @@ Hot-rolled steel is designed to AISC 360. The current edition is the 2022 editio
 
 ## The behaviors without a hot-rolled counterpart
 
-The following behaviors have no real counterpart in routine hot-rolled work.
+Several behaviors of cold-formed members have no real counterpart in routine hot-rolled work.
 
-Local buckling is the normal case in cold-formed design. The thin flat elements buckle early, so post-buckling behavior governs the capacity. The engineer accounts for it either by reducing the section to effective widths or, in the Direct Strength Method, by an elastic buckling analysis. I wrote separately about the third buckling mode, [distortional buckling](/articles/distortional-buckling-dsm/), which hot-rolled training does not cover.
+Local buckling is the normal case in cold-formed design. The thin flat elements buckle early, so post-buckling behavior governs the capacity. The engineer accounts for it either by reducing the section to effective widths or, in the Direct Strength Method, by an elastic buckling analysis. I wrote separately about [distortional buckling](/articles/distortional-buckling-dsm/), a buckling mode that hot-rolled training does not cover.
 
 Web crippling is a limit state that the engineer has to check. A concentrated load or a reaction at a support can crush the thin web locally. AISC 360 also requires a web crippling check for a hot-rolled beam at concentrated loads and reactions, but the webs of rolled shapes are thick enough that the check seldom governs. In cold-formed members the check frequently governs at bearing points and load points.
 
@@ -32,6 +32,6 @@ The edition of AISI S100 that governs a project can change how the engineer is r
 
 ## An example from my own work
 
-I built a hat-section calculator that runs the AISI checks across a range of dimensions and loads, so that the local and distortional limit states are evaluated by calculation every time instead of being estimated by inspection. Cold-formed sections are given lips and intermediate stiffeners specifically to resist the buckling modes described above, and I built the calculator to evaluate those modes directly.
+As part of my [structural engineering services](/structural-engineering/), I built a hat-section calculator for cold-formed steel design that runs the AISI checks across a range of dimensions and loads, so that the local and distortional limit states are evaluated by calculation every time instead of being estimated by inspection. Cold-formed sections are given lips and intermediate stiffeners to resist the buckling modes described above, and I built the calculator to evaluate those modes directly.
 
-If you have cold-formed work, particularly in racking, framing, or any thin-gauge structure, I recommend hiring an engineer who designs it as cold-formed steel under AISI S100. I do that work as part of my [structural engineering services](/structural-engineering/).
+If you have cold-formed work, particularly in racking, framing, or any thin-gauge structure, I recommend hiring an engineer who designs it as cold-formed steel under AISI S100.

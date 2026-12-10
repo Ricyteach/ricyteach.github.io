@@ -8,7 +8,7 @@ related:
 service_page: "/structural-engineering/"
 ---
 
-[Distortional Buckling and the Direct Strength Method](/articles/distortional-buckling-dsm/) described the three ways a cold-formed steel member buckles, which are local, distortional, and global, and mentioned the finite strip analysis that supplies the elastic buckling loads for the Direct Strength Method. This article covers that analysis and the plot it produces, called the signature curve.
+A finite strip analysis supplies the elastic buckling loads for the Direct Strength Method, and its result for a cross-section is a plot called the signature curve. The article [Distortional Buckling and the Direct Strength Method](/articles/distortional-buckling-dsm/) described the three ways a cold-formed steel member buckles, which are local, distortional, and global.
 
 ## What the finite strip method computes
 
@@ -16,7 +16,7 @@ The finite strip method divides the cross-section into narrow strips that run th
 
 The engineer applies a reference stress distribution to the section: uniform compression for a column, or a linear distribution from compression to tension for a beam in bending. For one half-wavelength, the analysis solves for the factor by which that reference stress must be multiplied to cause elastic buckling, and for the shape of the buckled section at that load. Repeating the solution across a range of half-wavelengths produces the signature curve.
 
-The program I use is a finite strip elastic buckling solver that is a validated port of the Constrained and Unconstrained Finite Strip Method (CUFSM) program, the standard program for this analysis. It writes files that the original CUFSM program can open for plotting.
+For cold-formed steel design in my [structural engineering services](/structural-engineering/), I use a finite strip elastic buckling solver that is a validated port of the Constrained and Unconstrained Finite Strip Method (CUFSM) program, the standard program for this analysis. It writes files that the original CUFSM program can open for plotting.
 
 ## Reading the curve
 
@@ -32,7 +32,7 @@ Some curves do not have three distinct regions. A channel without lips has no di
 
 ## What changes the curve
 
-The lip is the clearest example of a feature that changes the curve. Without a lip, the free edge of a flange is unsupported, and the flange buckles locally at a low stress. A lip stiffens that edge and raises the local minimum. A lip that is too short provides little restraint against rotation of the flange, and the distortional minimum stays low. Lengthening the lip raises the distortional minimum until the lip becomes a slender plate that buckles locally.
+The lip of a lipped channel changes both the local minimum and the distortional minimum. Without a lip, the free edge of a flange is unsupported, and the flange buckles locally at a low stress. A lip stiffens that edge and raises the local minimum. A lip that is too short provides little restraint against rotation of the flange, and the distortional minimum stays low. Lengthening the lip raises the distortional minimum until the lip becomes a slender plate that buckles locally.
 
 Intermediate stiffeners, the small folds rolled into a wide web or flange, divide a wide plate into narrower ones. Local buckling of a plate depends on the ratio of its width to its thickness, so narrower plates buckle locally at a higher stress. A stiffener can also introduce a distortional mode in which the stiffener moves out of plane with the plate around it.
 
@@ -48,4 +48,4 @@ The analysis is also based on a perfectly straight member, elastic material, the
 
 ## Directing the analysis
 
-The solver computes the curve, and I choose the reference stress for each load case, choose the half-wavelengths at which each critical load is read, confirm from the mode shape that each minimum is the mode it appears to be, and use the results in the strength check. I review every result and remain professionally responsible for the design. Cold-formed steel design of this kind is part of my [structural engineering services](/structural-engineering/).
+The solver computes the curve, and I choose the reference stress for each load case, choose the half-wavelengths at which each critical load is read, confirm from the mode shape that each minimum is the mode it appears to be, and use the results in the strength check. I review every result and remain professionally responsible for the design.

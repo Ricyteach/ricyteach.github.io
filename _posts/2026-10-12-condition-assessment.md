@@ -10,7 +10,7 @@ service_page: "/condition-assessment/"
 
 Before I can analyze an existing structure, I have to determine what is actually there, because no analysis model of it exists. The drawings may not exist, and where they do exist they describe what somebody intended in 1974, which may differ from what was built and from the condition of the structure today.
 
-The analysis is therefore the second part of the work, after I have characterized the structure. If I characterize the structure incorrectly, the results of the analysis do not apply to the actual structure.
+The analysis therefore follows the characterization of the structure. If I characterize the structure incorrectly, the results of the analysis do not apply to the actual structure.
 
 ## The analysis depends on the site visit
 
@@ -20,7 +20,7 @@ Then I trace the load path from the area of concern down to the ground. The caus
 
 ## Distinguishing active distress from old or cosmetic damage
 
-A large fraction of what worries people is cosmetic, or is the record of movement that finished long ago and is now stable. Some of it shows that a structure is supporting more load than it should. Distinguishing between these cases is most of the value of the engagement. I collect the evidence for that distinction on site, because it cannot be derived afterward.
+Much of the distress that clients ask me to evaluate is cosmetic, or is the record of movement that finished long ago and is now stable. Some of it shows that a structure is supporting more load than it should. Distinguishing between these cases provides most of the value of the engagement. I collect the evidence for that distinction on site, because it cannot be derived afterward.
 
 On site I record the following:
 
@@ -54,6 +54,6 @@ For that reason the report has to contain the description of the structure, the 
 
 ## The engagement is often small
 
-Most condition assessments have a limited, defined scope, which is the kind of engagement I [built the practice to take](/articles/small-projects/). The work consists of a site visit, measurements, an analysis of the specific question, and a written opinion. Frequently the conclusion is that the condition is not structural. That conclusion has value to the client, because it resolves the uncertainty and usually avoids a repair that was not needed.
+Most of my condition assessments have a limited, defined scope, which is the kind of engagement I [built the practice to take](/articles/small-projects/). The work consists of a site visit, measurements, an analysis of the specific question, and a written opinion. Frequently the conclusion is that the condition is not structural. That conclusion has value to the client, because it resolves the uncertainty and usually avoids a repair that was not needed.
 
 If something in an existing building looks wrong, or an inspector has recommended evaluation by a structural engineer, my [condition assessment page](/condition-assessment/) describes the scope and what to send me.

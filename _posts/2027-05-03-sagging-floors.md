@@ -24,17 +24,17 @@ I also measure the joists and beams that are visible from the basement or crawls
 
 ## The common causes
 
-**Undersized or overspanned joists.** Many older houses were framed with joists that would not meet a current span table, and some were built with joists spanning farther than the lumber could support without excessive deflection. They have usually been sagging for many decades.
+Many older houses were framed with joists that would not meet a current span table, and some were built with joists spanning farther than the lumber could support without excessive deflection. Undersized or overspanned joists of this kind have usually been sagging for many decades.
 
-**Joists notched or cut for plumbing.** A drain line, a heating duct, or a vent often runs across the joists, and an installer who cuts a deep notch in the bottom edge of a joist, or cuts through it entirely, removes much of its strength.
+Joists are sometimes notched or cut for plumbing. A drain line, a heating duct, or a vent often runs across the joists, and an installer who cuts a deep notch in the bottom edge of a joist, or cuts through it entirely, removes much of its strength.
 
-**A removed or relocated post.** Basement posts are sometimes removed or moved to open the space. The beam above then spans farther than it was built to span, and it sags.
+Basement posts are sometimes removed or moved to open the space. The beam above then spans farther than it was built to span, and it sags.
 
-**A beam with a failed splice.** Built-up wood beams in older houses are made of several boards nailed together, with the joints between boards staggered. If the joints line up, or fall in the middle of a span between posts, the beam is weak at that point and can bend sharply there.
+A beam can also sag at a failed splice. Built-up wood beams in older houses are made of several boards nailed together, with the joints between boards staggered. If the joints line up, or fall in the middle of a span between posts, the beam is weak at that point and can bend sharply there.
 
-**Settlement of an interior pier.** Interior posts often stand on a small footing, a stack of masonry, or simply the basement floor slab. If that support settles, the post drops and the floor above it drops with it. Damp soil, a footing that was never built, and a slab that was never designed for the load are common reasons.
+An interior pier can also settle. Interior posts often stand on a small footing, a stack of masonry, or directly on the basement floor slab. If that support settles, the post drops and the floor above it drops with it. Damp soil, a footing that was never built, and a slab that was never designed for the load are common reasons.
 
-**Long-term creep.** Wood under constant load continues to deflect slowly for years, and more so when it is damp. Old floors that sag evenly, with framing that otherwise meets its loads, have often crept.
+Wood under constant load continues to deflect slowly for years, and more so when it is damp. This long-term deflection is called creep. Old floors that sag evenly, with framing that otherwise meets its loads, have often crept.
 
 Damaged wood is a further cause. Decay or insect damage at a sill plate or joist end allows the floor to drop at its edge.
 
@@ -46,18 +46,18 @@ Raising a floor all the way to level is often unnecessary. Wood that has crept f
 
 ## Repair the cause first
 
-Most repairs fall into a few general types, and the cause determines the choice.
+The measurements and the examination of the framing identify the cause, and the cause determines the repair.
 
-**Sistering** fastens a new joist alongside an undersized, notched, or damaged joist, over its full length where possible, and in most designs the new member reaches its own bearing at each end.
+Sistering fastens a new joist alongside an undersized, notched, or damaged joist, over its full length where possible, and in most designs the new member reaches its own bearing at each end.
 
-**A new beam and posts with footings** shortens the span of overspanned joists or replaces a beam that cannot be repaired. The posts need footings, which often do not exist yet, so the work frequently includes cutting the basement slab and placing a new footing under each post. The same considerations apply when a bearing wall is replaced with a beam, as the article [Removing a Wall](/articles/removing-a-wall/) describes.
+A new beam on posts with footings shortens the span of overspanned joists or replaces a beam that cannot be repaired. The posts need footings, which often do not exist yet, so the work frequently includes cutting the basement slab and placing a new footing under each post. The same considerations apply when a bearing wall is replaced with a beam, as the article [Removing a Wall](/articles/removing-a-wall/) describes.
 
-**Foundation repair** addresses a settled pier or a settled exterior wall, and where settlement is the suspected cause, a geotechnical investigation may be the next step.
+Foundation repair addresses a settled pier or a settled exterior wall, and where settlement is the suspected cause, a geotechnical investigation may be the next step.
 
-**Restoring a removed post or repairing a splice** returns the beam to the support arrangement it was built for.
+Restoring a removed post or repairing a splice returns the beam to the support arrangement it was built for.
 
 A jack post added under a sagging floor supports the floor at that point but does not correct the cause of the sag. Unless the post bears on an adequate footing, and the cause of the sag is understood, the floor continues to move. An adjustable steel jack post left as a permanent support also has to be a type the building department accepts for that use.
 
 ## What to send me
 
-Send photographs of the sloping floor, wide views of the room, and the framing below it, including any posts, beams, or cut joists. Include the approximate age of the house, any remodeling you know about, any inspection report, and any slope measurements you have taken, with their locations. The scope and the limits of a visual evaluation are described on my [condition assessment page](/condition-assessment/).
+The scope and the limits of a visual evaluation are described on my [condition assessment page](/condition-assessment/). Send photographs of the sloping floor, wide views of the room, and the framing below it, including any posts, beams, or cut joists. Include the approximate age of the house, any remodeling you know about, any inspection report, and any slope measurements you have taken, with their locations.

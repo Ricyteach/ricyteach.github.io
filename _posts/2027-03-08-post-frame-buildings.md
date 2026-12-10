@@ -8,7 +8,7 @@ related:
 service_page: "/structural-engineering/"
 ---
 
-Pole barns, post frame garages, and post frame houses, often called barndominiums, are common across Ohio, and I prepare drawings for them for contractors and owners. They are economical because they use few, widely spaced members and a thin steel skin. The structural system works differently from the system in a conventionally framed house. Those differences are the reason for many of a building department's requirements and for many of the problems in post frame designs that were not engineered.
+Pole barns, post frame garages, and post frame houses, often called barndominiums, are common across Ohio, and I prepare the structural drawings for these buildings for contractors and owners as part of my [structural engineering services](/structural-engineering/). They are economical because they use few, widely spaced members and a thin steel skin. The structural system works differently from the system in a conventionally framed house. Those differences are the reason for many of a building department's requirements and for many of the problems in post frame designs that were not engineered.
 
 ## How a post frame building is assembled
 
@@ -16,7 +16,7 @@ The primary members are posts, either solid timber or columns laminated from sev
 
 Purlins span across the trusses and support the roof panels, and girts span horizontally across the posts and support the wall panels. The panels are usually corrugated steel, screwed to the purlins and girts.
 
-## How it resists wind
+## Wind resistance and the roof diaphragm
 
 Wind on a long side wall applies pressure to the panels. The panels span between girts, the girts span between posts, and each post acts as a vertical beam with a support at the ground and a second support at the eave.
 
@@ -24,27 +24,27 @@ The roof provides the support at the eave. A steel roof skin screwed to the purl
 
 Without the diaphragm, each post would resist the wind alone as a cantilever from the ground, which requires much larger posts and deeper embedment. When the diaphragm is effective, part of the load at the eave goes to the end walls. The engineering practices for post frame construction published by the American Society of Agricultural and Biological Engineers describe how to calculate the distribution of load between the posts and the diaphragm.
 
-## Why the embedded post is a lateral design problem
+## Lateral resistance of the embedded post
 
 An embedded post delivers the weight of the roof to a concrete footing pad at the bottom of the hole, and bearing on that pad is a straightforward calculation. Wind uplift is resisted by concrete collars or blocks fastened near the bottom of the post, which engage the weight of the soil above them.
 
 The post also resists the wind force that reaches its base by bearing sideways against the soil along its embedded length, and the embedment needed for that resistance usually determines the depth of the hole. That is the same problem that my article on [how a pile resists lateral load](/articles/laterally-loaded-piles/) describes for sign and pole foundations, applied to a short, stiff post. A concrete floor slab cast against the posts can provide restraint at grade, and the engineer has to state on the drawings whether the design relies on that restraint. Most brackets transfer little bending moment to the pier, so a post on a bracket depends on the diaphragm for nearly all of its lateral support.
 
-## Where designs that were not engineered are deficient
+## Common deficiencies in designs that were not engineered
 
-In designs that were not engineered, the diaphragm is the part that is most often deficient, because it does not look like a structural element. Its strength and stiffness depend on the panels, the fastener type, and the fastener spacing, and a builder can change any of them without knowing that the change affects the structure.
+In designs that were not engineered, the diaphragm is often deficient, because it does not look like a structural element. Its strength and stiffness depend on the panels, the fastener type, and the fastener spacing, and a builder can change any of them without knowing that the change affects the structure.
 
 Common problems are a roof fastener pattern too sparse to develop diaphragm action, large overhead doors that remove most of an end wall to which the diaphragm delivers its load, and a building so long that the diaphragm deflects too much to support the middle posts. Open sides change the wind loads themselves. A machine shed open along one wall can be classified as a partially enclosed, partially open, or open building under the wind provisions of ASCE 7, the loading standard adopted by most building codes. The pressures differ from those on an enclosed building, as my article on [wind loads on open structures](/articles/wind-open-structures/) explains.
 
 Snow load is the other common source of error. Snow drifts against a taller adjacent roof and slides off steel roofs onto lower roofs, and both effects add load to purlins and trusses that were sized for a uniform depth of snow.
 
-## What changes when it becomes a residence
+## Post frame buildings used as residences
 
 Building codes place agricultural buildings in a low risk category, because few people occupy them, and that category permits lower design wind and snow loads. Some states, Ohio among them, exempt many agricultural buildings from the building code, and a residence does not qualify for that exemption. When a post frame building is used as a house, the engineer designs it to the requirements for a house. The design wind and snow loads increase, and the building department reviews the building as a residence.
 
 Drywall ceilings and walls crack under deflections that steel panels tolerate, so the engineer designs the posts, trusses, and diaphragm to stricter deflection limits. Ceilings, insulation, hung equipment, and a loft add load to the trusses and posts. A house also needs frost-protected foundations, moisture control under a steel roof, and the fire, egress, and energy provisions of any dwelling, which are matters for the designer of the house and the building department.
 
-## What a building department typically wants
+## Documents for a permit submission
 
 A permit submission for an engineered post frame building commonly includes the following documents:
 
@@ -57,6 +57,6 @@ A permit submission for an engineered post frame building commonly includes the 
 
 Exposure category describes how open the surrounding terrain is to the wind, and risk category classifies the building by the hazard its failure would pose to people.
 
-## What to send me
+## Information to send
 
-Send the building dimensions, eave height, roof pitch, door and window sizes and locations, the intended use, the county, and any soil information. For a residence, include the floor plan. The design of the framing and foundations is part of my [structural engineering services](/structural-engineering/), and I can visit sites in the Dayton, Springfield, and Columbus areas.
+Send the building dimensions, eave height, roof pitch, door and window sizes and locations, the intended use, the county, and any soil information. For a residence, include the floor plan. I can visit sites in the Dayton, Springfield, and Columbus areas.

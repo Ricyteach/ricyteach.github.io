@@ -22,19 +22,19 @@ That makes it a version of the problem described in [When the Software Has No Sc
 
 ## What the work consists of
 
-Bulk layer reassignment is the first task. A received drawing may put existing and new construction on the same layers, or use a layer scheme that differs from the standard the rest of the set follows. A script can select every object that meets a set of criteria and move it to the correct layer quickly, and the same work done by hand is slow and prone to error. The reassignment also establishes the lineweight hierarchy, in which existing work plots lighter than new work, so that a reader of the sheet can tell the two apart.
+One task is bulk layer reassignment. A received drawing may put existing and new construction on the same layers, or use a layer scheme that differs from the standard the rest of the set follows. A script can select every object that meets a set of criteria and move it to the correct layer quickly, and the same work done by hand is slow and prone to error. The reassignment also establishes the lineweight hierarchy, in which existing work plots lighter than new work, so that a reader of the sheet can tell the two apart.
 
-Annotation is the second task. Multileaders are callouts with a leader line that points to an element. The script places each multileader with its text and leader endpoints specified, using the drawing's own multileader style so that the new callouts match the annotation already on the sheet. Hatching a wall or a slab in section is the same kind of task.
+The script also adds annotation. Multileaders are callouts with a leader line that points to an element. The script places each multileader with its text and leader endpoints specified, using the drawing's own multileader style so that the new callouts match the annotation already on the sheet. Hatching a wall or a slab in section is the same kind of task.
 
-Correcting table grid visibility is a smaller task. As Drawings Written in Python described, a table can contain all of its data and show none of its grid lines, because the table style controls the visibility of the lines separately from the content. Correcting it means changing the style, or the overrides on the table itself, inside the drawing.
+Some received tables need their grid visibility corrected. As Drawings Written in Python described, a table can contain all of its data and show none of its grid lines, because the table style controls the visibility of the lines separately from the content. Correcting it means changing the style, or the overrides on the table itself, inside the drawing.
 
-Plotting is the last step. The script plots each layout to a Portable Document Format (PDF) file with the plot style and scale that make the lineweights appear as intended.
+After the edits, the script plots each layout to a Portable Document Format (PDF) file with the plot style and scale that make the lineweights appear as intended.
 
 ## I never modify the original file in place
 
 For every drawing I receive from someone else, I leave the original file unchanged. In each session the script works on a copy, and I save the result under a new file name.
 
-I follow this rule for three reasons. First, the file as received is the record of what the other party sent, and it has to remain available exactly as it arrived. Second, a scripted edit that stops partway through, because of a dialog box, a crash, or an error in the script, leaves a partly edited drawing, and I must not confuse that drawing with the original. Third, keeping both files makes a comparison possible. I can set the plot of the edited drawing beside the plot of the original and account for every difference between them.
+The file as received is the record of what the other party sent, and it has to remain available as it arrived. A scripted edit can also stop partway through, because of a dialog box, a crash, or an error in the script. The result is a partly edited drawing, and I must not confuse that drawing with the original. Keeping both files also makes a comparison possible. I can set the plot of the edited drawing beside the plot of the original and account for every difference between them.
 
 ## Checking an edit
 
@@ -44,4 +44,4 @@ My check therefore covers more than the objects I meant to change. I compare the
 
 ## Responsibility for the result
 
-The script operates AutoCAD under my direction. I decide which changes to make, review every result on the plotted sheet, and remain professionally responsible for the drawings I issue. Where the drawings are signed by another licensed professional, I identify my changes and take responsibility only for the work I perform. If you have drawings from another designer that need to be revised, annotated, reorganized, or plotted as part of an engineering scope, that work is part of my [structural engineering services](/structural-engineering/).
+I revise, annotate, reorganize, and plot drawings from another designer when that work is part of a [structural engineering](/structural-engineering/) scope. The script operates AutoCAD under my direction. I decide which changes to make, review every result on the plotted sheet, and remain professionally responsible for the drawings I issue. Where the drawings are signed by another licensed professional, I identify my changes and take responsibility only for the work I perform.

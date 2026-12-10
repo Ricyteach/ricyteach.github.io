@@ -28,15 +28,15 @@ These cracks tend to be narrow, roughly uniform in width, and located where the 
 
 ## Patterns that indicate movement
 
-**Stair-step cracks** follow the mortar joints diagonally up or down across a wall. A stair-step crack that runs from the corner of an opening, or slopes down toward a building corner, often indicates that one part of the foundation has settled relative to another.
+Stair-step cracks follow the mortar joints diagonally up or down across a wall. A stair-step crack that runs from the corner of an opening, or slopes down toward a building corner, often indicates that one part of the foundation has settled relative to another.
 
-**Tapered cracks** are wider at the top than at the bottom, or the reverse. The taper indicates rotation, which is usually associated with settlement or heave at one end of a wall segment.
+Tapered cracks are wider at the top than at the bottom, or the reverse. The taper indicates rotation, which is usually associated with settlement or heave at one end of a wall segment.
 
-**Cracks through the units** break the brick or block itself instead of following the mortar. Mortar is normally the weaker material, so a crack that cuts straight through a column of bricks, one above another, suggests either a large force or a long, continuous restraint, and I examine it more closely than a crack in mortar alone. It can also mean the mortar is harder than the brick, which happens when old, soft brick is repointed with modern cement mortar.
+Cracks through the units break the brick or block itself instead of following the mortar. Mortar is normally the weaker material, so a crack that cuts straight through a column of bricks, one above another, suggests either a large force or a long, continuous restraint, and I examine it more closely than a crack in mortar alone. It can also mean the mortar is harder than the brick, which happens when old, soft brick is repointed with modern cement mortar.
 
-**Horizontal cracks in basement walls** are a separate case. In a block foundation wall, a horizontal crack near the middle of the wall height usually indicates bending under the soil pressure behind it, which I described in the article [Bowing Basement Walls: Causes, Measurement, and Repair](/articles/bowing-basement-walls/).
+Horizontal cracks in basement walls are a separate case. In a block foundation wall, a horizontal crack near the middle of the wall height usually indicates bending under the soil pressure behind it, which I described in the article [Bowing Basement Walls: Causes, Measurement, and Repair](/articles/bowing-basement-walls/).
 
-**Offset across a crack** is often more informative than width. If the masonry on one side of the crack has shifted in or out relative to the other side, or slid along the crack, the movement was larger than the opening alone suggests. I record both the width and the offset.
+Offset across a crack is often more informative than width. If the masonry on one side of the crack has shifted in or out relative to the other side, or slid along the crack, the movement was larger than the opening alone suggests. I record both the width and the offset.
 
 ## Old movement or active movement
 
@@ -50,9 +50,9 @@ When the evidence is not conclusive, one visit cannot establish whether the crac
 
 I ask for photographs first, because they often show whether a visit is needed. A photograph cannot show the depth of a crack, the condition of the footing below it, whether the brick is veneer or bearing wall, or whether the crack is moving. When the question depends on those conditions, I state that answering it requires a site visit.
 
-## The most common recommendation
+## Managing water around the foundation
 
-The most common recommendation in reports on cracked masonry concerns water. Downspouts that discharge against the foundation, gutters that overflow, and grading that slopes toward the house all wet the soil under the footings, and changes in the moisture of clay soil, from wetting or from drying, cause much foundation movement. Repointing open mortar joints and sealing cracks keeps water out of the wall itself, and the mason should use mortar that is no harder than the original brick. Structural repairs are sometimes necessary, but in my experience old houses with cracked masonry are frequently stable once the water is managed and the cracks are closed.
+The recommendation I make most often on cracked masonry concerns water. Downspouts that discharge against the foundation, gutters that overflow, and grading that slopes toward the house all wet the soil under the footings, and changes in the moisture of clay soil, from wetting or from drying, cause much foundation movement. Repointing open mortar joints and sealing cracks keeps water out of the wall itself, and the mason should use mortar that is no harder than the original brick. Structural repairs are sometimes necessary, but in my experience old houses with cracked masonry are frequently stable once the water is managed and the cracks are closed.
 
 ## For sellers and buyers
 

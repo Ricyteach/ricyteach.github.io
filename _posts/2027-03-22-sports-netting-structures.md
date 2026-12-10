@@ -8,9 +8,7 @@ related:
 service_page: "/shop-drawing-review/"
 ---
 
-Barrier netting behind a baseball backstop, along a golf range, or at the end of a soccer field keeps balls inside the facility. Structurally, it is a row of tall poles with a light net hung between them. Nearly all of the load is wind on the net, plus the tension the net applies to the poles.
-
-I have reviewed several sets of pole and drilled pier drawings for a netting fabricator. This article describes how these structures are designed and what I check when I review the drawings.
+Barrier netting behind a baseball backstop, along a golf range, or at the end of a soccer field keeps balls inside the facility. Structurally, it is a row of tall poles with a light net hung between them. Nearly all of the load is wind on the net, plus the tension the net applies to the poles. I have reviewed several sets of pole and drilled pier drawings for a netting fabricator.
 
 ## Each pole is a cantilever
 
@@ -47,7 +45,7 @@ Netting poles are usually founded on drilled piers, which are cylinders of reinf
 My review of a fabricator's drawings follows the order described in my article on [what a shop drawing review checks](/articles/shop-drawing-review/), beginning with the loads. For netting, I check the following items:
 
 - The edition of ASCE 7 and the wind speed and exposure for the site.
-- The solidity used for the net, and whether it matches the net actually specified.
+- The solidity used for the net, and whether it matches the specified net.
 - Whether a windscreen, banner, or similar attachment is allowed, and whether the design includes it.
 - The net tension at end and corner poles, and how it is resisted.
 - The net raised and lowered conditions, and which one the design relies on.

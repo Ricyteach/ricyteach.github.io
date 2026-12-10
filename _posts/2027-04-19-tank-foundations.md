@@ -8,7 +8,7 @@ related:
 service_page: "/structural-engineering/"
 ---
 
-Water storage tanks, irrigation tanks, and process tanks appear to be simple foundation problems, since most of the load is the weight of the contents. Because that load is large and acts over a large area, a tank foundation differs from a building foundation in several ways.
+For a water storage tank, an irrigation tank, or a process tank, most of the load on the foundation is the weight of the contents. That load is large and acts over a large area, and the design of a tank foundation differs from the design of a building foundation as a result.
 
 ## The contents govern
 
@@ -48,10 +48,10 @@ The empty tank governs wind. An empty tank weighs only its wall, roof, and floor
 
 Treating the contents as absent when they would help follows the minimum dead load logic described in [Defining Load Cases and Load Combinations Before the Analysis](/articles/load-combinations/): a load that resists failure is included in the check at its smallest credible value. For tank contents, the smallest credible value is zero, because the tank may be empty.
 
-## Who designs what
+## Division of design responsibility
 
-The tank supplier designs the tank. A separate engineer often designs the foundation and needs the supplier's reactions: the weight of the tank wall and roof per foot of perimeter, the operating weight, the base shear and overturning moment for wind and earthquake, and the anchor forces and layout if anchors are required. Both should agree on the anchor layout before the contractor places the slab.
+The tank supplier designs the tank. A separate engineer often designs the foundation and needs the supplier's reactions: the weight of the tank wall and roof per foot of perimeter, the operating weight, the base shear and overturning moment for wind and earthquake, and the anchor forces and layout if anchors are required. The tank supplier and the foundation engineer should agree on the anchor layout before the contractor places the slab.
 
-## What to send me
+## Information to send
 
-Send the tank supplier's drawings and reaction data, the diameter and height, the contents and their density, the site location, a site plan, and the geotechnical report if one exists. I can then tell you which foundation type is suitable for the site and what soil information is still needed. I have designed a concrete slab for a water tank and analyzed an underground tank, and tank foundations are part of my [structural engineering services](/structural-engineering/).
+Through my [structural engineering services](/structural-engineering/), I have designed a concrete slab for a water tank and analyzed an underground tank. For a tank foundation, send the tank supplier's drawings and reaction data, the diameter and height, the contents and their density, the site location, a site plan, and the geotechnical report if one exists. I can then tell you which foundation type is suitable for the site and what soil information is still needed.

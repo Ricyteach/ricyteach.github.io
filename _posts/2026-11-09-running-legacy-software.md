@@ -12,13 +12,13 @@ The earlier articles in this series about [SAP2000](/articles/sap2000-ai-tool/) 
 
 ## Why these programs cannot be scripted
 
-Most of the standard software in structural and geotechnical engineering was written for one person at one keyboard who analyzes one model at a time. That was a reasonable design, and for decades it was all that users needed. As a result, these programs have no application programming interface, no scripting language, and no command line option that instructs the program to solve a file and then exit.
+Most of the standard software in structural and geotechnical engineering was written for one person at one keyboard who analyzes one model at a time. As a result, these programs have no application programming interface, no scripting language, and no command line option that instructs the program to solve a file and then exit.
 
 A few of the large commercial packages do offer a programming interface, and when one exists I use it. Most of the programs I run do not have one. For those programs, automation means operating the program through its user interface as a person would, and that introduces problems that are unrelated to engineering.
 
 ## The specific obstacles
 
-Some of these obstacles are unusual, and none of them is documented in any place where a user would expect to find it.
+Some of these obstacles are unusual, and none of them is documented where a user would expect to find it.
 
 One analysis program I use does not exit when it finishes. It completes the run, writes its output, and remains open. A simple loop that starts the program and waits for it to exit completes exactly one file and then waits indefinitely. An engineer who does not know this sees the automation work on a single test case and then stop responding the first time it is given a batch of files.
 
@@ -32,14 +32,14 @@ Reading the output is a further difficulty. Several of these programs write a st
 
 For each program, the working automation is a short list of plain facts: how to launch the program without a window covering the screen, how to confirm that the run has finished, which dialogs appear and how to answer them, how to close the program so that the next run starts from a known state, and where in the printed report each number is located.
 
-Each of these details is programming work, and each must be correct. A run that fails partway without an error message and leaves an old output file on disk causes the automation to read the results of an earlier run as though they belonged to the current input file. I check for that failure more carefully than for any other. For at least one case in every batch, I verify every value the automation extracts against what the program displays on screen. I do not accept numbers that no person read directly until that comparison has been made.
+Each of these details must be correct. A run that fails partway without an error message and leaves an old output file on disk causes the automation to read the results of an earlier run as though they belonged to the current input file. I check for that failure more carefully than for any other. For at least one case in every batch, I verify every value the automation extracts against what the program displays on screen. I do not accept numbers that no person read directly until that comparison has been made.
 
 ## The benefit of the automation
 
 The automation allows an engineer to investigate questions that take too much time to investigate by operating the program by hand. When running a model takes ten minutes of the engineer's attention, the engineer runs the model once, with the best estimate of the inputs, and designs to that result. When running a model takes only unattended computer time overnight, the engineer can run fifty models and learn how sensitive the result is to the assumption that was least certain.
 
-With that information the engineer knows how much margin the design has, which is more useful than knowing only that the design works and is more difficult to obtain. A parametric study that would have taken a week of operating the program by hand becomes a batch that I start and leave to run unattended.
+With that information the engineer knows how much margin the design has, which is more useful than knowing only that the design works and is more difficult to obtain. Automation of this kind is a large part of my [analysis automation practice](/sap2000-ai-automation/): a parametric study that would have taken a week of operating the program by hand becomes a batch that I start and leave to run unattended.
 
-The automation can still fail in one specific way. Automation that operates a user interface depends on that interface remaining unchanged, so a vendor update can break it, and every one of these automations has broken at least once. Rebuilding an automation after an update takes a few hours, and I accept that cost because the only alternative is to operate the program by hand for every run.
+Automation that operates a user interface depends on that interface remaining unchanged, so a vendor update can break it, and every one of these automations has broken at least once. Rebuilding an automation after an update takes a few hours, and I accept that cost because the only alternative is to operate the program by hand for every run.
 
-If your work involves running the same analysis many times with different input values, the automation I describe here is intended for that situation, and it is a large part of my [analysis automation practice](/sap2000-ai-automation/).
+If your work involves running the same analysis many times with different input values, the automation is intended for that situation.

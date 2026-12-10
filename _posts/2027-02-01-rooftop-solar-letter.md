@@ -8,11 +8,16 @@ related:
 service_page: "/solar-racking/"
 ---
 
-A residential solar permit application usually needs a structural letter, which is a stamped letter report from a licensed engineer stating that the existing roof framing can support the array and that the attachments can resist the wind. This article describes what I check for the letter, the information I need to write it, and what a letter based on photographs can establish.
+A residential solar permit application usually needs a structural letter, which is a stamped letter report from a licensed engineer stating that the existing roof framing can support the array and that the attachments can resist the wind. I write these letters as part of my [solar racking engineering](/solar-racking/), which also includes ballasted rooftop, carport, and ground-mount systems.
 
 ## What the letter addresses
 
-The letter addresses four structural questions about one roof: whether the existing rafters or trusses can support the added weight of the array, whether each attachment can resist the wind uplift on its share of the array, whether the attachment spacing accounts for the higher wind pressure near roof edges and corners, and how snow on and around the panels affects each of those.
+The letter addresses the following structural questions about one roof:
+
+- Whether the existing rafters or trusses can support the added weight of the array.
+- Whether each attachment can resist the wind uplift on its share of the array.
+- Whether the attachment spacing accounts for the higher wind pressure near roof edges and corners.
+- How snow on and around the panels affects each of those checks.
 
 The building code adopted by the jurisdiction determines the edition of ASCE 7, the loading standard published by the American Society of Civil Engineers, and the site address determines the wind speed, the ground snow load, and the exposure. I then combine those loads as described in the article [Defining Load Cases and Load Combinations Before the Analysis](/articles/load-combinations/): a downward combination with the full weight of the array and the snow for the rafters, and an uplift combination with the weight reduced for the attachments.
 
@@ -26,7 +31,7 @@ A truss is designed by its manufacturer as a system for specific loads, and its 
 
 The array is fastened to the roof at discrete points, usually with a mount screwed through the roofing into a rafter or truss chord. Each attachment resists the wind uplift on its tributary area of the array.
 
-Two capacities limit each attachment. The first is the tested capacity of the mounting product, which is published by its manufacturer. The second is the withdrawal capacity of the screw in the wood, which depends on the screw diameter, the length of thread embedded in the framing, and the density of the wood species. I calculate it under the National Design Specification for Wood Construction or, for proprietary screws, take it from the manufacturer's evaluation report. A screw that misses the rafter and penetrates only the roof sheathing has a small fraction of the assumed capacity, so I require in the letter that the installer locate the framing at each attachment. The rail manufacturer's span tables also limit the attachment spacing.
+Each attachment is limited by the tested capacity of the mounting product, which is published by its manufacturer, and by the withdrawal capacity of the screw in the wood. The withdrawal capacity depends on the screw diameter, the length of thread embedded in the framing, and the density of the wood species. I calculate the withdrawal capacity under the National Design Specification for Wood Construction or, for proprietary screws, take it from the manufacturer's evaluation report. A screw that misses the rafter and penetrates only the roof sheathing has a small fraction of the assumed capacity, so I require in the letter that the installer locate the framing at each attachment. The rail manufacturer's span tables also limit the attachment spacing.
 
 ## Attachment spacing varies by roof zone
 
@@ -38,7 +43,7 @@ A single attachment spacing is therefore not adequate for the whole roof. Attach
 
 Panels collect snow and transfer that load to the rafters through the attachments. Snow also slides off panel glass and can pile at the eave or on a lower roof. In the downward check on the rafters I include the snow load that the code specifies for the roof along with the array weight, and I check the attachments for the force along the slope of the roof as well as perpendicular to it.
 
-## What to send
+## Information to send
 
 With the following information I can write the letter without sending a list of questions first:
 
@@ -52,10 +57,10 @@ With the following information I can write the letter without sending a list of 
 
 Photographs of the attic framing provide most of the information that a written description omits. They show the actual member sizes, which in older houses are often larger than modern lumber of the same nominal size, the real spacing, braces, prior alterations, and any water staining, cracking, or sagging.
 
-## What a letter from photographs cannot establish
+## Limits of a letter based on photographs
 
 A letter based on photographs addresses only the framing shown in those photographs. I have not seen the roof in person, so I state my assumptions in the letter: the wood species and grade, the condition of members not shown, and that the photographs represent every roof plane that receives panels. Decay behind insulation and damage hidden by finishes do not appear in a photograph, and a vaulted ceiling with no attic access needs another way to confirm the framing, such as existing drawings or an opening in the ceiling.
 
 In the letter I also direct the installer to stop work and report conditions that differ from those described, such as framing at a different spacing, a decayed rafter, or a screw that cannot reach solid wood.
 
-The letter covers the structural framing and the attachments. The condition of the roofing, the waterproofing of each penetration, the electrical design, and fire code access pathways are outside its scope. Residential letters are one part of my [solar racking engineering](/solar-racking/), alongside ballasted rooftop, carport, and ground-mount systems.
+The letter covers the structural framing and the attachments. The condition of the roofing, the waterproofing of each penetration, the electrical design, and fire code access pathways are outside its scope.

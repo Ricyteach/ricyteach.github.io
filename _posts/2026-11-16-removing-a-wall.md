@@ -24,7 +24,7 @@ There are exceptions in both directions. A wall can be bearing even where the jo
 
 A bearing wall collects load along its length and delivers it continuously to whatever is below. A beam that replaces the wall collects the same load and delivers all of it at its two ends, through posts, as concentrated loads.
 
-Those concentrated loads have to reach the ground. Each post must bear on something capable of supporting it at every level below: a post or a solid block of framing within the floor below, and then a beam, a wall, or a footing in the basement or crawlspace. A post that ends on a subfloor, or on a basement floor slab of ordinary thickness, is a common error. A floor slab is generally not designed as a footing, and a new footing below the post is frequently part of the work. For this reason, the removal of a wall sometimes requires foundation work.
+Those concentrated loads have to reach the ground. Each post must bear on something capable of supporting it at every level below: a post or a solid block of framing within the floor below, and then a beam, a wall, or a footing in the basement or crawlspace. It is an error to end a post on a subfloor or on a basement floor slab of ordinary thickness. A floor slab is generally not designed as a footing, and a new footing below the post is frequently part of the work.
 
 ## Choosing the beam
 
@@ -42,14 +42,12 @@ Before the wall is removed, the contractor has to support the structure above te
 
 ## Other conditions that complicate the work
 
-Plumbing vents, drain lines, ductwork, and wiring often run inside the wall and have to be rerouted. Where the ceiling joists also tie the bottoms of the rafters together, which is common when the ridge is a nonstructural board, the beam and its connections have to keep that tie intact or the roof can spread. A wall can also be part of the bracing that resists wind. A wall in a house with more than one floor above it may be supporting several levels of load. Prior remodeling may have already removed a member that was supporting load. Each of these conditions adds to the scope of the work, and I account for each one in the design.
+Plumbing vents, drain lines, ductwork, and wiring often run inside the wall and have to be rerouted. Where the ceiling joists also tie the bottoms of the rafters together, which is common when the ridge is a nonstructural board, the beam and its connections have to keep that tie intact or the roof can spread. A wall can also be part of the bracing that resists wind. A wall in a house with more than one floor above it may be supporting several levels of load. Prior remodeling may have already removed a member that was supporting load. When the wall is in an older house with existing problems, the work becomes a [condition assessment](/articles/condition-assessment/) as well. Each of these conditions adds to the scope of the work, and I account for each one in the design.
 
 ## What the building department requires
 
-Most building departments require a permit for removing a bearing wall, and many ask for the beam, post, and footing to be designed by a licensed engineer or justified by a published span table. What I provide depends on the jurisdiction and the contractor. It is typically a stamped letter with a sketch showing the beam size and material, the post size, the connections, and the footing. The contractor builds from that letter, and the inspector checks the completed work against it.
+Most building departments require a permit for removing a bearing wall, and many ask for the beam, post, and footing to be designed by a licensed engineer or justified by a published span table. What I provide under my [structural engineering services](/structural-engineering/) depends on the jurisdiction and the contractor. It is typically a stamped letter with a sketch showing the beam size and material, the post size, the connections, and the footing. The contractor builds from that letter, and the inspector checks the completed work against it.
 
-## What to send me
+## Information to send
 
-Send photographs of the wall from both sides, of the framing above it from the attic or an opening in the ceiling, and of whatever is below it in the basement or crawlspace. Include the length of the opening you want, the direction the joists run, the number of floors above, and the approximate age of the house. With that information, I can usually tell you whether the wall is bearing and what the scope of the engineering will be.
-
-Removing a wall is one of the clearest examples of the [small projects with a limited scope](/articles/small-projects/) that I take, and when the wall is in an older house with existing problems, the work becomes a [condition assessment](/articles/condition-assessment/) as well. The beam and post design itself is part of my [structural engineering services](/structural-engineering/).
+The removal of a wall is one of the [small projects with a limited scope](/articles/small-projects/) that I take. To start, send photographs of the wall from both sides, of the framing above it from the attic or an opening in the ceiling, and of whatever is below it in the basement or crawlspace. Include the length of the opening you want, the direction the joists run, the number of floors above, and the approximate age of the house. With that information, I can usually tell you whether the wall is bearing and what the scope of the engineering will be.

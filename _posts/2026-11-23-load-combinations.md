@@ -8,17 +8,17 @@ related:
 service_page: "/structural-engineering/"
 ---
 
-The decisions that most often determine whether a structural analysis is correct are the decisions about which load cases exist and how they are combined. The engineer makes those decisions before the model runs, and they usually receive less attention than the modeling decisions about geometry, connections, element types, and soil springs.
+Whether a structural analysis is correct depends on which load cases exist and how they are combined. The engineer makes those decisions before the model runs, and they are separate from the modeling decisions about geometry, connections, element types, and soil springs.
 
 A structural model computes member forces from the loads that the engineer applies. If the engineer applies the wrong set of loads, every result is wrong, and the program cannot detect the error because it has no information about which loads should have been applied.
 
 ## Strength design and allowable stress design use different combinations
 
-The first decision is to establish which design method governs the project.
+Before selecting any combination, the engineer establishes which design method governs the project.
 
 Strength design, also called load and resistance factor design, multiplies each load by a factor that reflects how much that load might exceed its nominal value, and compares the result to a reduced member capacity. Allowable stress design combines the loads at or near their nominal values and compares the result to a capacity divided by a safety factor. The two methods use different combinations and different factors, and they produce different governing cases.
 
-If an engineer mixes the two methods, the results are incorrect even though their magnitudes may appear reasonable. A foundation designed with strength level loads against an allowable bearing pressure is oversized by roughly the load factor. A member checked with service loads against a factored capacity is unconservative by the same amount. Most projects have a structural design that uses one method and a geotechnical report that is written for the other, and both mistakes are easy to make on such a project.
+If an engineer mixes the two methods, the results are incorrect even though their magnitudes may appear reasonable. A foundation designed with strength level loads against an allowable bearing pressure is oversized by roughly the load factor. A member checked with service loads against a factored capacity is unconservative by the same amount. Both mistakes are easy to make on a project where the structural design uses one method and the geotechnical report is written for the other.
 
 ## Dead load is favorable in some combinations and unfavorable in others
 
@@ -34,7 +34,7 @@ The same reasoning applies to lateral earth pressure and to groundwater. Soil th
 
 Wind loading in current practice is a set of cases that covers the directions from which the wind can blow, combined with an internal pressure that can act in either direction.
 
-For an enclosed building, the engineer applies the internal pressure as a positive case and a negative case, and combines both with every wind direction. The governing case for a roof member under net uplift is generally wind in one direction combined with internal pressure that pushes outward. If the engineer omits one of the two internal pressure cases, the output gives no indication of the omission, and the result is unconservative for the members that the omitted case governs.
+For an enclosed building, the engineer applies the internal pressure as a positive case and a negative case, and combines both with every wind direction. The governing case for a roof member under net uplift is generally wind in one direction combined with internal pressure that pushes outward. If the engineer omits one of the two internal pressure cases, the result is unconservative for the members that the omitted case governs.
 
 Directionality adds more cases. A rectangular structure has wind cases for each principal direction. For many structures the code also requires combinations with wind acting simultaneously along both axes at reduced magnitudes, which represents oblique wind. Open structures, a category that includes carports, canopies, and freestanding racking, use an entirely different set of pressure coefficients from enclosed buildings. An engineer who applies enclosed building coefficients to an open structure calculates incorrect loads, and the loads are too low for some members.
 
@@ -46,10 +46,10 @@ The balanced snow case is simple to apply and rarely governs the design. Drifted
 
 The seismic load in a combination has a horizontal part and a vertical part. The horizontal part is the horizontal force from the analysis multiplied by a redundancy factor. The redundancy factor is 1.0 or 1.3, depending on the Seismic Design Category and on whether the loss of a single element of the lateral system would reduce the story strength by more than one third or create an extreme torsional irregularity. The vertical part is proportional to the design acceleration and the dead load, and the engineer applies it both upward and downward. An engineer who uses the horizontal force from the analysis output without the redundancy factor understates the horizontal part, and an engineer who omits the vertical part understates the total.
 
-Separately, the code requires certain elements to be designed for an overstrength level force that is larger than the ordinary seismic force, because those elements are intended to remain elastic while the ductile elements yield. Collectors, some connections, and anchorage to concrete are frequently in that category. Using the ordinary seismic load where the overstrength load is required is a code compliance failure. The analysis output does not identify this error.
+Separately, the code requires certain elements to be designed for an overstrength level force that is larger than the ordinary seismic force, because those elements are intended to remain elastic while the ductile elements yield. Collectors, some connections, and anchorage to concrete are frequently in that category. Using the ordinary seismic load where the overstrength load is required is a code compliance failure.
 
 ## Why these errors are not found in review
 
 Every error described above produces a complete, internally consistent set of results. The model converges and produces plots and member check ratios that look correct. No part of the output states that the combination set was missing a case.
 
-For that reason I treat the list of load combinations as a separate deliverable. I write it out explicitly and review it before I run the model. The first principles approach that I described in my earlier article on [locating the neutral axis](/articles/where-is-the-neutral-axis/) applies here as well: I establish exactly what I am asking the analysis to compute, and why, before I run it. I follow that practice on every project under my [structural engineering services](/structural-engineering/).
+For that reason I treat the list of load combinations as a separate deliverable on every project under my [structural engineering services](/structural-engineering/). I apply the first principles approach that I described in my earlier article on [locating the neutral axis](/articles/where-is-the-neutral-axis/): I write out each combination explicitly, establish what I am asking the analysis to compute and why, and review the list before I run the model.

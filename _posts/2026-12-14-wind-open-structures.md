@@ -1,7 +1,7 @@
 ---
 layout: article
 title: "Wind Loads on Open Structures"
-description: "Carports, canopies, sports netting, signs, and ground-mount racking are designed under wind provisions that most engineers use rarely. This article explains how the loading standard classifies an open structure and why uplift usually governs its design."
+description: "Carports, canopies, sports netting, signs, and ground-mount racking are designed under different wind provisions from those for enclosed buildings. This article explains how the loading standard classifies an open structure and why uplift usually governs its design."
 related:
   - "load-combinations"
   - "laterally-loaded-piles"
@@ -10,9 +10,9 @@ service_page: "/solar-racking/"
 
 A carport consists of a roof on posts, and a shade canopy consists of a fabric panel on a frame. A sports netting system is a row of tall poles with a net between them, and a ground-mount solar array is a tilted plane of panels on a rack with open air above, below, and around it. Wind passes through, under, or around each of these structures, and wind is usually the load that governs its design.
 
-The wind provisions most structural engineers use every day are written for enclosed buildings, which have walls, a roof, and a volume of air inside. Open structures are covered by different provisions in the same standard. An engineer who applies the enclosed building provisions to an open structure calculates incorrect wind loads.
+An enclosed building has walls, a roof, and a volume of air inside, and the wind provisions for enclosed buildings are written for that condition. Open structures are covered by different provisions in the same standard.
 
-## The first step is to classify the structure
+## Classification of the structure
 
 The loading standard adopted by most building codes in the United States is ASCE 7, published by the American Society of Civil Engineers. The edition that applies to a project is the one adopted by the jurisdiction where the structure is built, and jurisdictions adopt new editions at different times. The wind procedures have changed between editions, including new provisions for solar arrays, so I establish the governing edition first.
 
@@ -26,7 +26,7 @@ Applying enclosed building coefficients to an open structure produces incorrect 
 
 On an enclosed building, the engineer computes the external pressure on the outer face of a wall or roof and the internal pressure on the inner face, and then combines them.
 
-A canopy roof or a sign panel has two outside faces. Wind passes over and under a canopy at once, and the net pressure on the roof can act downward or upward depending on the wind direction, the roof slope, and what is beneath the roof. The coefficients for open structures are net coefficients that already include both faces. Adding an internal pressure to them, out of habit from enclosed buildings, applies a load that the standard does not require.
+A canopy roof or a sign panel has two outside faces. Wind passes over and under a canopy at once, and the net pressure on the roof can act downward or upward depending on the wind direction, the roof slope, and what is beneath the roof. The coefficients for open structures are net coefficients that already include both faces. Adding an internal pressure to them applies a load that the standard does not require.
 
 The standard also distinguishes between clear flow under a free roof and obstructed flow, where stored material or other objects block the space beneath the roof. A canopy over an empty slab and the same canopy over stacked material are therefore designed for different wind loads.
 
@@ -44,10 +44,10 @@ The engineer has to determine the solidity used in a calculation from the actual
 
 ## Uplift usually governs light structures
 
-A carport or a solar rack weighs very little compared with the wind force on it. When the net wind force acts upward, the self weight is the only gravity load counteracting it, and the load combinations in the standard count that weight at a reduced value for this check, as described in [Defining Load Cases and Load Combinations Before the Analysis](/articles/load-combinations/). On light open structures, the uplift combination with minimum dead load usually governs the design of the connections, the anchorage, and the foundation.
+A carport or a solar rack weighs little compared with the wind force on it. When the net wind force acts upward, the self weight is the only gravity load counteracting it, and the load combinations in the standard count that weight at a reduced value for this check, as described in [Defining Load Cases and Load Combinations Before the Analysis](/articles/load-combinations/). On light open structures, the uplift combination with minimum dead load usually governs the design of the connections, the anchorage, and the foundation.
 
 The foundation for an open structure is usually a pier or an embedded post with a small vertical load and a large overturning moment from wind. This is the lateral load condition described in my article on [laterally loaded piles](/articles/laterally-loaded-piles/). The depth of the pier is usually determined by the lateral resistance of the soil, by the allowable deflection at the top of the pier, and by the uplift that the pier has to resist.
 
 ## What this means for a fabricator or an installer
 
-If you sell or install carports, canopies, netting, signs, or ground-mount racking, the wind calculation for your product should state which category of structure it assumes, which edition of the standard it follows, which flow condition and solidity it uses, and which load combination governs each element. I check those items first in any review of an open structure. Wind on open structures is part of my [solar racking engineering](/solar-racking/), which covers carports and ground-mount systems as well as rooftop arrays.
+If you sell or install carports, canopies, netting, signs, or [ground-mount racking](/solar-racking/), the wind calculation for your product should state which category of structure it assumes, which edition of the standard it follows, which flow condition and solidity it uses, and which load combination governs each element. I check those items first in any review of an open structure.

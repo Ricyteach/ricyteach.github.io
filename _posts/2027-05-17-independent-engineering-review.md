@@ -8,7 +8,7 @@ related:
 service_page: "/structural-engineering/"
 ---
 
-Two kinds of engagement are often described with the same words. Both involve a second engineer reading a design prepared by someone else, and both end in a written report. The two engagements address different questions for different clients, so the scope of an engagement has to match the question the client needs answered.
+A peer review and an independent engineering review both involve a second engineer reading a design prepared by someone else, and both end in a written report. The two engagements address different questions for different clients, so the scope of an engagement has to match the question the client needs answered.
 
 ## The question a peer review addresses
 
@@ -22,7 +22,7 @@ The deliverable is a review report listing comments, most of which are questions
 
 An independent engineering review is commissioned by a lender, an investor, or sometimes an insurer, before that party commits money to a project. It is common in solar projects and in other projects financed by loans that are repaid from the revenue the project produces. The party commissioning the review is deciding whether to finance the project, and it wants to know whether the project as designed presents acceptable technical risk.
 
-That question is broader than code compliance, and in some places the review is less detailed than a peer review. The reviewer examines whether the design basis fits the site: whether the wind speed, snow load, and seismic parameters are correct for the location, whether the geotechnical investigation supports the foundation design, and whether field testing, such as pile load tests, confirms the assumed capacities. The reviewer also examines whether the manufacturer's calculations cover the configuration actually being built. A racking manufacturer's standard calculations often cover a range of tilt angles, spans, and heights, and a project can fall outside that range. Finally, the reviewer looks for conditions that could cause failures or performance problems over the life of the project, such as corrosion of steel embedded in aggressive soil, frost heave of shallow posts, or a foundation design that relies on soil properties that were never measured.
+That question is broader than code compliance, and in some places the review is less detailed than a peer review. The reviewer examines whether the design basis fits the site: whether the wind speed, snow load, and seismic parameters are correct for the location, whether the geotechnical investigation supports the foundation design, and whether field testing, such as pile load tests, confirms the assumed capacities. The reviewer also examines whether the manufacturer's calculations cover the configuration being built. A racking manufacturer's standard calculations often cover a range of tilt angles, spans, and heights, and a project can fall outside that range. The reviewer then looks for conditions that could cause failures or performance problems over the life of the project, such as corrosion of steel embedded in aggressive soil, frost heave of shallow posts, or a foundation design that relies on soil properties that were never measured.
 
 The deliverable is a report addressed to the financing party. It documents what was reviewed, the findings, the items requiring resolution before financing or construction proceeds, and a professional opinion on the system as designed. The reviewer writes it for a reader who may not be an engineer and who needs to understand which findings affect the investment.
 
@@ -30,7 +30,7 @@ A structural independent engineering review is usually one part of a larger revi
 
 ## Independence
 
-Both engagements require that the reviewer had no part in the design. Beyond that requirement, the two engagements have different independence requirements, which are described below.
+Both engagements require that the reviewer had no part in the design. Beyond that requirement, the two engagements differ.
 
 A peer reviewer may be hired by the engineer of record, and that arrangement is common and acceptable. Where a building department requires the review, the building department may set who retains the reviewer. The reviewer's obligation is to answer the technical question, and the review is collaborative in the sense that the goal is a correct design both engineers agree on.
 
@@ -48,6 +48,6 @@ Both engagements depend on a complete [calculation package](/articles/calculatio
 
 ## Setting the scope
 
-The most useful step at the start of either engagement is to write down the question being answered and who will rely on the answer. That statement determines the depth of the review, the form of the report, and the independence the reviewer has to demonstrate.
+At the start of either engagement, the client and the reviewer should write down the question being answered and who will rely on the answer. That statement determines the depth of the review, the form of the report, and the independence the reviewer has to demonstrate.
 
-I perform peer reviews and independent engineering reviews of structural designs and solar racking systems. If you need one, send the drawings, the calculations, the geotechnical report, and a short description of who is asking for the review and why. Both engagements are part of my [structural engineering services](/structural-engineering/).
+I perform peer reviews and independent engineering reviews of structural designs and solar racking systems as part of my [structural engineering services](/structural-engineering/). If you need one, send the drawings, the calculations, the geotechnical report, and a short description of who is asking for the review and why.
