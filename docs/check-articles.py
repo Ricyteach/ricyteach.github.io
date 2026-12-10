@@ -57,6 +57,23 @@ PROHIBITED_SUBSTRINGS = [
     "growth engine",
     "workhorse",
     "bottleneck",
+    # Figures and closing-line phrases found by the December 2026 audit.
+    # See docs/writing-guide.md.
+    "only as good as",
+    "the hard part",
+    "the easy part",
+    "the whole point",
+    "the whole job",
+    "a story for another",
+    "along for the ride",
+    "worth its cost",
+    # Roadmap sentences. See "Roadmap sentences" in docs/writing-guide.md.
+    "this article describes",
+    "this article explains",
+    "this article covers",
+    "this section describes",
+    "this section explains",
+    "a few general types",
 ]
 
 # Large language models reach for the same small set of words and shapes. These
@@ -112,6 +129,18 @@ REVIEW_WORDS = [
     "foundation of", "cement", "amplify", "amplifies", "core", "key to",
     "pillar", "pillars", "seismic shift", "fault line", "groundwork",
     "scaffold", "scaffolding",
+    # Often used to set up a contrast reframe. Reported for review because
+    # it also has ordinary uses. See docs/writing-guide.md.
+    "rather than",
+    # Filler intensifiers, literal in some uses. See docs/writing-guide.md.
+    "exactly", "actually", "deliberately", "very", "really", "genuinely",
+    "truly", "simply", "quietly",
+    # Counting before a list and lists written as prose.
+    "for (two|three|four|five) reasons",
+    "(the|my) (first|second|third|fourth) (question|reason|part|step|point)",
+    # Claims about what unnamed people think.
+    "(than|what) (most )?people (expect|think|assume)",
+    "people (underestimate|believe|assume)",
     # Deliberately absent: anchor, bridge, and framework. All three are
     # literal on this site often enough that flagging them produced nothing
     # but noise, twenty six times for anchor alone in one article.
@@ -267,6 +296,18 @@ def main():
                 page = link.strip("/").split("#")[0]
                 if page and not os.path.exists(os.path.join(page, "index.html")):
                     findings.append(f"{path}: link {link} has no matching page")
+
+        # See "Headings that begin with What, Why, How" in docs/writing-guide.md.
+        wh = re.findall(r"^## (What|Why|How|When|Where|Which|Who|Whether)\b", body, re.M)
+        if len(wh) > 2:
+            findings.append(
+                f"{path}: {len(wh)} headings begin with a question word, limit is two"
+            )
+
+        # See "Bold lead-in labels" in docs/writing-guide.md.
+        lead_ins = re.findall(r"^(?:[-*] )?\*\*", body, re.M)
+        if len(lead_ins) > 2:
+            notes.append(f"{path}: {len(lead_ins)} paragraphs or bullets begin with bold text")
 
         service_page = fields.get("service_page", "")
         if service_page in SERVICE_PAGES and service_page not in body:

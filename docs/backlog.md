@@ -8,6 +8,12 @@ Status values: **Ready** (decided, can be done now), **Waiting** (decided, depen
 
 ## Open items
 
+### Reference the writing guide in CLAUDE.md
+
+Status: Ready (owner edit)
+
+`docs/writing-guide.md` records the writing problems that the December 2026 audit found in every article, and `docs/article-manifest.md` now points to it. `CLAUDE.md` should also direct every session to read the guide before writing or editing an article, for example by adding this sentence to the Language rules section: "Read `docs/writing-guide.md` before writing or editing any article. It covers closing-line sentences, contrast reframes, personification, fragments and the other problems that the checker cannot catch." The session that wrote the guide was not permitted to edit `CLAUDE.md`.
+
 ### Delete stale branches on GitHub
 
 Status: Ready (owner approval required before deleting)
