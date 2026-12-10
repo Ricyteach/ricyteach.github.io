@@ -1,51 +1,51 @@
 ---
 layout: article
-title: "Piles Get Weaker When You Put Them Close Together"
-description: "A pile in a group resists less lateral load than the same pile standing alone, because its neighbors have already disturbed the soil it depends on. How p-multipliers represent that, and when a single pile analysis stops being adequate."
+title: "Lateral Resistance of Piles in Closely Spaced Groups"
+description: "A pile in a group resists less lateral load than the same pile standing alone, because the neighboring piles have already disturbed the soil that resists its movement. This article explains how p-multipliers represent that reduction and when a single pile analysis is no longer adequate."
 related:
   - "laterally-loaded-piles"
   - "ground-improvement"
 service_page: "/geotechnical-fea/"
 ---
 
-In the article on [laterally loaded piles](/articles/laterally-loaded-piles/) I mentioned in passing that piles placed close together resist less load per pile than an isolated pile does, and that the effect is represented with p-multipliers. That sentence deserves an article of its own, because the reduction is larger than most people expect and because deciding when it matters is a judgment that has to be made before the analysis is set up.
+In the article on [laterally loaded piles](/articles/laterally-loaded-piles/) I stated briefly that piles placed close together resist less load per pile than an isolated pile does, and that the effect is represented with p-multipliers. The reduction can be substantial, and the engineer has to judge whether it applies before setting up the analysis.
 
-## Why proximity costs capacity
+## Reduced soil resistance at close spacing
 
-A laterally loaded pile works by pushing on the soil in front of it. The soil resists, deflects, and eventually yields, and the relationship between how far the pile has moved and how hard the soil pushes back is the p-y curve that the whole analysis depends on.
+A laterally loaded pile resists load by pushing on the soil in front of it. The soil resists, deflects, and eventually yields. The relationship between the lateral deflection of the pile and the resistance of the soil per unit length of pile is the p-y curve, which is the basic soil input to a lateral pile analysis.
 
-That resistance assumes the soil in front of the pile is undisturbed and fully confined. When a second pile sits directly behind the first, in line with the direction of loading, the soil that the trailing pile needs to push against has already been displaced and loosened by the leading pile moving through it. The trailing pile arrives at a zone of soil that has been used. It gets less resistance for the same deflection, which means it attracts less load and deflects further.
+A p-y curve for an isolated pile assumes that the soil in front of the pile is undisturbed and fully confined. When a second pile is located directly behind the first, in line with the direction of loading, the leading pile has already displaced and loosened the soil that the trailing pile pushes against. The trailing pile therefore develops less soil resistance at the same deflection, so it resists less load and deflects further.
 
-The effect is usually described as shadowing, and the picture is reasonably intuitive: the leading pile casts a shadow of disturbed soil, and everything behind it stands in that shadow. Piles side by side, perpendicular to the loading direction, interfere much less, because they are not pushing into each other's displaced soil. This is why pile group behavior depends on the direction of loading relative to the group geometry, and why a group can be substantially stronger one way than the other.
+The effect is usually called shadowing, because the trailing piles are located in the zone of disturbed soil behind the leading pile. Piles placed side by side, perpendicular to the direction of loading, interfere with each other much less, because neither pile pushes into soil that the other has displaced. For this reason the behavior of a pile group depends on the direction of loading relative to the group geometry, and a group can have substantially more lateral resistance in one direction than in the other.
 
-## How p-multipliers represent it
+## P-multipliers for each row
 
-The practical treatment is to reduce the soil resistance for each pile by a factor applied to the p-y curve. A leading row might use a value near unity, while trailing rows use progressively smaller values, with the reduction increasing as spacing decreases. At wide spacing the multipliers approach one and the group behaves as a collection of independent piles. At close spacing the trailing rows can lose a substantial fraction of their resistance.
+In practice, the engineer reduces the soil resistance for each pile by a factor applied to the p-y curve, called a p-multiplier. A leading row might use a value near 1.0, while each trailing row uses a smaller value, and the reduction increases as the spacing decreases. At wide spacing the p-multipliers approach 1.0 and the group behaves as a set of independent piles. At close spacing the trailing rows can lose a substantial fraction of their soil resistance.
 
-The multipliers are empirical, derived from full scale and model testing, and they vary with soil type as well as with spacing and row position. Values are published in the literature and built into the analysis software, and selecting them is one of the inputs that deserves attention rather than acceptance of a default.
+The p-multipliers are empirical. They were derived from full scale and model testing, and they vary with soil type as well as with spacing and row position. Values are published in the literature and are built into the analysis software. The engineer should select the values for the soil and the spacing, and should review any default values that the program supplies before accepting them.
 
-This is a reduction in soil resistance rather than in pile strength. The piles are unchanged. What changes is how much help each one gets from the ground, and therefore how the group distributes load among its members and how far the whole assembly moves.
+A p-multiplier reduces only the soil resistance, and the structural strength of the pile is unchanged. The reduced soil resistance changes how the load is distributed among the piles in the group and how far the group deflects.
 
-## The cap changes the problem
+## The effect of the pile cap
 
-A single pile analysis asks how one pile responds to a force and a moment applied at its head. A group analysis asks a different question, because the piles are connected by a cap that enforces compatibility between them.
+A single pile analysis calculates how one pile responds to a force and a moment applied at its head. A group analysis, which I perform as one of my [geotechnical finite element services](/geotechnical-fea/), is a different problem, because the piles are connected by a cap, and the cap requires the displacements of the pile heads to be compatible with one another.
 
-If the cap is rigid, every pile head moves together: the cap translates and rotates as a unit, and each pile takes whatever load corresponds to its own stiffness at that common displacement. Stiffer piles attract more load. Piles further from the center of rotation take larger axial forces as the cap rotates, so an overturning moment on the group becomes a push and pull couple in the outer piles rather than bending in each pile individually. That mechanism is frequently the dominant way a group resists overturning, and it does not exist at all in a single pile model.
+If the cap is rigid, every pile head moves with it. The cap translates and rotates as a unit, and each pile resists the load that corresponds to its own stiffness at that common displacement, so the stiffer piles resist more load. As the cap rotates, the piles further from the center of rotation develop larger axial forces. An overturning moment on the group therefore produces axial compression in the piles on one side and axial tension in the piles on the other, in addition to bending in each pile. That axial couple is frequently the main way a group resists overturning. A single pile model does not include the axial couple.
 
-Pile head fixity matters more in a group for the same reason. A pile rigidly connected to the cap develops a moment at its head that a pinned connection does not, which changes both the maximum moment in the pile and the stiffness the cap sees. Battered piles complicate it further, because an inclined pile resolves lateral load partly into axial load, and a group with batter can be much stiffer laterally than the same group driven vertically.
+Pile head fixity has a larger effect in a group for the same reason. A pile rigidly connected to the cap develops a moment at its head, and a pile with a pinned connection does not. The connection type changes both the maximum moment in the pile and the stiffness with which the pile restrains the cap. Battered piles also affect the group response, because an inclined pile resists part of the lateral load as axial load, and a group with battered piles can be much stiffer laterally than the same group with vertical piles.
 
-## When a single pile analysis is enough
+## When a single pile analysis is adequate
 
-A single pile analysis is adequate when there is one pile, which is a more common situation than it sounds. Sign foundations, light poles, sound wall posts, and many small structures are supported on a single drilled shaft, and for those the single pile model is the complete and correct model.
+A single pile analysis is adequate when the foundation is one pile, and foundations of that kind are common. Sign foundations, light poles, sound wall posts, and many small structures are each supported on a single drilled shaft, and for those structures the single pile model represents the foundation completely.
 
-It is also adequate when piles are far enough apart that interaction is negligible, which in most guidance means center to center spacing of roughly six diameters or more in the direction of loading, with the threshold lower for spacing perpendicular to the load. Beyond that spacing, treating the piles independently and dividing the load among them is defensible. Helical piles placed along a foundation wall for [underpinning a house with helical piles](/articles/helical-piles/) are usually spaced far enough apart, and loaded mainly in compression, so that each one is designed individually.
+A single pile analysis is also adequate when the piles are far enough apart that the interaction between them is negligible. In most guidance, that means a center to center spacing of roughly six pile diameters or more in the direction of loading, with a lower threshold for spacing perpendicular to the load. Beyond that spacing, the engineer can reasonably treat the piles as independent and divide the load among them. Helical piles placed along a foundation wall for [underpinning a house with helical piles](/articles/helical-piles/) are usually spaced far enough apart, and loaded mainly in compression, so that I design each one individually.
 
-It stops being adequate when spacing is close, when the group is large enough that trailing rows carry a meaningful share of the demand, when the cap is stiff enough to redistribute load between piles of different stiffness, or when the design is controlled by deflection rather than by strength. That last case is the one that catches people, because group deflection can exceed the single pile prediction considerably even when every individual pile is comfortably within its capacity.
+A single pile analysis is not adequate when the spacing is close, when the group is large enough that the trailing rows resist a significant share of the load, when the cap is stiff enough to redistribute load between piles of different stiffness, or when the design is controlled by a deflection limit. In the last of these cases, the deflection of a group can be considerably larger than a single pile analysis predicts even when the load on every pile is well below its capacity.
 
-## Where this sits in a site investigation
+## Group effects and the site investigation
 
-Group effects depend on soil that has been disturbed by installation, which connects this subject to [ground improvement](/articles/ground-improvement/) in a way worth noticing. Both are concerned with the state of the soil rather than with its state in an undisturbed sample, and in both cases the analysis is only as good as the honesty of the soil parameters going in.
+Group effects depend on soil that pile installation has disturbed, and in that respect the subject is related to [ground improvement](/articles/ground-improvement/). Both subjects concern the condition of the soil after construction, which can differ from its condition in an undisturbed sample, and in both the analysis is reliable only when the soil parameters used as input represent that condition accurately.
 
-For a group, that means the geotechnical report needs to support not just strength parameters but the stiffness behavior the p-y curves depend on, and it means asking whether the installation method will densify or loosen the soil between the piles. Those questions belong in the scope before the analysis rather than after it.
+For a pile group, the geotechnical report has to provide the soil stiffness parameters that the p-y curves are based on, in addition to the strength parameters. The engineer also has to ask whether the installation method will densify or loosen the soil between the piles. The engineer should include those questions in the scope of the site investigation before the analysis begins.
 
-Pile group analysis is part of my [geotechnical finite element services](/geotechnical-fea/), and the question of whether a project needs it is usually answerable in a short conversation.
+I can usually tell a client whether a project needs a group analysis after a short conversation.

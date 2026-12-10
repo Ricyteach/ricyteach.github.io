@@ -1,53 +1,59 @@
 ---
 layout: article
-title: "Reading an Existing Structure Before You Analyze It"
-description: "A condition assessment stands or falls on the site visit. What to measure, how to tell distress that is progressing from movement that finished years ago, and why recording what you could not see belongs in the report."
+title: "Assessing an Existing Structure Before Analyzing It"
+description: "The quality of a condition assessment depends on the site visit. This article covers what I measure, how I distinguish distress that is progressing from movement that finished years ago, and why the report records what I could not see."
 related:
   - "shop-drawing-review"
   - "small-projects"
 service_page: "/condition-assessment/"
 ---
 
-Analyzing a new structure begins with a design. Analyzing an existing one begins with a question: what is actually there? Nobody hands you a model. The drawings may not exist, and where they do exist they describe what somebody intended in 1974 rather than what got built and what has happened to it since.
+Before I can analyze an existing structure, I have to determine what is actually there, because no analysis model of it exists. The drawings may not exist, and where they do exist they describe what somebody intended in 1974, which may differ from what was built and from the condition of the structure today.
 
-So the analysis is the second half of the job. The first half is characterizing the structure, and an assessment that gets that half wrong produces confident numbers about a building that does not exist.
+The analysis therefore follows the characterization of the structure. If I characterize the structure incorrectly, the results of the analysis do not apply to the actual structure.
 
-## The site visit decides everything downstream
+## The analysis depends on the site visit
 
-I measure and record the framing that is accessible: member sizes, spans, spacing, connection types, species or grade where it can be determined, and the bearing condition at each end. Bearing is worth its own attention, because a joist with an inch and a half of bearing on a rotted sill is a different structure from the same joist drawn on a plan.
+I measure and record the framing that is accessible: member sizes, spans, spacing, connection types, species or grade where it can be determined, and the bearing condition at each end. I give the bearing condition particular attention, because a joist with an inch and a half of bearing on a rotted sill behaves differently from the same joist as it is drawn on a plan.
 
-Then I trace the load path from the area of concern down to the ground. The symptom and the cause are frequently in different places. A floor that slopes in one room has often been caused by something two levels down: a post on no footing, a beam with a failed splice, a column bearing on soil rather than on concrete. Starting at the complaint and following the load downward finds that. Starting at the complaint and analyzing the joists does not.
+Then I trace the load path from the area of concern down to the ground. The cause of a reported problem is frequently located away from the place where the problem was observed. A floor that slopes in one room has often been caused by a condition two levels below it: a post without a footing, a beam with a failed splice, or a column that bears on soil where it should bear on concrete. I find those conditions by starting at the reported problem and following the load downward. An analysis of only the joists under the sloping floor would not find those conditions.
 
-## Distress and damage are different
+## Distinguishing active distress from old or cosmetic damage
 
-A large fraction of what worries people is cosmetic, or is the record of movement that finished long ago and is now stable. Some of it is a structure carrying more than it should. Telling those apart is most of the value of the engagement, and the evidence for it is collected on site rather than derived afterward.
+Much of the distress that clients ask me to evaluate is cosmetic, or is the record of movement that finished long ago and is now stable. Some of it shows that a structure is supporting more load than it should. Distinguishing between these cases provides most of the value of the engagement. I collect the evidence for that distinction on site, because it cannot be derived afterward.
 
-Crack width, direction, and whether the edges are sharp or weathered. Whether paint or patching across a crack has re-cracked, which tells you something happened after the repair. Floor slope measured rather than felt, and measured at enough points to distinguish a local dip from a whole-building tilt. Whether a wall is out of plumb uniformly or bowed, since those have different causes. Doors and windows that bind, and whether the binding is consistent with the direction of the measured movement.
+On site I record the following:
 
-None of that is difficult. It is just a discipline about writing down numbers instead of impressions, because six months later the report is all that survives and "significant cracking" means nothing to the next reader.
+- The width and direction of each crack, and whether its edges are sharp or weathered.
+- Whether paint or patching across a crack has cracked again, which shows that movement occurred after the repair.
+- The slope of the floor, measured at enough points to distinguish a local dip from a tilt of the whole building.
+- Whether a wall is uniformly out of plumb or bowed, because the two conditions have different causes.
+- Doors and windows that bind, and whether the binding is consistent with the direction of the measured movement.
+
+These observations are not difficult to make, and I record each one as a measurement, because six months later the report is the only record that remains. A recorded measurement allows a later reader to determine whether the condition has changed, and a description such as "significant cracking" does not allow that comparison.
 
 ## Inferring the original design basis
 
-Where it can be established, the era and the original code basis change the conclusion. A structure built to a 1974 code is not required to satisfy a 2026 one unless the use is changing or the work triggers an upgrade. Reporting an existing building as deficient because it fails a current code check, without saying that, is technically true and practically misleading.
+Where I can establish them, the era of construction and the original code basis change the conclusion. A structure built to a 1974 code is not required to satisfy a 2026 code unless the use is changing or the scope of the work requires an upgrade. When I report that an existing building fails a current code check, I also state whether the building is required to satisfy the current code.
 
-Framing dimensions, fastener types, lumber grade stamps where visible, and the construction detailing itself all give a reasonable estimate of the vintage. That informs what allowable stresses are defensible and what the structure was originally designed to carry.
+Framing dimensions, fastener types, lumber grade stamps where visible, and the construction detailing together give a reasonable estimate of the age of the building. I use that estimate to judge which allowable stresses are defensible and what loads the structure was originally designed to support.
 
-## Recording what you could not see
+## Recording what I could not see
 
-This is the part that separates a report that holds up from one that does not.
+A reader can rely on a report only if the report states what I was unable to observe.
 
-Framing behind finishes cannot be evaluated without opening the wall. Foundations below grade cannot be evaluated without excavation. Soil behavior underneath a footing cannot be determined by looking at the building above it, and where settlement is the suspected cause, a geotechnical investigation is the next step rather than a guess.
+Framing behind finishes cannot be evaluated without opening the wall. Foundations below grade cannot be evaluated without excavation. The behavior of the soil under a footing cannot be determined by looking at the building above it. Where settlement is the suspected cause, the next step is a geotechnical investigation.
 
-Every assessment has these boundaries. A report that quietly omits them reads as more certain than the work supports, and the first person to discover the gap is whoever relied on it. So the limitations go in writing, and where a limit prevents me from reaching a conclusion, I say which conclusion I could not reach and what would be required to reach it.
+Every assessment has these boundaries. A report that omits them overstates the certainty of its conclusions, so I state the limitations in writing. Where a limitation prevents me from reaching a conclusion, I state which conclusion I could not reach and what work would be required to reach it.
 
-## Why the report is written for a stranger
+## Who reads the report
 
-The reader is rarely the person who hired me. It is a contractor pricing the repair, an insurer evaluating a claim, a buyer deciding whether to proceed, or a building official deciding whether to issue a permit. Sometimes it is me, three years later, when something changes and somebody asks whether the original opinion still applies.
+The report is usually read by someone other than my client, such as a contractor pricing the repair, an insurer evaluating a claim, a buyer deciding whether to proceed, or a building official deciding whether to issue a permit. Sometimes I am the reader, three years later, when a condition changes and somebody asks whether the original opinion still applies.
 
-That means the report has to contain the description of the structure, the measurements, the photographs, the reasoning, and the limitations, in a form that lets a competent reader follow the argument rather than take the conclusion on faith. The same standard I apply to a [shop drawing review response](/articles/shop-drawing-review/) applies here: state what was checked, what was found, and what remains open.
+For that reason the report has to contain the description of the structure, the measurements, the photographs, the reasoning, and the limitations, in a form that allows a competent reader to follow the reasoning and check the conclusion without relying on my authority. I apply the same standard to a [shop drawing review response](/articles/shop-drawing-review/): I state what was checked, what was found, and what remains open.
 
-## It is often a small job
+## The engagement is often small
 
-Most of these are bounded work, which is exactly the kind of engagement I [built the practice to take](/articles/small-projects/). A site visit, measurements, an analysis of the specific question, and a written opinion. Frequently the conclusion is that the condition is not structural, and that answer is worth paying for, because it ends the uncertainty and usually saves a repair that was never needed.
+Most of my condition assessments have a limited, defined scope, which is the kind of engagement I [built the practice to take](/articles/small-projects/). The work consists of a site visit, measurements, an analysis of the specific question, and a written opinion. Frequently the conclusion is that the condition is not structural. That conclusion has value to the client, because it resolves the uncertainty and usually avoids a repair that was not needed.
 
-If something in an existing building looks wrong, or an inspector has written the sentence recommending evaluation by a structural engineer, the scope and what to send me are set out on my [condition assessment page](/condition-assessment/).
+If something in an existing building looks wrong, or an inspector has recommended evaluation by a structural engineer, my [condition assessment page](/condition-assessment/) describes the scope and what to send me.

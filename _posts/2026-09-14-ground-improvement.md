@@ -1,32 +1,32 @@
 ---
 layout: article
-title: "When the Dirt Is Not Good Enough"
-description: "When a site's soil cannot support a shallow foundation, piles are not the only answer. Ground improvement methods and when they are more economical than driving through the bad material."
+title: "Ground Improvement for Sites with Poor Soil"
+description: "When a site's soil cannot support a shallow foundation, a pile foundation is one of several options. This article describes the common ground improvement methods and when they are more economical than piles installed through the poor soil."
 related:
   - "what-is-cande"
 service_page: "/geotechnical-fea/"
 ---
 
-Every so often a site has soil that cannot support what the owner wants to build on it. It is too soft, too compressible, too loose, or it would liquefy in an earthquake. When that happens you have three honest options: drive deep foundations down through the bad material to something competent, change the structure so it tolerates the soil, or improve the soil itself so an ordinary shallow foundation works. The third option is ground improvement, and it is often the most economical answer when people assume their only choice is expensive piles.
+Some sites have soil that cannot support the structure the owner wants to build. The soil is too soft, too compressible, or too loose, or it would liquefy in an earthquake. The owner and the engineer can then install deep foundations through the poor soil to competent material, change the structure so that it tolerates the soil, or improve the soil so that an ordinary shallow foundation is adequate. Improving the soil is called ground improvement, and it frequently costs less than a pile foundation.
 
-## What it actually is
+## Definition of ground improvement
 
-Ground improvement is engineering the soil before you build, so that a volume of marginal ground behaves like better ground. It changes the stiffness, strength, or drainage of the soil mass in a way you can analyze and design for, the same way you would design any other structural element.
+Ground improvement is the engineering of the soil before construction, so that a volume of soft, compressible, or loose soil has the properties that the foundation requires. It changes the stiffness, strength, or drainage of the soil mass in a way that the engineer can analyze and design for, in the same way as any other structural element.
 
-## The common methods, in plain terms
+## The common methods
 
-Stone columns and aggregate piers are the most common methods. You install closely spaced columns of compacted crushed stone into the soft soil, by vibro methods or by ramming, and the result is a stiffer, stronger composite mass. They increase bearing capacity, they cut settlement by carrying a share of the load on the much stiffer stone, and because stone drains freely they can also help with liquefaction by relieving pore pressure. Proprietary rammed aggregate pier systems are a refined version of the same idea.
+To build stone columns or aggregate piers, the contractor installs closely spaced columns of compacted crushed stone in the soft soil, by vibratory methods or by ramming, and the result is a stiffer and stronger composite mass. The columns increase bearing capacity. They reduce settlement because the much stiffer stone supports a share of the load. In loose sand, installing the columns also densifies the soil between them, and the free draining stone helps relieve the excess pore water pressure that develops during shaking, so the columns can reduce the potential for liquefaction. Proprietary rammed aggregate pier systems are a refined version of the same method.
 
-Geosynthetic reinforcement uses layers of geogrid or geotextile inside engineered fill to spread load and add tensile strength the soil does not have on its own. It is what lets you build mechanically stabilized earth walls, bridge soft spots in a subgrade, and create reinforced soil zones beneath foundations and embankments.
+Geosynthetic reinforcement consists of layers of geogrid or geotextile placed inside engineered fill to distribute load and to provide tensile strength that the soil does not have by itself. Engineers use it to build mechanically stabilized earth walls, to span soft areas in a subgrade, and to create reinforced soil zones beneath foundations and embankments.
 
-Beyond those, deep soil mixing blends binder into the ground to create stronger columns or panels, and surcharge preloading simply puts the future settlement on the site early, with temporary fill, so the building does not have to absorb it later. Which one fits depends on whether your problem is bearing, settlement, time, or liquefaction, and on the cost of each system against the deep-foundation alternative.
+Deep soil mixing blends binder into the ground to create stronger columns or panels. Surcharge preloading uses temporary fill to cause the future settlement before construction, so that the settlement does not occur under the finished building. The appropriate method depends on whether the problem is bearing capacity, settlement, time, or liquefaction, and on the cost of each system compared with the cost of the deep foundation alternative.
 
-## How it gets designed
+## Design of the improved ground
 
-The key idea is that you are designing a composite: a volume of native soil reinforced by stiffer elements, with a combined behavior you can compute. For straightforward cases there are established analytical methods and a good deal of Federal Highway Administration guidance, and for transportation work it connects to AASHTO. For more involved geometry or staged loading, the improved ground gets modeled directly in a finite element analysis so you can see the settlements and stresses rather than estimate them.
+The engineer designs the improved ground as a composite: a volume of native soil reinforced by stiffer elements, with a combined behavior that can be computed. For straightforward cases there are established analytical methods and a substantial body of Federal Highway Administration guidance, and for transportation projects the engineer designs the improved ground under the applicable American Association of State Highway and Transportation Officials (AASHTO) specifications. For more complicated geometry or staged loading, the engineer models the improved ground in a finite element analysis, which computes the settlements and stresses.
 
-## Why this sits next to my buried-structure work
+## Ground improvement and buried structures
 
-A lot of ground improvement appears on exactly the kinds of sites where I am already working below grade. If you have read about my [buried-structure and CANDE work](/articles/what-is-cande/), this is the adjacent problem: the behavior of a buried structure depends on the soil around it, and sometimes the answer to a soft or settlement-prone site is to improve that soil instead of oversizing everything bearing on it.
+Much ground improvement work occurs on the same kinds of sites where I already work below grade. My article on [buried-structure and CANDE work](/articles/what-is-cande/) covers a related problem. The behavior of a buried structure depends on the soil around it, and on a soft or settlement-prone site the appropriate solution is sometimes to improve that soil so that the elements that bear on it do not have to be oversized.
 
-If a soils report has come back worse than you hoped and someone has quoted you an extensive pile foundation, it is worth a second opinion. Improving the ground is frequently cheaper, and figuring out whether it applies to your site is a short conversation. Ground improvement design is part of my [geotechnical services](/geotechnical-fea/).
+If a soils report has shown worse conditions than you expected and someone has quoted an extensive pile foundation, I recommend that you get a second opinion. I can usually determine in a short conversation whether [ground improvement](/geotechnical-fea/) applies to your site.

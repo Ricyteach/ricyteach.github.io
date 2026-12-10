@@ -1,61 +1,59 @@
 ---
 layout: article
 title: "What a Calculation Package Is For"
-description: "A calculation package exists so that another engineer, a plan reviewer, or the author three years later can follow the reasoning and confirm it. Why a stack of correct output tables still fails review."
+description: "A calculation package exists so that another engineer, a plan reviewer, or the author three years later can follow the reasoning and confirm it. A package that consists only of correct output tables can still fail review."
 related:
   - "ai-checking-work"
   - "small-projects"
 service_page: "/structural-engineering/"
 ---
 
-A calculation package is an argument, addressed to a reader, that the structure is adequate. Treating it instead as a record that the work was done sounds like a harmless difference in emphasis, until a package comes back from a plan reviewer with comments that all amount to the same complaint, which is that the reviewer cannot tell what was assumed.
+A calculation package is an argument, addressed to a reader, that the structure is adequate. The engineer writes it so that a reader can follow the reasoning and check it. When a package is written only as a record that the work was done, plan reviewers often return it with comments stating that the reviewer cannot determine what was assumed.
 
-I have written packages, reviewed other people's, and had my own returned with comments. The packages that survive review have a specific shape, and it has less to do with the quality of the engineering than people expect.
+As part of my [structural engineering services](/structural-engineering/), I write packages and review other engineers' packages, and I have had my own packages returned with comments. In my experience, whether a package passes review depends to a large degree on its organization, and the packages that pass review have a specific form.
 
-## Who is actually reading it
+## The readers of the package
 
-Three readers, with different questions.
+The readers of a calculation package have different questions.
 
-The plan reviewer wants to confirm that the design satisfies the adopted code, and has limited time and no access to the model. They are looking for the loads, the governing checks, and the code references, and they need to find each one without reading everything.
+The plan reviewer wants to confirm that the design satisfies the adopted code. The plan reviewer has limited time and no access to the model, looks for the loads, the governing checks, and the code references, and needs to find each one without reading the whole package.
 
-Another engineer, reviewing for an owner or a lender, wants to know whether the analysis represents the real structure and whether the assumptions are defensible. They will look at the model figures before the numbers.
+Another engineer, reviewing for an owner or a lender, wants to know whether the analysis represents the real structure and whether the assumptions are defensible. That engineer will look at the model figures before the numbers.
 
-The third reader is the author, three years later, when something on the project changes and someone asks whether the original design can accommodate it. That reader has forgotten everything and has only the package.
+The author is also a reader, three years later, when something on the project changes and someone asks whether the original design can accommodate the change. By that time the author has forgotten the details of the project and has only the package.
 
-Any of those three can reject a package that contains entirely correct engineering, because correctness that cannot be followed is not usable.
+Any of those readers can reject a package that contains correct engineering if the reader cannot follow the calculations.
 
-## What belongs in it
+## Contents of the package
 
-**The load derivation, shown.** Not the final loads, the derivation: the code and edition, the site parameters, the intermediate values, and how each load was arrived at. This is the section reviewers read first and the section most often reduced to a summary table. A number that appears without a derivation is a number the reviewer has to take on faith, and reviewers are not obligated to.
+The package shows the load derivation. The final loads alone are insufficient, because a reviewer cannot verify a number that appears without a derivation. The derivation includes the code and edition, the site parameters, the intermediate values, and the method by which each load was calculated.
 
-**The assumptions, written out as prose.** What was assumed about support conditions, about the condition of existing material, about what the contractor will achieve in the field, about what loads will and will not be present. These are ordinary sentences in plain language, listed together rather than scattered through the calculation. If the design depends on something the reader would not guess, it belongs here.
+The assumptions are written out as prose. The package states what was assumed about support conditions, about the condition of existing material, about what the contractor will achieve in the field, and about which loads will and will not be present. I write the assumptions as ordinary sentences in plain language and list them together in one place. If the design depends on something that the reader would not guess, I state it in this section.
 
-**Model figures showing what was analyzed.** Not what was intended. A screen capture of the actual model, with the supports, the members, and the applied loads visible, is worth more to a reviewer than pages of numeric output, because it is the only way to confirm that the analysis represents the structure on the drawings. Most of the serious errors I have found in other people's packages were visible in a model figure and invisible in the results.
+The model figures show what was analyzed. A screen capture of the actual model, with the supports, the members, and the applied loads visible, is more useful to a reviewer than pages of numeric output, because it is the only way to confirm that the analysis represents the structure on the drawings. Most of the serious errors I have found in other engineers' packages were visible in a model figure and were not visible in the results.
 
-**The governing checks, identified as governing.** A package containing every check performed, with no indication of which one controls, asks the reader to sort it themselves. Stating which limit state governs, at which location, with what margin, is the conclusion of the argument.
+The governing checks are identified as governing. When a package contains every check performed and does not indicate which check controls, the reader has to determine the controlling check without help. I state which limit state governs, at which location, and with what margin.
 
-**References to specific provisions.** Give section numbers. A statement that the design was checked per the applicable standard tells a reviewer nothing they can verify.
+The references are to specific provisions. I cite the section number of each provision that I check, because a reviewer cannot verify a general statement that the design complies with the applicable standard.
 
-**The limitations.** What the package does not cover, what remains the responsibility of others, and the conditions under which the conclusions cease to apply. This is the section that protects everyone, and it is the one most often omitted from packages produced under schedule pressure.
+The limitations are stated. The package states what it does not cover, what remains the responsibility of others, and the conditions under which its conclusions cease to apply. This section protects every party to the project.
 
 ## Why output tables alone fail
 
-A package assembled from software output is a record of what the software computed. It contains no statement of what question was asked, and it presents every result at equal weight, so the reader has to reconstruct the engineering from the residue of it.
+A package assembled from software output is a record of what the software computed. It contains no statement of the question that the analysis was meant to answer, and it presents every result with equal prominence. The reader has to reconstruct the engineering from the output.
 
-That reconstruction is work, and it is work the reader did not agree to do. When a reviewer has to reverse engineer the intent from the output, one of two things happens. Either they return the package with comments asking for what should have been there, which costs a cycle, or they approve it without genuinely checking it, which is worse for everyone including the engineer who signed it.
+A reviewer who has to infer the intent from the output either returns the package with comments asking for the content that should have been included, which costs a review cycle, or approves the package without fully checking it. The second outcome is worse for every party, including the engineer who signed the package.
 
-The narrative is what converts a set of results into an argument. It does not have to be long. On a small job it can be two pages in front of the calculations, and on the [small bounded work](/articles/small-projects/) I take on regularly it often is exactly that. What it has to do is state the question, the assumptions, the method, the answer, and the limits.
+A written narrative placed in front of the calculations explains how the results answer the question, and it can be short. On a small job it can be two pages, and on the [small bounded work](/articles/small-projects/) I take on regularly it is often that length. The narrative states the question, the assumptions, the method, the answer, and the limits.
 
 ## The consistency problem
 
-A package assembled over several weeks, through revisions, develops internal contradictions. The load that changed in week two appears at its old value in an appendix. The member size that was increased is correct in the analysis and wrong in the summary. The code edition cited in one section differs from the one used in another.
+A package assembled over several weeks, through revisions, develops internal contradictions. A load that changed in the second week appears at its old value in an appendix. A member size that was increased is correct in the analysis and wrong in the summary. The code edition cited in one section differs from the edition used in another section.
 
-None of these are engineering errors and all of them will be found by a competent reviewer, at the cost of a review cycle and some credibility. Checking a hundred page document against itself is exactly the [literal cross-referencing](/articles/ai-checking-work/) that people perform badly and machines perform well, and it is the single highest value check to run before a package goes out.
+These contradictions are clerical errors. A competent reviewer will find them, and finding them costs a review cycle and reduces the reviewer's confidence in the package. Checking a hundred page document against itself is [literal cross-referencing](/articles/ai-checking-work/), which software performs more reliably than a person reading the document. Of the checks that can be run before I issue a package, I consider this one the most valuable.
 
 ## The test I apply
 
-Before a package leaves, I ask whether a competent engineer who has never seen the project could read it and arrive independently at the same conclusion, without asking me anything.
+Before I issue a package, I ask whether a competent engineer who has never seen the project could read it and arrive independently at the same conclusion without asking me anything.
 
-If the answer is no, the package is incomplete regardless of how correct the analysis is. The engineering is only half the deliverable. The other half is making it possible for someone else to confirm the engineering, and that half is what the package is for.
-
-Preparing packages that survive review, and reviewing other people's, are both part of my [structural engineering services](/structural-engineering/).
+If the answer is no, the package is incomplete, because a complete deliverable includes both the engineering and the information that another engineer needs in order to confirm the engineering.

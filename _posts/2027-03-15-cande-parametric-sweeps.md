@@ -1,51 +1,49 @@
 ---
 layout: article
-title: "One Buried Structure Run Tells You Almost Nothing"
-description: "A single soil-structure interaction analysis answers one question about one set of assumptions, and the assumptions are the least certain part of the problem. What a sweep across cover height, wall thickness, and soil stiffness reveals that a single run conceals."
+title: "Parametric Sweeps for Buried Structure Analysis"
+description: "A single soil-structure interaction analysis gives results for one set of assumptions, and the soil assumptions are the least certain inputs. This article describes what a sweep across cover height, wall thickness, and soil stiffness shows that a single run does not show."
 related:
   - "what-is-cande"
   - "running-legacy-software"
 service_page: "/cande-buried-structures/"
 ---
 
-When I explained [what CANDE is](/articles/what-is-cande/), I made the point that the program is only as good as the soil assumptions going into it. I want to follow that further, because it has a consequence that changes how the analysis should be run.
+When I explained [what CANDE is](/articles/what-is-cande/), I wrote that the results of the program cannot be more reliable than the soil assumptions entered into it. Because of that limitation, I run the analysis as a parametric sweep, and sweeps are the main part of my [buried structure practice](/cande-buried-structures/).
 
-A buried structure analysis has two categories of input. The first category is well known: the pipe or culvert geometry, the material properties, the wall thickness or gage, the live load model. The second category is estimated: the stiffness of the backfill, the degree of compaction that will actually be achieved, the properties of the native soil beside the trench, the friction at the interface between the structure and the soil. The second category frequently controls the answer, and it is the category nobody can measure in advance.
+Some inputs to a buried structure analysis are known with confidence: the geometry of the pipe or culvert, the material properties, the wall thickness or gage, and the live load model. Other inputs are estimated: the stiffness of the backfill, the degree of compaction that the contractor will achieve, the properties of the native soil beside the trench, and the friction at the interface between the structure and the soil. The estimated inputs frequently control the result, and nobody can measure their values before construction.
 
-A single run takes one set of values from each category and produces one result. It is a precise answer to a question containing several guesses.
+A single run uses one value for each input and produces one result. The result is numerically precise, and it depends on several estimated values.
 
 ## What a sweep shows
 
-The alternative is to run the model across ranges rather than at points, which produces something a single run cannot: the shape of the response.
+In a sweep, I run the model across a range of values for an input in place of a single value. The sweep shows how the response changes across the range of the input.
 
-Sweeping cover height shows where the governing condition changes. Shallow cover under live load and deep cover under dead load are different problems, and many structures have a range in between where neither is severe. A design checked only at the maximum specified cover can miss the shallow condition entirely, and the reverse is equally common.
+A sweep of cover height shows where the governing condition changes. Shallow cover under live load and deep cover under dead load are different design conditions, and many structures have an intermediate range of cover in which neither condition is severe. A design checked only at the maximum specified cover can omit the shallow condition entirely, and a design checked only at shallow cover can omit the deep condition.
 
-Sweeping wall thickness or gage shows how much margin the selected section actually has. Two designs can both pass, with one sitting comfortably in a flat region of the response and the other perched on a slope where a small change in an assumption moves it across the limit. The passing report looks identical for both. The sweep does not.
+A sweep of wall thickness or gage shows how much margin the selected section has. Two designs can both pass while one is in a region where the response changes little with the input and the other is in a region where a small change in an assumption causes the response to exceed the limit. The reports for the two designs both show passing results, and a sweep is needed to show which design is sensitive to the assumptions.
 
-Sweeping soil stiffness is the one that matters most and gets done least. Run the same structure with the backfill modulus varied across the plausible range for the specified material and compaction, and you learn how much of your result depends on the contractor achieving the compaction in the specification. If the answer barely moves, you have a robust design and you can say so. If the answer moves a great deal, you have a design that depends on field quality control, and the right response is to say that in the report rather than to hope.
+A sweep of soil stiffness is the one I find most informative. I run the same structure with the backfill modulus varied across the plausible range for the specified material and compaction. The results show how much of the design depends on the contractor achieving the compaction in the specification. If the results change little across the range, the design is not sensitive to the compaction achieved. If the results change a great deal, the design depends on field quality control. I state either conclusion in the report.
 
-## Sensitivity is the deliverable
+## Sensitivity to the assumptions is the main result
 
-That last point is the real argument. A buried structure design produces numbers, but what the owner actually needs to know is which assumption the design depends on.
+A sweep identifies which assumption the design depends on, and that information determines what I put on the drawings and in the specification.
 
-A structure whose thrust and deflection are insensitive to backfill modulus across the range of realistic values is a structure that will behave acceptably whether or not installation goes perfectly. A structure whose deflection doubles between the low and high ends of the same range is telling you that the installation specification is a structural requirement rather than a preference, and it deserves an explicit note in the drawings and a different level of inspection during construction.
+If thrust and deflection are insensitive to backfill modulus across the range of realistic values, the structure will behave acceptably even if installation is imperfect. If the deflection doubles between the low and high ends of the same range, the installation specification is a structural requirement. In that case I include an explicit note on the drawings and specify a different level of inspection during construction.
 
-You cannot distinguish those two cases from a single run. Both produce a passing report with a number that satisfies the criterion.
+A single run produces a passing report in both cases, with a value that satisfies the criterion, so it does not show which case applies.
 
-## Why this required automation
+## Automation of the batch runs
 
-Running a model across three ranges means a few dozen to a few hundred analyses, which is impractical by hand, so the reason I can work this way is the [automation of the program itself](/articles/running-legacy-software/).
+Running a model across three ranges requires a few dozen to a few hundred analyses, which is impractical by hand. I can work this way because I [automated the operation of the program](/articles/running-legacy-software/).
 
-The obstacles were the ones that article describes, plus one specific to this program. The design criteria results, the checks that state whether thrust, buckling, plastic penetration, and seam strength are satisfied, do not appear in the structured output file. They exist only in the printed text report. A batch process that collects results from the structured output alone will assemble a complete looking table with the engineering conclusions missing from it, which is the sort of thing you discover only if you go looking.
+The obstacles were those described in my article on running software that has no scripting interface, plus one that is specific to CANDE. The design criteria results, which are the checks that state whether thrust, buckling, plastic penetration, and seam strength are satisfied, do not appear in the structured output file. They appear only in the printed text report. A batch process that collects results from the structured output alone assembles a table that looks complete but omits the engineering conclusions. An engineer finds that omission only by comparing the table with the text report.
 
-So the automation reads the text report, and the values it extracts are checked against the program's own display for at least one run in every batch before I read any of the rest.
+For that reason my automation reads the text report. For at least one run in every batch, I check the extracted values against the program's own display before I read any of the other results.
 
-## What I do with the output
+## Output of a sweep
 
-The result of a sweep is a set of tables and a short written interpretation: here is the governing cover condition, here is the margin at the selected section, here is how much the answer depends on backfill quality, and here is the range of installation conditions under which the design remains adequate.
+The result of a sweep is a set of tables and a short written interpretation. The interpretation states the governing cover condition, the margin at the selected section, how much the result depends on backfill quality, and the range of installation conditions under which the design remains adequate.
 
-That is a more useful document than a single analysis, and it is frequently cheaper than the sequence of separate analyses that gets commissioned when the cover height changes, then the gage changes, then someone asks what happens if the compaction comes in low. Doing all of it at once costs a batch running overnight.
+For a buried structure, a culvert rehabilitation, or a relining project where the installation conditions are uncertain, that document is more useful than a single analysis. It frequently costs less than the sequence of separate analyses that an owner commissions when the cover height changes, then the gage changes, and then someone asks what the result would be if the compaction is lower than specified. Performing all of the analyses at once takes one batch that runs overnight.
 
-It also makes the review easier. A reviewer reading a single analysis has to decide whether they believe the soil assumptions. A reviewer reading a sweep can see what happens if the assumptions are wrong, which is a question they can answer for themselves.
-
-If you have a buried structure, a culvert rehabilitation, or a relining project where the installation conditions are uncertain, the range is the useful answer. That work is the core of my [buried structure practice](/cande-buried-structures/).
+A sweep also makes the review easier. A reviewer of a single analysis has to decide whether to accept the soil assumptions. A reviewer of a sweep can see how the results change when the soil assumptions vary across their plausible range.

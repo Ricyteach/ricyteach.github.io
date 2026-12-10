@@ -1,55 +1,55 @@
 ---
 layout: article
-title: "The Load Combination Is the Design"
-description: "The most consequential decisions in a structural analysis are made before the analysis runs, when you decide which load cases exist and how they combine. Most combination errors never appear in the output."
+title: "Defining Load Cases and Load Combinations Before the Analysis"
+description: "The engineer decides which load cases exist and how they are combined before the analysis runs. Errors in those decisions usually do not appear anywhere in the output."
 related:
   - "where-is-the-neutral-axis"
   - "concrete-anchorage-failure-modes"
 service_page: "/structural-engineering/"
 ---
 
-Ask an engineer what the hard part of an analysis was and you will usually hear about the model: the geometry, the connections, the element types, the soil springs. Those are the visible decisions. The decisions that more often determine whether the answer is right were made earlier, when someone decided which load cases exist and how they combine.
+Whether a structural analysis is correct depends on which load cases exist and how they are combined. The engineer makes those decisions before the model runs, and they are separate from the modeling decisions about geometry, connections, element types, and soil springs.
 
-A structural model is a machine for turning loads into forces. If the loads going in are the wrong set, every number that comes out is wrong in a way the model cannot detect, because the model has no opinion about which loads should have been applied.
+A structural model computes member forces from the loads that the engineer applies. If the engineer applies the wrong set of loads, every result is wrong, and the program cannot detect the error because it has no information about which loads should have been applied.
 
-## Strength design and allowable stress design are different questions
+## Strength design and allowable stress design use different combinations
 
-The first decision is which design philosophy governs, and it is not a matter of preference.
+Before selecting any combination, the engineer establishes which design method governs the project.
 
-Strength design, also called load and resistance factor design, multiplies the loads up by factors that reflect how much each one might exceed its nominal value, and compares the result to a reduced member capacity. Allowable stress design combines the loads at or near their nominal values and compares the result to a capacity divided by a safety factor. The two use different combinations, different factors, and produce different governing cases.
+Strength design, also called load and resistance factor design, multiplies each load by a factor that reflects how much that load might exceed its nominal value, and compares the result to a reduced member capacity. Allowable stress design combines the loads at or near their nominal values and compares the result to a capacity divided by a safety factor. The two methods use different combinations and different factors, and they produce different governing cases.
 
-Mixing them produces results that look reasonable and are meaningless. A foundation designed with strength level loads against an allowable bearing pressure is oversized by roughly the load factor, and a member checked with service loads against a factored capacity is unconservative by the same amount. Both mistakes are easy to make on a project where the structural design is by one method and the geotechnical report is written for the other, which is most projects.
+If an engineer mixes the two methods, the results are incorrect even though their magnitudes may appear reasonable. A foundation designed with strength level loads against an allowable bearing pressure is oversized by roughly the load factor. A member checked with service loads against a factored capacity is unconservative by the same amount. Both mistakes are easy to make on a project where the structural design uses one method and the geotechnical report is written for the other.
 
-## Dead load helps and hurts
+## Dead load is favorable in some combinations and unfavorable in others
 
-The single most common bookkeeping error I see is treating dead load as a fixed quantity.
+The most common error I see in load combinations is the treatment of dead load as a single fixed quantity.
 
-Dead load is favorable in some combinations and unfavorable in others. When the governing effect is downward, more dead load increases the demand, and the combination applies a factor greater than one. When the governing effect is uplift or overturning, dead load resists the demand, and the combination applies a reduced factor, because the code is asking what happens if the structure weighs less than you assumed. A sign foundation, a canopy, a rooftop array, and a light pole base are all designed by the combination where the dead load is minimized.
+When the governing effect is downward, more dead load increases the demand, and the combination applies a factor greater than one. When the governing effect is uplift or overturning, dead load resists the demand, and the combination applies a reduced factor because the structure may weigh less than the engineer assumed. A sign foundation, a canopy, a rooftop array, and a light pole base are all governed by the combination in which the dead load is minimized.
 
-This means dead load needs both a maximum and a minimum treatment, and the two produce different governing members within the same structure. A model run with a single dead load case and a single factor gives the right answer for half the structure.
+Dead load therefore needs both a maximum treatment and a minimum treatment, and the two treatments govern different members within the same structure. A model that is run with a single dead load case and a single factor gives correct results only for the members whose governing combination uses that dead load factor.
 
-The same logic applies to lateral earth pressure and to groundwater. Soil that resists sliding on one side of a wall is favorable and gets a minimum treatment. Soil that drives the wall is unfavorable and gets a maximum. The two cannot both be present at their extreme values, and deciding which combination is physically possible is engineering rather than bookkeeping.
+The same reasoning applies to lateral earth pressure and to groundwater. Soil that resists sliding on one side of a wall is favorable, and the engineer applies it at its minimum value. Soil that pushes the wall toward sliding is unfavorable, and the engineer applies it at its maximum value. The two cannot both be present at their extreme values, and the engineer has to judge which combinations are physically possible.
 
-## Wind is a family of cases
+## Wind requires a set of cases
 
-Wind loading in current practice is a set of cases covering the directions the wind can come from, combined with an internal pressure that can act in either direction.
+Wind loading in current practice is a set of cases that covers the directions from which the wind can blow, combined with an internal pressure that can act in either direction.
 
-For an enclosed building, the internal pressure is applied as a positive and a negative case, and both have to be carried through every wind direction, because the governing case for a roof member under net uplift is generally wind in one direction combined with internal pressure pushing outward. Dropping one half of that pair is invisible in the output and unconservative for the members that are governed by it.
+For an enclosed building, the engineer applies the internal pressure as a positive case and a negative case, and combines both with every wind direction. The governing case for a roof member under net uplift is generally wind in one direction combined with internal pressure that pushes outward. If the engineer omits one of the two internal pressure cases, the result is unconservative for the members that the omitted case governs.
 
-Directionality adds more cases. A rectangular structure has wind cases for each principal direction, and for many structures the code requires combinations with wind acting simultaneously along both axes at reduced magnitudes, which represents oblique wind. Open structures, the category that includes carports, canopies, and freestanding racking, use an entirely different set of pressure coefficients from enclosed buildings, and applying enclosed building coefficients to an open structure is a mistake that produces low loads.
+Directionality adds more cases. A rectangular structure has wind cases for each principal direction. For many structures the code also requires combinations with wind acting simultaneously along both axes at reduced magnitudes, which represents oblique wind. Open structures, a category that includes carports, canopies, and freestanding racking, use an entirely different set of pressure coefficients from enclosed buildings. An engineer who applies enclosed building coefficients to an open structure calculates incorrect loads, and the loads are too low for some members.
 
 ## Snow is rarely uniform
 
-Balanced snow is the easy case and rarely the governing one. Drifted snow against a parapet or an adjacent taller structure, unbalanced snow on a gable or a curved roof, and sliding snow from an upper roof onto a lower one all produce concentrated loads several times the balanced value over part of the span. A member designed for balanced snow alone can be substantially undersized at one end.
+The balanced snow case is simple to apply, and on a roof with a parapet, an adjacent taller structure, a gable or a lower roof, it is often exceeded over part of the span. Drifted snow against a parapet or an adjacent taller structure, unbalanced snow on a gable or a curved roof, and sliding snow from an upper roof onto a lower roof all place more load on part of the span than the balanced case does, and a drift or a sliding load can reach several times the balanced value. A member designed for balanced snow alone can be substantially undersized at one end.
 
-## Seismic has its own arithmetic
+## The seismic load is assembled from several parts
 
-The seismic load in a combination is the horizontal force from the analysis multiplied by a redundancy factor, which depends on how much of the lateral system would be lost if one element failed, combined with a vertical component proportional to the design acceleration and the dead load, applied both upward and downward. Using the raw horizontal force from the analysis output understates both parts.
+The seismic load in a combination has a horizontal part and a vertical part. The horizontal part is the horizontal force from the analysis multiplied by a redundancy factor. The redundancy factor is 1.0 or 1.3, depending on the Seismic Design Category and on whether the loss of a single element of the lateral system would reduce the story strength by more than one third or create an extreme torsional irregularity. The vertical part is proportional to the design acceleration and the dead load, and the engineer applies it both upward and downward. An engineer who uses the horizontal force from the analysis output without the redundancy factor understates the horizontal part, and an engineer who omits the vertical part understates the total.
 
-Separately, certain elements are designed for an overstrength level force rather than the ordinary seismic force, because the intent is that those elements stay elastic while the ductile elements yield. Collectors, some connections, and anchorage to concrete frequently fall into that category. Using the ordinary seismic load where the overstrength load is required is a code compliance failure that no analysis output will flag.
+Separately, the code requires certain elements to be designed for an overstrength level force that is larger than the ordinary seismic force, because those elements are intended to remain elastic while the ductile elements yield. Collectors, some connections, and anchorage to concrete are frequently in that category. Using the ordinary seismic load where the overstrength load is required is a code compliance failure.
 
-## Why these errors survive review
+## Why these errors are not found in review
 
-Every error described above shares a property: it produces a complete, internally consistent set of results. The model converges. The plots look correct. The member checks report ratios. Nothing anywhere in the output says that the combination set was missing a case.
+Every error described above produces a complete, internally consistent set of results. The model converges and produces plots and member check ratios that look correct. No part of the output states that the combination set was missing a case.
 
-That is why I treat the combination list as a deliverable in its own right, written out explicitly and reviewed before the model runs, rather than as a setup step to get past. The same first principles habit that makes the [neutral axis question](/articles/where-is-the-neutral-axis/) tractable applies here: know exactly what you are asking the analysis to compute, and why. That discipline is part of every project under my [structural engineering services](/structural-engineering/).
+For that reason I treat the list of load combinations as a separate deliverable on every project under my [structural engineering services](/structural-engineering/). I apply the first principles approach that I described in my earlier article on [locating the neutral axis](/articles/where-is-the-neutral-axis/): I write out each combination explicitly, establish what I am asking the analysis to compute and why, and review the list before I run the model.

@@ -1,49 +1,47 @@
 ---
 layout: article
-title: "A Hundred Anchor Configurations Instead of One"
-description: "Anchor design is a small calculation repeated endlessly with different inputs, which makes it worth automating. What an embedment sweep or an edge distance study changes about the conversation."
+title: "Automating Anchor Checks Across Many Configurations"
+description: "Anchor design is a short calculation that engineers repeat many times with different inputs, which makes it suitable for automation. This article describes what an embedment sweep or an edge distance study gives a contractor that a single check does not."
 related:
   - "concrete-anchorage-failure-modes"
   - "calculator-as-deliverable"
 service_page: "/sap2000-ai-automation/"
 ---
 
-An [earlier article on why anchors fail](/articles/concrete-anchorage-failure-modes/) described the failure modes that govern anchorage to concrete, and made the point that edge distance, spacing, and crack state usually decide the answer rather than the size of the anchor. That has a practical consequence. If the governing variables are geometric, then what a client actually needs is rarely a single answer. They need to know which geometries work.
+An earlier article described the failure modes that govern [anchorage to concrete](/articles/concrete-anchorage-failure-modes/). It explained that edge distance, spacing, and the cracked or uncracked state of the concrete usually have more effect on the result than the size of the anchor. Because the governing variables are geometric, a client usually needs to know which geometries are acceptable, and a single result for one geometry is rarely enough.
 
-Anchorage is a small calculation with many inputs, repeated over and over with the numbers changed. That is close to a definition of work worth automating.
+An anchorage check is a short calculation with many inputs, and an engineer repeats it many times with different values. Calculations of that kind are well suited to automation, and I automate them as part of my [analysis automation practice](/sap2000-ai-automation/).
 
-## What a single run tells you
+## The result of a single run
 
-A conventional anchor check produces one demand to capacity ratio for one configuration, along with the mode that governs. It answers the question asked. If the answer is that the design fails, it does not tell you what would succeed, and the next step is to change something and run it again, which people do two or three times before settling on whatever passes first.
+A conventional anchor check produces one demand to capacity ratio for one configuration and identifies the failure mode that governs. If the configuration fails, the check does not show which configuration would pass. The engineer changes an input and runs the check again.
 
-Running it two or three times gives you a design that works. Running it eighty times gives you the shape of the problem: which variable the answer is actually sensitive to, how much margin the passing configuration has, and how close the next configuration is to the boundary.
+Two or three runs are enough to find a passing design. A sweep of eighty runs also shows which variable the result is sensitive to, how much margin the passing configuration has, and how close the adjacent configurations are to failing.
 
-## What a sweep looks like
+## What a sweep contains
 
-The useful sweeps are the ones over the variables a contractor can actually change on site.
+A useful sweep varies a quantity that a contractor can change on site.
 
-An embedment sweep keeps the anchor pattern fixed and varies the depth, which shows where the governing mode shifts from concrete breakout to steel. That transition point is worth knowing, because a design that governs on steel behaves more predictably under overload than one that governs on breakout.
+An embedment sweep keeps the anchor pattern fixed and varies the depth, which shows the depth at which the governing mode changes from concrete breakout to steel failure. That depth is useful to know, because a design governed by steel behaves more predictably under overload than a design governed by breakout.
 
-An edge distance study varies the position of the pattern relative to the free edges. The result is usually a map with a fairly sharp boundary: a region where the anchorage works comfortably, a narrow band where it is marginal, and a region where no reasonable anchor solves it. Handing a contractor that map is far more useful than handing them a single dimension they have to hit exactly.
+An edge distance study varies the position of the anchor pattern relative to the free edges. The result is usually a map with fairly sharp boundaries between three regions: a region where the anchorage has ample capacity, a narrow band where it is marginal, and a region where no reasonable anchor is adequate. A contractor can use that map more easily than a single required dimension.
 
-A diameter comparison across a family of anchors, at a fixed geometry, frequently demonstrates the point from that earlier article on anchorage failure modes in the most convincing way available: the demand to capacity ratio barely moves, because the concrete is governing and the concrete does not care how thick the bolt is.
+A diameter comparison across a family of anchors at a fixed geometry frequently demonstrates the conclusion of the earlier article on anchorage failure modes directly. The demand to capacity ratio changes little from one diameter to the next, because concrete breakout governs, and the breakout strength does not depend on the anchor diameter in tension and increases only slightly with diameter in shear.
 
-## What it changes about the conversation
+## How a sweep changes the exchange with the contractor
 
-The conversation with a contractor or a fabricator stops being a series of binary questions and becomes a single exchange. Instead of "will this work," which produces a yes or a no and then another question three days later when the condition in the field turns out to be different, the answer is a range: any anchor in this family at this embedment works anywhere at least this far from an edge, and here is what happens if you cannot achieve that.
+Without a sweep, a contractor or a fabricator asks whether a configuration will work and I answer yes or no. The contractor then asks again three days later, when the condition in the field differs from the drawing. With a sweep, I give one answer in the form of a range: any anchor in this family at this embedment is adequate at any location that is at least a stated distance from an edge. I also state what happens if the contractor cannot achieve that distance.
 
-That is a better deliverable for everyone. It survives the discovery that the actual edge distance is smaller than the drawing said, it does not require a new engagement every time a dimension changes, and it puts the boundary of the acceptable region in the contractor's hands rather than in my inbox.
+A range is a more useful deliverable for the contractor and for me. Calculating a range is the same approach as the [parametric calculator](/articles/calculator-as-deliverable/) described in an earlier article, applied at a smaller scale and without developing a product. I perform the calculation once for a defined range of configurations. The range still applies when the actual edge distance is smaller than the dimension on the drawing, provided that it is not smaller than the minimum distance that the range states. It does not require a new engagement each time a dimension changes, and it allows the contractor to determine whether a field condition is acceptable without sending me another question.
 
-It is the same idea as the [parametric calculator](/articles/calculator-as-deliverable/), applied at a smaller scale and without building a product around it. The engineering is done once, thoroughly, across a defined range, instead of once per phone call.
+## A hazard in the automation itself
 
-## The failure mode of the automation itself
+Automating this kind of check introduces a specific hazard: a generated input file can produce incorrect results without any error message.
 
-There is a specific hazard in automating this kind of check, and it is worth naming because it produces wrong answers quietly.
+In the anchor design software I use, the design code and the unit system are stored in a different part of the file from the geometry and the loads. A person working in the interface does not see that separation, because the interface keeps the two parts consistent. A program that generates the input files has no such safeguard. The program can write a file whose loads are in one unit system while the file declares another unit system, or a file whose geometry was set up under one design code while the file declares a different design code.
 
-In the anchor design software I use, the design code and the unit system are stored separately from the calculation inputs. They live in a different part of the file from the geometry and the loads. That separation is invisible when you are working in the interface, because the interface keeps them consistent. It becomes very visible when a program generates input files, because it is entirely possible to write a file whose loads are in one unit system and whose envelope declares another, or whose geometry was set up under one design code while the file claims a different one.
+Each condition produces a complete, professional-looking report whose results are wrong by some factor. A reviewer who does not already suspect the error is unlikely to find it. For that reason, my sweep generator writes the design code and the unit system explicitly into every file it produces. The first check I make on any new batch is that one configuration run through the automation matches the same configuration built by hand in the interface. If the two results disagree, I do not use any result from the batch.
 
-Neither produces an error. Both produce a complete, professional-looking result that is wrong by a factor you would have to already suspect in order to notice. So the sweep generator asserts the code and the unit system on every single file it writes, and the first thing I check on any new batch is that one configuration, run through the automation, matches the same configuration built by hand in the interface. If those two disagree, nothing else in the batch is worth reading.
+That check takes ten minutes per batch, and I perform it on every batch before I use any result from the batch in a design that I sign. I use the script only to perform the arithmetic. I confirm that the arithmetic answers the correct question, review the results, and remain professionally responsible for them.
 
-That check costs ten minutes per batch and it is the reason I am willing to take professional responsibility for numbers that came out of a script. The automation runs the arithmetic. Deciding that the arithmetic is answering the right question is still the engineer's job, and there is no version of this where that changes.
-
-If you have a repeated anchorage condition, an equipment line that mounts to concrete in many configurations, or a design that keeps failing by a small margin, the range is usually more useful than the answer. That work sits inside my [analysis automation practice](/sap2000-ai-automation/).
+If you have a repeated anchorage condition, an equipment line that mounts to concrete in many configurations, or a design that keeps failing by a small margin, I can calculate the range of configurations that are acceptable for your condition.
