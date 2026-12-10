@@ -78,6 +78,62 @@ Titles and headings are plain statements of the subject. "How a Pile Resists a S
 - Do not use stacked triplets for rhythm ("The model converges. The plots look correct. The member checks report ratios.").
 - Do not refer to something discussed earlier by a shortened name. Write "the language model" or "the SAP2000 structural model" in full wherever "the model" could mean either.
 
+## Patterns from published lists of AI writing signs
+
+The following patterns appear in published catalogs of AI writing signs, including Wikipedia's "Signs of AI writing" (WikiProject AI Cleanup) and the tropes.fyi catalog. A second review of the articles in December 2026 found each of them in the articles.
+
+### Roadmap sentences
+
+Begin with the content. Do not write a sentence that announces what the article, a section, or the next paragraph will do, such as "This article describes the order in which I perform a review" or "This section describes how I verify a model." The title and the front matter description already tell the reader what the article covers. A reference to another article is acceptable when it gives the reader a reason to read that article.
+
+### Counting before a list, and lists written as prose
+
+Do not announce the number of items before giving them ("I can take small jobs for two reasons.", "A tool that I keep has three properties."), and do not disguise a list as paragraphs that begin "The first ...", "The second ..." or "First, ... Second, ...". When the content is a list, write a bulleted list introduced by a complete sentence that does not state the count. When the content is an argument, write connected paragraphs in which each point follows from the one before. A number that is a technical fact, such as "the curve has three regions", is acceptable.
+
+Do not reuse the same template sentence across articles. "Most repairs are one of a few general types" appeared in four articles.
+
+### Claims about what unnamed people think
+
+Do not write what unnamed people expect, believe, assume or underestimate ("larger than most people expect", "the one people underestimate", "Some people believe"). Do not make broad claims about practice in general ("Most projects have", "Many engineering offices rely on", "engineers commonly do this") unless the claim is common knowledge in the profession. State the fact itself. When the claim comes from my own practice, say so: "On most of my projects" or "In my experience".
+
+### Unsupported rankings
+
+Do not rank something as the most common, most important, most consequential or most frequently omitted without a basis. When the ranking comes from my own experience, say so ("The most common error I see in load combinations"). Otherwise state the fact without the ranking.
+
+### The closing paragraph
+
+Do not end articles with the same formula. Thirty one of fifty articles ended on a sentence of the form "That work is part of my [service]." Place the service page link in the body, in a sentence that has its own content, and end the article on the last piece of substance or on the practical information that a client needs, such as what to send.
+
+### Restating the same point
+
+Make each point once. Do not restate the thesis in different words later in the article, and do not repeat a distinctive phrase as a motif. When two sentences next to each other say the same thing, delete one.
+
+### Filler intensifiers
+
+Do not use an adverb only for emphasis. "exactly", "actually", "deliberately", "very", "really", "genuinely", "truly", "simply" and "quietly" are acceptable only when they carry literal meaning, as in "the restraints that the connection details actually provide" (as built, compared with as assumed) or "the run completes exactly one file". The checker reports these words for review.
+
+### Bold lead-in labels
+
+Do not begin a run of paragraphs or bullets with bold labels ("**Missing bracing.** ..."). Use a plain bulleted list, or ordinary paragraphs with clear topic sentences. Bold is acceptable for a term at its definition, and sparingly elsewhere.
+
+### Headings that begin with What, Why, How, When, Where or Which
+
+Use these headings sparingly: no more than two in an article. Before this rule, almost half of all headings began with one of these words, and every heading in some articles did. Write most headings as plain noun phrases that name the subject of the section ("Lateral resistance of the embedded post", "Information to send"). The checker reports an article with more than two.
+
+### Sentence rhythm
+
+Vary the length of sentences and paragraphs to fit the content. The rule against fragments does not require every sentence to be the same length. A short complete sentence is acceptable when it states a fact plainly. Paragraphs that are all about the same length, with sentences that are all about the same length, read as generated text. This is a matter for the reviewer to judge, and it is not a rule for the checker.
+
+### Patterns to avoid that the articles do not currently show
+
+The published lists also describe these patterns. The articles do not currently contain them, and new articles should not introduce them:
+- a phrase ending in "-ing" added to the end of a sentence to claim significance ("..., highlighting the importance of the review")
+- "from X to Y" used to join items that are not a real range
+- balanced hedging templates ("While X is true, Y is also important", "Whether you are a homeowner or a developer")
+- rotating synonyms for the same thing within a passage
+- invented labels presented as established technical terms
+- curly quotation marks, arrows, ellipsis characters and emoji
+
 ## Do not invent facts while fixing style
 
 When a sentence is rewritten for plain language, the rewrite must not add a duration, a count, a ratio, a number of years, a code section, a recommendation or a party that the original did not state. If a sentence contains only rhetoric, delete it. If it contains a fact, keep the fact in plain words.
