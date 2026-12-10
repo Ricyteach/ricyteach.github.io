@@ -1,31 +1,31 @@
 ---
 layout: article
 title: "Sometimes the Calculator Is the Deliverable"
-description: "Some clients need a tool that designs rather than one finished design. What a parametric structural calculator is, why it is harder to build than a one-off analysis, and when it is the right answer."
+description: "Some clients need a design tool that their staff can run for every order. This article describes what a parametric structural calculator is, why it is harder to build than a one-off analysis, and when a client should have one built."
 related:
   - "ai-toolkit"
   - "sap2000-ai-tool"
 service_page: "/structural-engineering/"
 ---
 
-Most engineering engagements end with a stamped set of calculations for one specific project. Some of the most useful work I do produces something else: a tool that designs, which the client and their own customers run over and over without coming back to me each time.
+Most engineering engagements end with a stamped set of calculations for one specific project. Some of my engagements end with a different deliverable: a design tool that the client and the client's own customers run for each new order without returning to me each time.
 
 ## The idea
 
-Picture a company that sells the same kind of structure in many variations: a carport line, a sign or scoreboard product, a racking system. Every order is a little different, different dimensions, different site, different wind and snow, different jurisdiction, but the engineering underneath is the same set of checks applied to different numbers. Paying an engineer to redo that analysis by hand for every order is slow and expensive. The better answer is to do the engineering once, thoroughly, and capture it in a calculator that produces a correct, defensible design for any valid combination of inputs.
+Consider a company that sells the same kind of structure in many variations, such as a carport line, a sign or scoreboard product, or a racking system. Each order has different dimensions, a different site, different wind and snow loads, and a different jurisdiction, but the engineering for every order is the same set of checks applied to different numbers. Paying an engineer to repeat that analysis by hand for every order is slow and expensive. The alternative is for the engineer to do the engineering once, thoroughly, and record it in a calculator that produces a correct, defensible design for any valid combination of inputs.
 
-I have built several of these. They take a configuration, the geometry, the loads, the applicable code, and return the member sizes, the connections, the foundations, the whole package, with the logic of a full structural analysis running underneath a simple input screen. The client's sales or engineering staff can quote and design in minutes instead of waiting days for a one-off analysis.
+I have built several of these calculators. Each one takes a configuration, which consists of the geometry, the loads, and the applicable code, and returns the member sizes, the connections, and the foundations. The calculator performs the checks of a full structural analysis, and the user enters the configuration on a simple input screen. The client's sales or engineering staff can quote and design in minutes instead of waiting days for a one-off analysis.
 
 ## Why a calculator is harder to build than a single design
 
-A calculator that anyone can run is a much more demanding thing to build than a single stamped calculation, and it is worth being honest about why.
+A calculator that anyone can run is much more demanding to build than a single stamped calculation, for the following reasons.
 
-When I design one structure, I apply judgment at every step. A calculator has to apply that judgment automatically, for inputs I have not personally seen, which means every input has to be bounded and validated, and the tool has to refuse the cases that fall outside the envelope it was designed for instead of quietly producing a wrong answer. The hard engineering is defining the boundaries of where the tool is allowed to operate and making sure it stays inside them. Encoding the relevant code provisions correctly across an entire market, with different wind and snow and seismic conditions, is its own substantial effort. And it all has to be version-controlled and documented, because a calculator that silently changes its answers between revisions is a liability rather than an asset.
+When I design one structure, I apply judgment at every step. A calculator has to apply that judgment automatically to inputs that I have not personally seen. I therefore have to bound and validate every input, and I have to program the calculator to reject any case outside the range it was designed for, so that it does not produce a wrong answer without warning. The most difficult engineering task is to define the limits within which the calculator is permitted to operate and to confirm that it stays within them. Encoding the relevant code provisions correctly across an entire market, with different wind, snow, and seismic conditions, is a substantial effort in itself. I also keep the calculator under version control and document it, because a calculator whose answers change between revisions without a record is a liability to the client.
 
-Done right, the calculator performs the engineering within a clearly defined envelope, and I stand behind that envelope the same way I would behind any deliverable.
+When the calculator is built correctly, it performs the engineering within clearly defined limits, and I am professionally responsible for its results within those limits in the same way that I am for any other deliverable.
 
 ## Where the automation work contributes
 
-This is where the tooling I have built for myself does the most good. The same ability to move quickly and reliably between a design description and a verified structural model, which is the basis of my [SAP2000 and broader automation work](/articles/ai-toolkit/), is what makes it practical to build and validate a parametric calculator across an entire product line. Running the underlying analysis a hundred ways to confirm that the calculator agrees with first-principles models at every corner of its input space used to be prohibitively tedious. It is no longer.
+The tooling I have built for my own practice is most useful on this kind of project. My [SAP2000 and broader automation work](/articles/ai-toolkit/) allows me to produce a verified structural model from a design description quickly and reliably, and that same capability makes it practical to build and validate a parametric calculator across an entire product line. To confirm that the calculator agrees with first-principles models at the extremes of its input ranges, I run the underlying analysis for many input combinations. Before I had this automation, that number of runs was too tedious to be practical.
 
-If you sell a repeatable engineered product and you are paying for the same analysis again and again, a calculator might be the most useful thing I can build for you. The deliverable is a tool your business keeps using. That kind of work falls under my [structural engineering services](/structural-engineering/).
+If you sell a repeatable engineered product and you are paying for the same analysis on every order, a calculator may be the most useful thing I can build for you, because your staff can run it for each later order within its defined limits. I build these calculators as part of my [structural engineering services](/structural-engineering/).

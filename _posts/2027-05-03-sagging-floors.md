@@ -8,19 +8,19 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-A marble placed on the floor rolls to one side of the room. A door that once closed now swings open on its own, or its top corner rubs the frame. A buyer feels the floor dip near the middle of a room. Sloping and sagging floors are common in older houses in the Dayton, Springfield, and Columbus areas, and the cause is usually somewhere other than the floor where the slope is noticed.
+A marble placed on the floor rolls to one side of the room. A door that once closed now swings open on its own, or its top corner rubs the frame. A buyer feels the floor dip near the middle of a room. Sloping and sagging floors are common in older houses in the Dayton, Springfield, and Columbus areas. The cause is usually in the framing or foundation below the floor, so I examine the framing and foundation below the room where the slope is noticed.
 
 ## Measure the slope
 
 A slope felt underfoot is real, but the sensation does not give its size or shape, so I measure it. A long level with a ruler, a digital level, or a laser level set up in the middle of the room gives the elevation of the floor at many points, and those readings show the shape of the floor.
 
-The number and spacing of points decide what the measurements can show. Readings along one wall cannot distinguish a floor that sags in the middle from a house that tilts as a whole, and readings across each room on every level can. The patterns differ:
+The number and spacing of points determine what the measurements can show. Readings along one wall cannot distinguish a floor that sags in the middle from a house that tilts as a whole, and readings across each room on every level can distinguish the two. The common patterns and what each one indicates are as follows:
 
-- A dip that is lowest near the middle of a span and rises toward the supports at each end is a sag, which points to the joists or the beam under that area.
-- A floor that drops steadily from one side of the house to the other, on every level, points to the foundation under the low side.
-- A floor that is low along one line through the house, with the low line repeated on the floor above, points to a beam or a line of posts under that line.
+- A dip that is lowest near the middle of a span and rises toward the supports at each end is a sag, which indicates that the cause is in the joists or the beam under that area.
+- A floor that drops steadily from one side of the house to the other, on every level, indicates that the cause is in the foundation under the low side.
+- A floor that is low along one line through the house, with the low line repeated on the floor above, indicates that the cause is in a beam or a line of posts under that line.
 
-I also measure the joists and beams that are visible from the basement or crawlspace: their size, spacing, span, and bearing, and any sag in the beam itself. Following the measured low area down to the framing and foundation below it is the method described in the article [Reading an Existing Structure Before You Analyze It](/articles/condition-assessment/).
+I also measure the joists and beams that are visible from the basement or crawlspace: their size, spacing, span, and bearing, and any sag in the beam itself. Tracing the measured low area down to the framing and foundation below it is the method described in the article [Assessing an Existing Structure Before Analyzing It](/articles/condition-assessment/).
 
 ## The common causes
 
@@ -38,15 +38,15 @@ I also measure the joists and beams that are visible from the basement or crawls
 
 Damaged wood is a further cause. Decay or insect damage at a sill plate or joist end allows the floor to drop at its edge.
 
-## Why jacking back to level is slow, and sometimes the wrong goal
+## Jacking a floor back to level
 
-When a beam or joists are raised with jacks, everything above them moves: walls, door frames, plaster, tile, plumbing, and the upper floors. Over decades those parts have adjusted to the sloped position. Lifting quickly cracks plaster and tile and can damage plumbing, so lifting is done in small increments over days or weeks, with the structure checked at each step.
+When a beam or joists are raised with jacks, everything above them moves: walls, door frames, plaster, tile, plumbing, and the upper floors. Over decades those parts have adjusted to the sloped position. Lifting quickly cracks plaster and tile and can damage plumbing, so the contractor lifts in small increments over days or weeks and checks the structure at each step.
 
-Raising a floor all the way to level is often unnecessary. Wood that has crept for decades will not straighten fully, and forcing it can split it. A floor that is held where it is with a firm support, with some of the sag removed, is frequently the better result. Before any lifting begins, the support beneath the jack has to be adequate, and the cause of the slope has to be corrected, or the floor will settle again.
+Raising a floor all the way to level is often unnecessary. Wood that has crept for decades will not straighten fully, and forcing it can split it. A floor that is firmly supported in its present position, with some of the sag removed, is frequently the better result. Before any lifting begins, the contractor has to provide adequate support beneath the jack and complete the repair designed for the cause of the slope. If the cause is not corrected, the floor will settle again.
 
 ## Repair the cause first
 
-Most repairs fall into a few general types, and the choice follows from the cause.
+Most repairs fall into a few general types, and the cause determines the choice.
 
 **Sistering** fastens a new joist alongside an undersized, notched, or damaged joist, over its full length where possible, and in most designs the new member reaches its own bearing at each end.
 
@@ -56,8 +56,8 @@ Most repairs fall into a few general types, and the choice follows from the caus
 
 **Restoring a removed post or repairing a splice** returns the beam to the support arrangement it was built for.
 
-Adding a jack post under a sagging floor leaves the cause in place. Unless the post bears on an adequate footing, and the cause of the sag is understood, the floor continues to move. An adjustable steel jack post left as a permanent support also has to be a type the building department accepts for that use.
+A jack post added under a sagging floor supports the floor at that point but does not correct the cause of the sag. Unless the post bears on an adequate footing, and the cause of the sag is understood, the floor continues to move. An adjustable steel jack post left as a permanent support also has to be a type the building department accepts for that use.
 
 ## What to send me
 
-Send photographs of the sloping floor, wide views of the room, and the framing below it, including any posts, beams, or cut joists. Include the approximate age of the house, any remodeling you know about, any inspection report, and any slope measurements you have taken, with their locations. The scope and the limits of a visual evaluation are on my [condition assessment page](/condition-assessment/).
+Send photographs of the sloping floor, wide views of the room, and the framing below it, including any posts, beams, or cut joists. Include the approximate age of the house, any remodeling you know about, any inspection report, and any slope measurements you have taken, with their locations. The scope and the limits of a visual evaluation are described on my [condition assessment page](/condition-assessment/).

@@ -29,20 +29,20 @@ Articles are a modest part of local search ranking. Published local search surve
 |---|---|---|---|
 | 1 | Why I Built an AI Tool That Writes SAP2000 Models | /articles/sap2000-ai-tool/ | Jun 29, 2026 |
 | 2 | Beyond SAP2000: Building an AI Toolkit Across the Whole Deliverable | /articles/ai-toolkit/ | Jul 6, 2026 |
-| 3 | What CANDE Is, and When You Actually Need It | /articles/what-is-cande/ | Jul 13, 2026 |
-| 4 | I Built a CANDE Preprocessor with an AI, Before That Was Easy | /articles/cande-editor/ | Jul 20, 2026 |
-| 5 | Then I Did It Again, With an Even Worse File Format | /articles/teaching-ai-file-formats/ | Jul 27, 2026 |
+| 3 | What CANDE Is, and When You Need It | /articles/what-is-cande/ | Jul 13, 2026 |
+| 4 | Building a CANDE Preprocessor with Artificial Intelligence in Early 2025 | /articles/cande-editor/ | Jul 20, 2026 |
+| 5 | Teaching a Language Model the LPile Input Format | /articles/teaching-ai-file-formats/ | Jul 27, 2026 |
 | 6 | Sometimes the Calculator Is the Deliverable | /articles/calculator-as-deliverable/ | Aug 3, 2026 |
 | 7 | Using AI to Check an Engineer's Work | /articles/ai-checking-work/ | Aug 10, 2026 |
-| 8 | Where Is the Neutral Axis, Really? | /articles/where-is-the-neutral-axis/ | Aug 17, 2026 |
-| 9 | The Buckling Mode Hot-Rolled Intuition Misses | /articles/distortional-buckling-dsm/ | Aug 24, 2026 |
-| 10 | Cold-Formed Steel Is Not Just Thin Hot-Rolled Steel | /articles/cold-formed-steel/ | Aug 31, 2026 |
-| 11 | How a Pile Resists a Sideways Shove | /articles/laterally-loaded-piles/ | Sep 7, 2026 |
-| 12 | When the Dirt Is Not Good Enough | /articles/ground-improvement/ | Sep 14, 2026 |
-| 13 | When Do You Actually Need PLAXIS? | /articles/when-you-need-plaxis/ | Sep 21, 2026 |
-| 14 | Why I Take the Jobs Big Firms Turn Down | /articles/small-projects/ | Sep 28, 2026 |
-| 15 | What a Shop Drawing Review Actually Checks | /articles/shop-drawing-review/ | Oct 5, 2026 |
-| 16 | Reading an Existing Structure Before You Analyze It | /articles/condition-assessment/ | Oct 12, 2026 |
+| 8 | Where the Neutral Axis Is Located in a Cracked Concrete Beam | /articles/where-is-the-neutral-axis/ | Aug 17, 2026 |
+| 9 | Distortional Buckling and the Direct Strength Method | /articles/distortional-buckling-dsm/ | Aug 24, 2026 |
+| 10 | Cold-Formed Steel Is a Separate Discipline From Hot-Rolled Steel | /articles/cold-formed-steel/ | Aug 31, 2026 |
+| 11 | How a Pile Resists Lateral Load | /articles/laterally-loaded-piles/ | Sep 7, 2026 |
+| 12 | Ground Improvement for Sites with Poor Soil | /articles/ground-improvement/ | Sep 14, 2026 |
+| 13 | When a Project Needs PLAXIS | /articles/when-you-need-plaxis/ | Sep 21, 2026 |
+| 14 | Why I Take the Small Jobs That Larger Firms Decline | /articles/small-projects/ | Sep 28, 2026 |
+| 15 | What a Shop Drawing Review Checks | /articles/shop-drawing-review/ | Oct 5, 2026 |
+| 16 | Assessing an Existing Structure Before Analyzing It | /articles/condition-assessment/ | Oct 12, 2026 |
 
 The title of article 7 originally ended with a contrast pair. It was changed during the language rule editing pass. The slug is unchanged.
 
@@ -59,29 +59,29 @@ Jekyll is configured with `future: false`, so each written article becomes visib
 | Number | Title | Slug | Date | Audience | Service page | Status |
 |---|---|---|---|---|---|---|
 | 17 | Bowing Basement Walls: Causes, Measurement, and Repair | /articles/bowing-basement-walls/ | Oct 19, 2026 | Owners | /condition-assessment/ | Written |
-| 18 | Why Anchors Fail, and Which Failure Decides the Design | /articles/concrete-anchorage-failure-modes/ | Oct 26, 2026 | Specialty | /structural-engineering/ | Written |
-| 19 | Reading Cracks in Brick and Block Walls | /articles/masonry-cracks/ | Nov 2, 2026 | Owners | /condition-assessment/ | Written |
+| 18 | Failure Modes of Anchors in Concrete | /articles/concrete-anchorage-failure-modes/ | Oct 26, 2026 | Specialty | /structural-engineering/ | Written |
+| 19 | Interpreting Cracks in Brick and Block Walls | /articles/masonry-cracks/ | Nov 2, 2026 | Owners | /condition-assessment/ | Written |
 | 20 | When the Software Has No Scripting Interface | /articles/running-legacy-software/ | Nov 9, 2026 | Tooling | /sap2000-ai-automation/ | Written |
 | 21 | Removing a Wall | /articles/removing-a-wall/ | Nov 16, 2026 | Owners | /structural-engineering/ | Written |
-| 22 | The Load Combination Is the Design | /articles/load-combinations/ | Nov 23, 2026 | Engineers | /structural-engineering/ | Written |
+| 22 | Defining Load Cases and Load Combinations Before the Analysis | /articles/load-combinations/ | Nov 23, 2026 | Engineers | /structural-engineering/ | Written |
 | 23 | Rot, Insects, and Water: Evaluating Damaged Wood Framing | /articles/damaged-wood-framing/ | Nov 30, 2026 | Owners | /condition-assessment/ | Written |
-| 24 | A Hundred Anchor Configurations Instead of One | /articles/automating-anchor-checks/ | Dec 7, 2026 | Tooling | /sap2000-ai-automation/ | Written |
-| 25 | Wind on Structures That Are Mostly Air | /articles/wind-open-structures/ | Dec 14, 2026 | Specialty | /solar-racking/ | Written |
-| 26 | Teaching a Program Which Loads Help and Which Hurt | /articles/automating-load-combinations/ | Dec 21, 2026 | Tooling | /sap2000-ai-automation/ | Written |
+| 24 | Automating Anchor Checks Across Many Configurations | /articles/automating-anchor-checks/ | Dec 7, 2026 | Tooling | /sap2000-ai-automation/ | Written |
+| 25 | Wind Loads on Open Structures | /articles/wind-open-structures/ | Dec 14, 2026 | Specialty | /solar-racking/ | Written |
+| 26 | Automating Load Combinations: Favorable and Unfavorable Loads | /articles/automating-load-combinations/ | Dec 21, 2026 | Tooling | /sap2000-ai-automation/ | Written |
 | 27 | What a Calculation Package Is For | /articles/calculation-package/ | Dec 28, 2026 | Engineers | /structural-engineering/ | Written |
 | 28 | When a Report Says to Call a Structural Engineer | /articles/call-a-structural-engineer/ | Jan 4, 2027 | Owners | /condition-assessment/ | Written |
 | 29 | Drawings Written in Python | /articles/drawings-from-code/ | Jan 11, 2027 | Tooling | /structural-engineering/ | Written |
 | 30 | Underpinning a House with Helical Piles | /articles/helical-piles/ | Jan 18, 2027 | Owners | /geotechnical-fea/ | Written |
-| 31 | Piles Get Weaker When You Put Them Close Together | /articles/pile-group-effects/ | Jan 25, 2027 | Engineers | /geotechnical-fea/ | Written |
-| 32 | Solar Panels on an Existing Roof: What the Structural Letter Checks | /articles/rooftop-solar-letter/ | Feb 1, 2027 | Specialty | /solar-racking/ | Written |
+| 31 | Lateral Resistance of Piles in Closely Spaced Groups | /articles/pile-group-effects/ | Jan 25, 2027 | Engineers | /geotechnical-fea/ | Written |
+| 32 | Solar Panels on an Existing Roof: What the Engineer Checks for the Structural Letter | /articles/rooftop-solar-letter/ | Feb 1, 2027 | Specialty | /solar-racking/ | Written |
 | 33 | One Calculator for an Entire Product Line | /articles/product-line-calculator/ | Feb 8, 2027 | Tooling | /solar-racking/ | Written |
 | 34 | After a Fire: Evaluating Fire-Damaged Framing | /articles/fire-damaged-framing/ | Feb 15, 2027 | Owners | /condition-assessment/ | Written |
-| 35 | The Calculation Sheet Nobody Wants to Change | /articles/legacy-calc-sheets/ | Feb 22, 2027 | Tooling | /sap2000-ai-automation/ | Written |
-| 36 | What I Look For When I Review Somebody Else's Design | /articles/how-peer-review-works/ | Mar 1, 2027 | Engineers | /structural-engineering/ | Written |
+| 35 | Running an Old Calculation Sheet Without Changing It | /articles/legacy-calc-sheets/ | Feb 22, 2027 | Tooling | /sap2000-ai-automation/ | Written |
+| 36 | What I Check When I Review Another Engineer's Design | /articles/how-peer-review-works/ | Mar 1, 2027 | Engineers | /structural-engineering/ | Written |
 | 37 | Post Frame Buildings Are Engineered Differently | /articles/post-frame-buildings/ | Mar 8, 2027 | Owners | /structural-engineering/ | Written |
-| 38 | One Buried Structure Run Tells You Almost Nothing | /articles/cande-parametric-sweeps/ | Mar 15, 2027 | Tooling | /cande-buried-structures/ | Written |
-| 39 | Tall Poles and Light Nets: Sports Netting Structures | /articles/sports-netting-structures/ | Mar 22, 2027 | Specialty | /shop-drawing-review/ | Written |
-| 40 | Does This Abutment Actually Need Seismic Detailing? | /articles/abutment-seismic-design/ | Mar 29, 2027 | Engineers | /geotechnical-fea/ | Written |
+| 38 | Parametric Sweeps for Buried Structure Analysis | /articles/cande-parametric-sweeps/ | Mar 15, 2027 | Tooling | /cande-buried-structures/ | Written |
+| 39 | Structural Design of Sports Netting Poles and Foundations | /articles/sports-netting-structures/ | Mar 22, 2027 | Specialty | /shop-drawing-review/ | Written |
+| 40 | Determining Whether a Bridge Abutment Needs Seismic Detailing | /articles/abutment-seismic-design/ | Mar 29, 2027 | Engineers | /geotechnical-fea/ | Written |
 | 41 | Ballast, Uplift, and the Roof Underneath | /articles/ballasted-rooftop-arrays/ | Apr 5, 2027 | Specialty | /solar-racking/ | Written |
 | 42 | When a Two-Dimensional Frame Model Is Enough | /articles/two-dimensional-frame-models/ | Apr 12, 2027 | Tooling | /sap2000-ai-automation/ | Written |
 | 43 | Foundations for Tanks | /articles/tank-foundations/ | Apr 19, 2027 | Specialty | /structural-engineering/ | Written |
@@ -109,7 +109,7 @@ The most common foundation question in older Ohio housing stock with concrete bl
 
 Internal links: /articles/condition-assessment/, /articles/small-projects/. Service page: /condition-assessment/.
 
-### 19. Reading Cracks in Brick and Block Walls
+### 19. Interpreting Cracks in Brick and Block Walls
 
 Crack patterns in brick veneer and concrete block, written for an owner preparing to sell or a buyer reading an inspection report. Shrinkage and thermal cracks, cracks that follow mortar joints in a stair-step pattern, vertical cracks through the units, horizontal cracks, and tapered cracks that are wider at one end. What width, direction, and taper suggest about the cause, and the limits of reading a crack from a photograph. Old, stable movement versus active movement, and how a painted or patched crack that has reopened answers that. Brick veneer is usually a curtain in front of the structure rather than the structure itself, so cracked veneer and a cracked foundation are different questions. Monitoring as a way to answer the question of activity over a season. Drainage and downspout discharge as the most common practical recommendation.
 
@@ -127,7 +127,7 @@ Deteriorated sill plates, rim joists, joist ends, and studs at the base of walls
 
 Internal links: /articles/condition-assessment/, /articles/small-projects/. Service page: /condition-assessment/.
 
-### 25. Wind on Structures That Are Mostly Air
+### 25. Wind Loads on Open Structures
 
 Carports, canopies, shade structures, sports netting, freestanding signs, and ground-mount racking are all open structures, and the wind provisions that apply to them are not the enclosed building provisions most engineers use daily. Explain the distinction between an enclosed building, a partially enclosed building, an open building, and the other structures category, and why applying enclosed building pressure coefficients to an open frame produces the wrong answer in both directions depending on the case. Cover net pressure acting on both faces of an open element, the way effective wind area changes the coefficient, solidity ratio for nets and lattice, and why uplift usually governs on a light structure where the dead load is small. Do not reproduce specific coefficient values. Point at the governing standard and edition.
 
@@ -145,7 +145,7 @@ Helical piles resist load through bearing on the helix plates rather than primar
 
 Internal links: /articles/laterally-loaded-piles/, /articles/ground-improvement/. Service page: /geotechnical-fea/.
 
-### 32. Solar Panels on an Existing Roof: What the Structural Letter Checks
+### 32. Solar Panels on an Existing Roof: What the Engineer Checks for the Structural Letter
 
 Written for solar permit designers and installers who need a structural letter for a residential rooftop array. The questions the letter answers: whether the existing rafters or trusses accept the added dead load, what wind uplift does at the attachments and whether the attachment withdrawal capacity into the framing is adequate, how roof zones near edges and corners change the attachment spacing, and how snow interacts with panels. Explain what information makes the letter fast (rafter size, spacing, span, roof pitch, attachment product, layout) and why photographs of the attic framing settle most questions. Explain the limits of a letter based on photographs. Do not quote fees or turnaround promises beyond what is stated on the service page.
 
@@ -169,7 +169,7 @@ Pole barns, post frame garages, and post frame homes, written for owners and bui
 
 Internal links: /articles/laterally-loaded-piles/, /articles/wind-open-structures/. Service page: /structural-engineering/.
 
-### 39. Tall Poles and Light Nets: Sports Netting Structures
+### 39. Structural Design of Sports Netting Poles and Foundations
 
 Written for netting fabricators and installers. A sports netting system is a set of tall cantilevered poles whose demand is almost entirely wind on a porous net, plus the net tension itself. Cover solidity of the net and how it enters the wind calculation, the load case with the net raised versus lowered or removed, pole design for combined bending and axial load, and the drilled pier foundation, which is a lateral load problem. Describe what a review of a fabricator's pole and pier drawing checks, connecting to the shop drawing review article. No client or facility names.
 

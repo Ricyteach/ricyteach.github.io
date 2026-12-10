@@ -1,50 +1,50 @@
 ---
 layout: article
-title: "Why Anchors Fail, and Which Failure Decides the Design"
-description: "Anchorage to concrete has six or seven distinct failure modes, and the anchor itself is rarely the weakest one. Edge distance, spacing, and whether the concrete is cracked usually decide the answer."
+title: "Failure Modes of Anchors in Concrete"
+description: "Anchorage to concrete has eight distinct failure modes, five in tension and three in shear, and steel failure of the anchor rarely governs. Edge distance, spacing, and whether the concrete is cracked usually determine the governing capacity."
 related:
   - "cold-formed-steel"
 service_page: "/structural-engineering/"
 ---
 
-A base plate calculation that checks out perfectly can still fail the anchorage check by a wide margin, and the engineers who are surprised by that are usually thinking about the wrong element. The bolt is a piece of steel with a known strength and a simple calculation behind it. The concrete it is embedded in is the part that decides most designs.
+A base plate calculation can show adequate capacity while the anchorage check for the same connection fails by a wide margin. Engineers who are surprised by that result have usually concentrated on the anchor bolt. The capacity of the bolt is found by a simple calculation from the known strength of its steel. In most designs, the concrete in which the bolt is embedded has a lower capacity than the bolt, and the concrete governs the design.
 
-Anchorage to concrete is governed by a set of distinct failure modes that have to be checked separately, in tension and again in shear, and then checked together for combined loading. Each one describes a different way the assembly comes apart, and the governing mode is frequently the one people do not compute.
+Anchorage to concrete is governed by a set of distinct failure modes, each of which describes a different way in which the assembly fails. Designers frequently omit the mode that governs, so the engineer has to check each mode separately in tension and again in shear, and then check the combined loading.
 
 ## The tension failure modes
 
-**Steel failure of the anchor.** The bolt or rod yields and fractures in tension. This is the calculation everyone does first, and it is the one that governs least often.
+**Steel failure of the anchor.** The bolt or rod yields and fractures in tension. This mode governs less often than any of the others, although it is usually the first one that engineers calculate.
 
-**Concrete breakout.** A cone of concrete pulls out around the anchor, radiating outward and upward from the embedded end to the surface. The capacity depends on the embedment depth, the concrete strength, and, critically, on how much concrete is actually present around the anchor. An anchor near an edge has a truncated cone, and a group of anchors close together has overlapping cones that cannot each develop their full capacity.
+**Concrete breakout.** A cone of concrete pulls out around the anchor. The failure surface radiates outward and upward from the embedded end of the anchor to the surface of the concrete. The capacity depends on the embedment depth, the concrete strength, and the amount of concrete that is present around the anchor. An anchor near an edge has a truncated cone, and anchors in a closely spaced group have overlapping cones that cannot each develop their full capacity.
 
-**Pullout.** The anchor slips out of the concrete without taking a cone with it, because the bearing area of the head or the mechanical interlock is not sufficient to develop the concrete. This is the mode that depends most directly on the specific anchor product.
+**Pullout.** The anchor slips out of the concrete without taking a cone with it, because the bearing area of the head or the mechanical interlock is not sufficient to develop the concrete. Pullout depends more directly on the specific anchor product than any other mode does.
 
-**Bond failure.** For adhesive anchors, the bond between the adhesive and the concrete fails along the length of the embedment. Bond strength varies with the adhesive, with installation conditions including hole cleaning and moisture, with temperature, and with whether the concrete is cracked. It is the mode most sensitive to how carefully the anchor was installed, which is an uncomfortable thing to depend on.
+**Bond failure.** For adhesive anchors, the bond between the adhesive and the concrete fails along the length of the embedment. Bond strength varies with the adhesive, with installation conditions including hole cleaning and moisture, with temperature, and with whether the concrete is cracked. Bond failure is the mode most sensitive to how carefully the anchor was installed.
 
-**Side face blowout.** For a deeply embedded anchor close to an edge, the concrete spalls sideways off the face near the anchor head, without a full cone forming. This one governs rarely and is easy to forget entirely.
+**Side face blowout.** For a deeply embedded anchor close to an edge, the concrete spalls sideways off the face near the anchor head, without a full cone forming. Side face blowout rarely governs, and it is easily overlooked.
 
 ## The shear failure modes
 
-**Steel failure in shear.** The anchor shears off. Again, straightforward, and again, seldom governing.
+**Steel failure in shear.** The anchor shears off. The calculation is simple, and this mode seldom governs.
 
-**Concrete breakout in shear.** The anchor pushes a wedge of concrete out toward a free edge. This depends heavily on the edge distance in the direction of the shear, and it is the mode that punishes an anchor placed close to the edge of a slab or a pier.
+**Concrete breakout in shear.** The anchor pushes a wedge of concrete out toward a free edge. The capacity depends heavily on the edge distance in the direction of the shear, and it is low for an anchor placed close to the edge of a slab or a pier.
 
-**Pryout.** A short, stiff anchor rotates under shear and levers a piece of concrete out on the side away from the load. It governs for short embedments, which makes it the shear mode that most often surprises people designing a shallow anchorage.
+**Pryout.** A short, stiff anchor rotates under shear and pries a piece of concrete out on the side away from the load. Pryout governs for short embedments, so it is the shear mode that designers of shallow anchorages most often fail to anticipate.
 
-## What actually decides the answer
+## The inputs that determine the governing capacity
 
-Three inputs do most of the work.
+Three inputs have the largest effect on the result.
 
-Edge distance and spacing govern more anchorages than anchor diameter does. The breakout capacity is a function of the volume of concrete available to resist, so moving an anchor an inch further from an edge can do more than going up a bolt size. When a contractor calls to ask whether a larger anchor will solve a failing check, the honest answer is often that a larger anchor makes almost no difference and relocating the anchor makes all of it.
+Edge distance and spacing govern more anchorages than anchor diameter does. The breakout capacity is a function of the volume of concrete available to resist the load, so moving an anchor an inch farther from an edge can increase the capacity more than increasing the bolt by one size. When a contractor calls to ask whether a larger anchor will correct a failing check, my answer is often that a larger anchor changes the result very little and that relocating the anchor changes the result much more.
 
-Cracked versus uncracked concrete changes the numbers substantially. Concrete that is cracked in service, which includes most concrete in a tension region under service loads, has lower breakout and bond capacity than uncracked concrete, and the distinction is an explicit input to the calculation rather than a refinement. Assuming uncracked concrete when the section will be cracked is one of the more common ways to produce an unconservative anchorage.
+The choice between cracked and uncracked concrete changes the calculated capacities substantially. Concrete that is cracked in service, which includes most concrete in a tension region under service loads, has lower breakout and bond capacity than uncracked concrete, and the crack condition is an explicit input to the calculation. Assuming uncracked concrete when the section will be cracked is one of the more common causes of an unconservative anchorage design.
 
-Embedment depth trades against everything else. Deeper embedment increases breakout capacity and reduces pryout, and at some depth the failure mode shifts to steel, which is where you generally want it, because steel failure is ductile and predictable while concrete breakout is neither. Designing so that the anchor governs rather than the concrete is a deliberate objective, and for some structures it is a code requirement rather than a preference.
+Embedment depth changes the capacity of several modes at once, and so it affects which mode governs. Deeper embedment increases breakout capacity and makes pryout less likely to govern. At some depth the governing mode changes to steel failure, which is generally the preferred mode, because steel failure is ductile and predictable and concrete breakout is brittle and less predictable. An engineer may deliberately design the anchorage so that the anchor steel governs, and for some structures the governing design code requires that result.
 
-## Why the base plate calculation misleads
+## What the base plate calculation does not check
 
-The base plate analysis asks whether the plate can distribute the load and whether the weld and the bolt can take it. It is a steel problem with steel answers, and everything in it is comfortable and familiar. The anchorage asks a completely different question: whether this particular piece of concrete, with this geometry, this edge condition, this reinforcement, and this crack state, can develop the force the steel wants to deliver.
+In the base plate analysis the engineer checks whether the plate can distribute the load and whether the weld and the bolt can resist it. Every element in that analysis is steel, and the methods are familiar. In the anchorage check the engineer determines something different: whether the particular piece of concrete, with its geometry, edge condition, reinforcement, and crack state, can develop the force that the steel delivers to it.
 
-The same disconnect appears in [thin material connections](/articles/cold-formed-steel/), where the limit states belong to the sheet rather than to the fastener. In both cases, the fastener is the thing you specify and the material around it is the thing that fails.
+The same separation appears in [thin material connections](/articles/cold-formed-steel/), where the limit states are failures of the sheet around the fastener. In both kinds of connection, the engineer has to check the material around the fastener as well as the fastener itself.
 
-If you have equipment, a sign, a rail, or a base plate that has to attach to existing concrete, the anchorage is worth getting a second look at, particularly if it sits near an edge or in a group. That work falls under my [structural engineering services](/structural-engineering/).
+If you have equipment, a sign, a rail, or a base plate that has to attach to existing concrete, I recommend an independent check of the anchorage, particularly if the anchors are near an edge or in a group. That work is part of my [structural engineering services](/structural-engineering/).

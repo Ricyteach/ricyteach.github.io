@@ -1,59 +1,57 @@
 ---
 layout: article
 title: "Where I Stop Automating"
-description: "The closing article on tooling, and the counterweight to the tooling articles. The specific decisions that stay with the engineer, and why the half of the work that got faster is not the half you are hiring."
+description: "This closing article on tooling describes the specific decisions that remain with the engineer: what the structure is, which soil model to use, whether a result is believable, and who is responsible for the result. The tooling has not made those decisions faster, and they are the service that a client engages an engineer to provide."
 related:
   - "ai-toolkit"
   - "calculation-package"
 service_page: "/sap2000-ai-automation/"
 ---
 
-This series has spent a lot of words on tools. Generating model input, driving programs that cannot be scripted, sweeping analyses across ranges, producing drawings from code, reading calculation sheets nobody wants to change. It would be reasonable to finish with an article about what comes next.
+The articles in this series have described many tools: tools that generate model input, operate programs that cannot be scripted, run analyses across ranges of inputs, produce drawings from code, and read calculation sheets that nobody wants to change.
 
-Instead I want to be specific about the boundary, because the tooling is only defensible if the boundary is real, and a boundary that is asserted rather than described is not worth much.
+This closing article describes the specific work that I do not automate. My use of the tooling is defensible only if that limit exists in practice, and a reader can judge that only from a specific description.
 
 ## Deciding what the structure is
 
-Nothing I have built participates in this and nothing I expect to build will.
+None of the tools I have built is used in this decision, and I do not expect to build a tool that makes this decision.
 
-Before there is a model there is a decision about what is being modeled. A contractor sends photographs, a partial set of drawings from 1974, and a description of what they want to do. Somewhere between those inputs and an analysis there is a judgment about what the structure actually is: which elements are participating, which are along for the ride, where the load goes, what is holding it up now and whether that mechanism will still exist after the work.
+Before I build a model, I have to decide what is being modeled. A contractor sends photographs, a partial set of drawings from 1974, and a description of the intended work. Between receiving that information and running an analysis, I make a judgment about what the structure actually is: which elements resist load, which elements are present but resist none, what path the load follows, what supports the structure now, and whether that support mechanism will still exist after the work.
 
-That judgment determines everything downstream, it is frequently made with incomplete information, and it is not a calculation. Two competent engineers can look at the same building and identify different load paths, and the conversation that resolves it is engineering in its purest form.
+That judgment determines every later step of the analysis. I frequently have to make it with incomplete information, and it cannot be reduced to a calculation. Two competent engineers can examine the same building and identify different load paths, and they resolve the difference through discussion and engineering judgment.
 
 ## Choosing the soil model
 
-Geotechnical work has a version of this that is sharper, because the choice is explicit and the consequences are large.
+Geotechnical work requires a similar decision, and in geotechnical work the choice is explicit and its consequences are large.
 
-A finite element analysis of soil requires a constitutive model and its parameters. A simple model is appropriate for some problems and badly misleading for others. An advanced model represents stiffness behavior more faithfully and requires parameters that the geotechnical report may not contain. Choosing between them, and justifying the parameters against whatever data actually exists, is the analysis. The software that solves the resulting system is doing arithmetic.
+A finite element analysis of soil requires a constitutive model and its parameters. A simple model is appropriate for some problems and gives badly misleading results for others. An advanced model represents stiffness behavior more accurately and requires parameters that the geotechnical report may not contain. Choosing between the models, and justifying the parameters against the data that actually exists, is the engineer's work in the analysis. After the engineer has made those choices, the software solves the resulting system of equations.
 
-Nothing about that choice is automatable, because it depends on what the soil data supports, what the design is sensitive to, and how much conservatism the situation warrants. Those are three judgments, and the last one is partly about consequences rather than about soil.
+I cannot automate that choice, because it depends on what the soil data supports, which results the design is sensitive to, and how much conservatism the situation warrants. Each of those is a separate judgment, and the third depends partly on consequences that are unrelated to the soil.
 
 ## Deciding whether a result is believable
 
-This is the boundary that matters most in daily practice, and it is the one people underestimate.
+Of the decisions described in this article, this one is the most important in daily practice, and it is the one people underestimate.
 
-Every program I use will produce a result. It will produce a result when the input is sound and when it is not. It will produce a beautifully rendered deflected shape for a model with a support in the wrong place, a plausible thrust for a buried structure with a backfill modulus off by a factor, and a clean set of member ratios for a frame that was never loaded in the governing direction.
+Every program I use produces a result whether the input is sound or unsound. A program will display a well rendered deflected shape for a model with a support in the wrong place, a plausible thrust for a buried structure whose backfill modulus is substantially wrong, and a set of member ratios that all appear acceptable for a frame that was never loaded in the governing direction.
 
-There is no internal signal. The only detection mechanism is an engineer looking at the answer and asking whether the physics is right: is that deflection possible, does the reaction total match the applied load, is the moment diagram the shape it should be for that loading, did the failure occur where failure should occur. That check is fast, it is unglamorous, and it is the single most important thing I do.
+The program gives no indication that such a result is wrong. The error is detected only when an engineer examines the answer and checks it against the physics: whether the deflection is possible, whether the total of the reactions equals the applied load, whether the moment diagram has the correct shape for the loading, and whether failure occurred where it should occur. That check takes little time.
 
-Automation makes it more important rather than less. When a batch produces eighty results overnight, nobody reads eighty results carefully. So the habit has to become structural: check the physics on a sample from every batch, verify extracted numbers against what the program displays, and treat any batch where the sample disagrees as entirely untrustworthy rather than mostly fine. I described that discipline throughout this series because it is the thing that makes the rest of it usable.
+Automation increases the importance of that check. When a batch produces eighty results overnight, nobody reads all eighty results carefully. I therefore make the check a fixed part of the procedure. I check the physics on a sample from every batch, I verify extracted numbers against what the program displays, and when the sample disagrees I treat every result in that batch as untrustworthy. I described that procedure throughout this series because the other tools are usable only when it is followed.
 
 ## Taking responsibility for the result
 
-Then there is the part that is not a technical boundary at all.
+The remaining limit concerns professional responsibility, and it is separate from the technical limits described above.
 
-When I sign a drawing or a calculation package, I am stating that I am professionally responsible for it. That responsibility does not divide. There is no portion of it that belongs to a tool, no reduction for the parts that were generated, and no defense available to me that begins with an explanation of how the software works. If it is wrong, it is my error, in front of a licensing board and anyone else who asks.
+When I sign a drawing or a calculation package, I am stating that I am professionally responsible for it. That responsibility covers the whole document, including the parts that the tools generated. An explanation of how the software works is not a defense for an error in the work. If the work contains an error, I am responsible for it to a licensing board and to anyone else who asks about it.
 
-That is the correct arrangement, and it is the reason the tools are built the way they are. Every one of them is designed so that a human can check its output, because I have to be able to check its output. A tool whose results I could not independently verify would be useless to me regardless of how good it was, since I would have no basis for putting my name on the answer.
+I consider that the correct arrangement, and it is the reason I build the tools the way I do. I design every tool so that its output can be checked independently, because I check that output before I sign the work. A tool whose results I could not verify independently would be useless to me however good its results were, because I would have no basis for signing the answer.
 
-## What you are actually hiring
+## What a client hires
 
-The tooling has made the mechanical half of engineering considerably faster. The model assembly, the file formats, the repeated runs, the report formatting, the cross-referencing: all of it takes a fraction of the time it used to, and that is a real benefit that shows up in schedules and in fees.
+The tooling has made the mechanical part of engineering considerably faster. Model assembly, file format handling, repeated runs, report formatting, and cross-referencing all take a fraction of the time they used to take, and that benefit appears in schedules and in fees.
 
-It has not touched the other half. Deciding what the structure is, choosing how to represent the soil, recognizing that an answer is wrong, knowing which limit state actually governs, and standing behind the result: none of that is faster than it was, and none of it is going to be.
+The tooling has not changed the other part of the work. Deciding what the structure is, choosing how to represent the soil, recognizing that an answer is wrong, knowing which limit state actually governs, and taking responsibility for the result all take as long as they did before, and I do not expect them to become faster.
 
-A client hiring this practice is hiring the second half. The first half is the reason I can take on the [smaller bounded work](/articles/small-projects/) that larger firms decline, and the reason a parametric study is affordable rather than prohibitive. But the deliverable is judgment, documented well enough that somebody else can [check it](/articles/calculation-package/), and signed by the engineer who exercised it.
+A client who engages me is paying for these decisions. The faster mechanical part is the reason I can accept the [smaller bounded work](/articles/small-projects/) that larger firms decline, and the reason a client can afford a parametric study. The deliverable documents my engineering judgment in enough detail for another engineer to [check it](/articles/calculation-package/), and I sign it as the engineer responsible.
 
-That was the argument at the start of this series, when I wrote about the [first tool I built](/articles/ai-toolkit/), and after many articles about tooling it is still the argument. The tools are worth having. They are not what you are paying for.
-
-That distinction is the basis of how I work, across [analysis automation](/sap2000-ai-automation/) and everything else in the practice.
+I made the same argument near the start of this series, in [Beyond SAP2000: Building an AI Toolkit Across the Whole Deliverable](/articles/ai-toolkit/), and I apply it in my [analysis automation](/sap2000-ai-automation/) work and in every other part of the practice.

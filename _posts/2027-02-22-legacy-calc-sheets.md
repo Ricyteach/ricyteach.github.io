@@ -1,57 +1,57 @@
 ---
 layout: article
-title: "The Calculation Sheet Nobody Wants to Change"
-description: "Every engineering office has a calculation sheet built years ago by someone who has left, still in use because it works, untouched because nobody wants to break it. Reading one, changing an input, and sweeping it across a range without rebuilding it."
+title: "Running an Old Calculation Sheet Without Changing It"
+description: "Many engineering offices rely on a calculation sheet that was built years ago by an engineer who has since left, and that nobody is willing to modify. This article explains how such a sheet can be read, run with new inputs, and run across a range of inputs without rebuilding it."
 related:
   - "calculator-as-deliverable"
   - "running-legacy-software"
 service_page: "/sap2000-ai-automation/"
 ---
 
-Every engineering office has one. A calculation sheet, usually in a mathematics package or a spreadsheet, built a decade ago by an engineer who has since left the firm. It produces correct answers. It has been checked against hand calculations and against real projects more times than anyone has counted. Nobody fully understands how it works anymore, and nobody wants to be the person who changes something and finds out later that they broke it.
+Many engineering offices rely on a calculation sheet, usually written in a mathematics package or a spreadsheet, that was built a decade ago by an engineer who has since left the firm. The results of the sheet have been correct on the projects for which the office has used it, and the engineers in the office have checked it against hand calculations and against real projects many times. Nobody in the office fully understands how it works anymore, and nobody is willing to change it and risk introducing an error that is discovered later.
 
-So it stays. It gets opened, one input gets changed, the answer gets copied into a report, and it gets closed again. It is one of the most valuable assets in the office and it is treated like unexploded ordnance.
+The office therefore continues to use the sheet without modification. An engineer opens it, changes one input, copies the answer into a report, and closes it again.
 
-## Why rebuilding is the wrong instinct
+## Why rebuilding the sheet is usually a mistake
 
-The engineer's instinct on encountering one of these is to rewrite it properly, in a modern tool, with documentation. That instinct is usually wrong, and it is worth being clear about why.
+An engineer who encounters a sheet of this kind usually wants to rewrite it in a modern program, with documentation. In most cases a rewrite is the wrong first step.
 
-What makes the old sheet valuable is not its arithmetic. The arithmetic is reproducible in an afternoon. What makes it valuable is that it has been validated against reality over years of use. Every time it produced an answer that a project later confirmed, and every time someone caught a case where it needed a correction and made one, the sheet accumulated a kind of trust that a new implementation does not have and cannot be given quickly.
+The arithmetic of the old sheet can be reproduced in an afternoon, so the value of the sheet to the office is its validation against real projects over years of use. Each time a project later confirmed an answer from the sheet, and each time an engineer found a case that needed a correction and made the correction, the office gained confidence in the sheet. A new implementation has no comparable record, and a comparable record cannot be established quickly.
 
-A rewrite discards that. The new version starts at zero validation, and the only way to establish that it agrees with the old one is to run both across many inputs and compare, which requires the ability to run the old one many times, which is the thing that seemed impossible and is the reason the rewrite was proposed.
+A rewritten sheet has not been validated when it is first written. The only way to establish that the new version agrees with the old one is to run both across many inputs and compare the results. That comparison requires running the old sheet many times, and running the old sheet many times is difficult without automation.
 
-So the useful capability is access.
+The first thing the office needs is a way to read the existing sheet and run it repeatedly.
 
 ## Reading a sheet without opening it
 
-A calculation sheet stored in a structured file format can be read directly, which means the contents are available without running the software, without a license, and without the sheet's own application taking over a screen.
+A calculation sheet stored in a structured file format can be read directly from the file. Its contents are available without running the software, without a license, and without the application opening a window on the screen.
 
-The first useful thing that enables is inventory. What are the inputs? What does the sheet compute? Which values are entered and which are derived? That distinction is the one that takes the most work, because in most of these formats an entered value and a computed one look similar, and telling them apart means locating the definition structure rather than reading the displayed numbers. Getting it wrong means editing something that was never an input, which produces either an error or, worse, a silently inconsistent sheet.
+The first use of reading the file is an inventory of the sheet: its inputs, the quantities it computes, and which values are entered and which are derived. Separating entered values from derived values takes the most work, because in most of these file formats an entered value and a computed value look similar. To separate them, the automation has to locate the structure in the file that defines each value, because the displayed numbers do not show which values are inputs. If a derived value is mistaken for an input and edited, the sheet either produces an error or, which is worse, becomes inconsistent without any warning.
 
-Once that inventory exists, the sheet stops being opaque. Somebody can ask what a sheet assumes without opening it, and the answer is available in a form that can be put into a report.
+Once the inventory exists, an engineer can find out what the sheet assumes without opening it, and the inventory is in a form that can be included in a report.
 
-The second useful thing is comparison. Two versions of a sheet, saved a few years apart under slightly different names, can be compared directly to see what actually changed between them, which is a question that arises surprisingly often and is otherwise answered by opening both and squinting.
+The second use is comparison. Two versions of a sheet, saved a few years apart under slightly different names, can be compared directly to identify what changed between them. The need to identify changes between versions arises often, and otherwise an engineer has to open both versions and compare them by eye.
 
 ## Changing an input and recomputing
 
-Reading is safe. Recalculating requires running the software, and that is where the [difficulties of driving a program with no scripting interface](/articles/running-legacy-software/) reappear.
+Reading the file does not change the sheet. Recalculating the sheet requires running the software, and at that step the [difficulties of controlling a program that has no scripting interface](/articles/running-legacy-software/) apply again.
 
-For the mathematics package I use most, the automation server allows only one instance, so it refuses to start while an interactive session is open. That is a real constraint rather than a bug, and the automation has to detect the condition and say so plainly instead of failing in a way that looks like the sheet is broken. Run with a hidden window, it does not take the screen or the keyboard, which means a batch can proceed while other work continues.
+For the mathematics package I use most, the automation server allows only one instance, so it will not start while an interactive session is open. That behavior is a designed limitation of the program. The automation has to detect the condition and report it plainly, because otherwise an engineer could mistake the failure for an error in the sheet. When the package runs with a hidden window, it does not take control of the screen or the keyboard, so a batch can run while other work continues.
 
-With that in place, the interesting operation becomes possible: change an input, recompute, read the result, repeat across a range. A sheet that computes one answer becomes a sheet that produces a table.
+With that arrangement, the automation can change an input, recompute the sheet, read the result, and repeat those steps across a range of inputs. A sheet that was used to compute one answer at a time can then produce a table of results.
 
-## What that changes
+## What repeated runs make possible
 
-Three things, in increasing order of value.
+Repeated runs make three things possible, listed in increasing order of value.
 
-A parameter study that used to be an afternoon of opening, typing, and copying becomes a batch and a table. The table goes into the report directly, without anyone transcribing numbers between applications, which removes a transcription error class that is otherwise unavoidable.
+First, a parameter study that used to take an afternoon of manual data entry and copying becomes a batch run that produces a table. The table goes into the report directly. Nobody transcribes numbers between applications, so the transcription errors that manual copying produces do not occur.
 
-A sheet whose valid range was never documented can have its range established empirically. Run it across the inputs, look at where the results stop being sensible, and you know the boundaries of the envelope the sheet actually covers. That is information the office did not have, and it is exactly the kind of boundary definition that a [parametric calculator](/articles/calculator-as-deliverable/) requires before it can be handed to anyone.
+Second, a sheet whose valid range was never documented can have its range established by testing. I run the sheet across the inputs and review where the results stop being reasonable, and those points are the limits of the envelope that the sheet covers. Before that testing, the office had no documented range of validity for the sheet. A [parametric calculator](/articles/calculator-as-deliverable/) requires the same definition of its limits before it can be issued to anyone.
 
-And a rewrite, if it is genuinely needed, becomes safe. With the ability to run the old sheet hundreds of times, a new implementation can be validated against it across the whole input space rather than at three test points. The accumulated trust transfers, because it has been demonstrated rather than assumed.
+Third, a rewrite, if one is needed, can be done safely. Because the old sheet can be run repeatedly, a new implementation can be validated against it at hundreds of points across the whole input space. The office can then rely on the new implementation to the same extent as the old sheet, because the two have been shown to agree.
 
 ## What I do not do
 
-I do not modify the original sheet. The working copy is a copy, the original stays where it is, and anything I produce states which version of the sheet generated it. A sheet that half the office relies on is infrastructure, and the fastest way to lose the confidence of the people who rely on it is to hand back a version that behaves differently from the one they know.
+I do not modify the original sheet. I work on a copy, the original remains where it is stored, and every result I produce states which version of the sheet generated it. Many people in an office may rely on a sheet of this kind, and those people would quickly lose confidence in my work if I returned a version that behaved differently from the one they know.
 
-If your office has a sheet like this, one that everyone uses and nobody will touch, it can usually be read, exercised, and bounded without any risk to the original. That work is part of my [analysis automation practice](/sap2000-ai-automation/).
+If your office has a calculation sheet that nobody is willing to modify, I can usually read it, run it across its inputs, and establish its limits while working only on a copy. That work is part of my [analysis automation practice](/sap2000-ai-automation/).
