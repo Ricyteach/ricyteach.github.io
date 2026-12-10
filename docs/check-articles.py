@@ -74,6 +74,9 @@ PROHIBITED_SUBSTRINGS = [
     "this section describes",
     "this section explains",
     "a few general types",
+    # "so" standing in for an object. See "Implied verbs and objects" in
+    # docs/writing-guide.md.
+    "say so", "says so", "said so", "tell you so", "doing so",
 ]
 
 # Large language models reach for the same small set of words and shapes. These

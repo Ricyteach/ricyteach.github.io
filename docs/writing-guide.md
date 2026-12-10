@@ -53,7 +53,7 @@ Write every sentence with its verb and its object. "Two reasons.", "It was not."
 
 ### Implied verbs and objects
 
-"until it does", "So does the soil.", "and readings across each room can." Repeat the words.
+"until it does", "So does the soil.", "and readings across each room can." Repeat the words. The same applies to "so" used in place of the object. "I say so in the report" becomes "I state in the report that the evidence is ambiguous", and "I will tell you so" becomes "I will tell you that the analysis is not needed".
 
 ### Requirements without an actor
 
