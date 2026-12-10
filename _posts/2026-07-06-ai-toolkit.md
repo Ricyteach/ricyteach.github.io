@@ -7,7 +7,7 @@ related:
 service_page: "/sap2000-ai-automation/"
 ---
 
-The [SAP2000 model builder](/articles/sap2000-ai-tool/) was the first tool I built this way, and I never intended it to be the only one. The same approach works wherever the task consists of structured data and repetitive assembly performed under engineering judgment, and a large share of my week consists of such tasks. I have therefore been building a family of skills for the other steps in producing a deliverable.
+The [SAP2000 model builder](/articles/sap2000-ai-tool/) was the first skill in this toolkit, and I never intended it to be the only one. The same approach works wherever the task consists of structured data and repetitive assembly performed under engineering judgment, and a large share of my week consists of such tasks. I have therefore been building a family of skills for the other steps in producing a deliverable.
 
 ## Drafting (in development)
 

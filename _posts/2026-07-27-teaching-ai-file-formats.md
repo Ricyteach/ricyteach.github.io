@@ -8,7 +8,7 @@ related:
 service_page: "/sap2000-ai-automation/"
 ---
 
-When I wrote about building [an artificial intelligence tool that writes SAP2000 models](/articles/sap2000-ai-tool/), the central point was that a language model is good at producing structured text but does not know any particular program's input format. Teaching a language model one format reliably is difficult, slow work that requires thorough knowledge of both the software and the language model. SAP2000 was the first program for which I needed to do that work.
+When I wrote about building [an artificial intelligence tool that writes SAP2000 models](/articles/sap2000-ai-tool/), the central point was that a language model is good at producing structured text but does not know any particular program's input format. Teaching a language model one format reliably is difficult, slow work that requires thorough knowledge of both the software and the language model. SAP2000 was the first program for which I taught a language model to write complete input files.
 
 ## LPile, and why its input format is unusually difficult
 
@@ -30,4 +30,4 @@ Finding those errors is necessary because the language model will produce a file
 
 ## The third format
 
-LPile is the third difficult format I have taught a language model to produce, after SAP2000 and the CANDE work behind my [buried-structure preprocessor](/articles/cande-editor/). I now offer this work as a regular capability of my [analysis automation practice](/sap2000-ai-automation/), and I want to do more of it. If preparing input files in an old format takes a large share of the time in your office, I can often automate that preparation.
+LPile is the third difficult format I have taught a language model to produce, after the CANDE work behind my [buried-structure preprocessor](/articles/cande-editor/) and the SAP2000 model builder. I now offer this work as a regular capability of my [analysis automation practice](/sap2000-ai-automation/), and I want to do more of it. If preparing input files in an old format takes a large share of the time in your office, I can often automate that preparation.
