@@ -48,7 +48,7 @@ I confirm each of these settings by plotting the sheet and reading it.
 
 Verification is the reason I have been slower to call the drawing generation work finished than my analysis automation tools, as I said in the article [Beyond SAP2000: Building an AI Toolkit Across the Whole Deliverable](/articles/ai-toolkit/).
 
-An error in a generated calculation is usually apparent. The numbers are implausible, the units are inconsistent, or the solution fails to converge. A generated drawing can be complete and neatly formatted and still show a connection that cannot be built. The drawing itself gives no indication of that error.
+Some errors in a generated calculation are apparent: the numbers are implausible, the units are inconsistent, or the solution fails to converge. An error in the loads or the load combinations can produce results that look correct, and I check those inputs separately. A generated drawing can be complete and neatly formatted and still show a connection that cannot be built. The drawing itself gives no indication of that error.
 
 The checking therefore has to be external to the drawing and systematic. The dimensions on the drawing are compared against the values in the calculation that produced them. That comparison is literal cross-referencing between two documents, which is well suited to the kind of [consistency checking](/articles/ai-checking-work/) I wrote about earlier. I check the geometry for constructability, because an automated check does not detect that a bolt cannot be installed where a weld already is. I also plot the sheet and read it as a plan reviewer would read it, because a drawing also has to be legible at the plotted scale before I issue it.
 

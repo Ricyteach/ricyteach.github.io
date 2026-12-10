@@ -28,7 +28,7 @@ Connections in cold-formed steel differ from hot-rolled connections. The enginee
 
 ## The governing edition of AISI S100
 
-The edition of AISI S100 that governs a project can change how the engineer is required to evaluate these limit states. The Direct Strength Method entered AISI S100 in the 2004 edition as an appendix and was fully integrated into the main body alongside the Effective Width Method in the 2016 edition, and that arrangement continues in the 2020 edition. The building code adopted by the jurisdiction references a specific edition, so the engineer should confirm which edition governs the project and should not assume that it is the newest one. An older approach that uses only the Effective Width Method and a current Direct Strength Method approach with an explicit distortional check can produce different required sections for the same member.
+The edition of AISI S100 that governs a project can change how the engineer is required to evaluate these limit states. The Direct Strength Method entered the North American Specification as an appendix in the 2004 supplement to the 2001 edition and was fully integrated into the main body alongside the Effective Width Method in the 2016 edition of AISI S100, and that arrangement continues in later editions. The building code adopted by the jurisdiction references a specific edition, so the engineer should confirm which edition governs the project and should not assume that it is the newest one. An older approach that uses only the Effective Width Method and a current Direct Strength Method approach with an explicit distortional check can produce different required sections for the same member.
 
 ## An example from my own work
 

@@ -40,7 +40,7 @@ Directionality adds more cases. A rectangular structure has wind cases for each 
 
 ## Snow is rarely uniform
 
-The balanced snow case is simple to apply and rarely governs the design. Drifted snow against a parapet or an adjacent taller structure, unbalanced snow on a gable or a curved roof, and sliding snow from an upper roof onto a lower roof all produce concentrated loads several times the balanced value over part of the span. A member designed for balanced snow alone can be substantially undersized at one end.
+The balanced snow case is simple to apply, and on a roof with a parapet, an adjacent taller structure, a gable or a lower roof, it is often exceeded over part of the span. Drifted snow against a parapet or an adjacent taller structure, unbalanced snow on a gable or a curved roof, and sliding snow from an upper roof onto a lower roof all place more load on part of the span than the balanced case does, and a drift or a sliding load can reach several times the balanced value. A member designed for balanced snow alone can be substantially undersized at one end.
 
 ## The seismic load is assembled from several parts
 

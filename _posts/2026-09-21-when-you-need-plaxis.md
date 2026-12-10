@@ -21,7 +21,7 @@ The cost of a PLAXIS analysis is justified when the problem includes interaction
 - Soil-structure interaction occurs in a deep excavation with bracing or tieback anchors, a tunnel, a complex retaining system, and an integral abutment. In each of these, the soil and the structure apply load to each other, and the result depends on their combined stiffness.
 - Some designs are controlled by deformation. Limit-equilibrium analysis provides a factor of safety against failure, but it cannot predict how much the soil or the structure will move. When tolerable settlement or wall deflection controls the design, the engineer uses finite element analysis, because it computes displacements.
 - Staged or time-dependent problems include an embankment built in lifts over soft ground, consolidation settlement that develops over months or years, and loads applied in a sequence that changes the result.
-- A slope with complicated geometry, layered strata, pore pressures, or reinforcement is often beyond what a limit-equilibrium model can represent, and it requires a continuum analysis.
+- A slope whose design is controlled by its deformation, or whose failure mechanism does not follow a slip surface that a limit-equilibrium search can find, requires a continuum analysis.
 
 ## The soil model and its parameters
 

@@ -32,7 +32,7 @@ Reading the file also allows comparison. Two versions of a sheet, saved a few ye
 
 ## Changing an input and recomputing
 
-Reading the file does not change the sheet. Recalculating the sheet requires running the software, and at that step the [difficulties of controlling a program that has no scripting interface](/articles/running-legacy-software/) apply again.
+Reading the file does not change the sheet. Recalculating the sheet requires running the software, and at that step some of the [difficulties of controlling an engineering program from a script](/articles/running-legacy-software/) apply again, even though this program has an automation interface.
 
 For the mathematics package I use most in my [analysis automation practice](/sap2000-ai-automation/), the automation server allows only one instance, so it will not start while an interactive session is open. That behavior is a designed limitation of the program. The automation has to detect the condition and report it plainly, because otherwise an engineer could mistake the failure for an error in the sheet. When the package runs with a hidden window, it does not take control of the screen or the keyboard, so a batch can run while other work continues.
 

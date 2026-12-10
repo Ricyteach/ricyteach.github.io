@@ -42,7 +42,7 @@ Damaged wood is a further cause. Decay or insect damage at a sill plate or joist
 
 When a beam or joists are raised with jacks, everything above them moves: walls, door frames, plaster, tile, plumbing, and the upper floors. Over decades those parts have adjusted to the sloped position. Lifting quickly cracks plaster and tile and can damage plumbing, so the contractor lifts in small increments over days or weeks and checks the structure at each step.
 
-Raising a floor all the way to level is often unnecessary. Wood that has crept for decades will not straighten fully, and forcing it can split it. A floor that is firmly supported in its present position, with some of the sag removed, is frequently the better result. Before any lifting begins, the contractor has to provide adequate support beneath the jack and complete the repair designed for the cause of the slope. If the cause is not corrected, the floor will settle again.
+Raising a floor all the way to level is often unnecessary. Wood that has crept for decades will not straighten fully, and forcing it can split it. A floor that is firmly supported in its present position, with some of the sag removed, is frequently the better result. Before any lifting begins, the contractor has to provide adequate support beneath the jack. The lifting is one step of the repair designed for the cause of the slope, and if the cause is not corrected, the floor will settle again.
 
 ## Repair the cause first
 

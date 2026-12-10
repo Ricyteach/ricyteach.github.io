@@ -14,9 +14,9 @@ It is uncomfortable to receive a review of your engineering work. A person you h
 
 I check the load derivation before I look at anything else. If the loads are wrong, I usually stop the review at that point.
 
-If the wind pressure is derived for the wrong exposure category, or the snow load omits drifting, or the seismic parameters were taken from the wrong site class, then every member check in the package, each a function of the load, is in error by the same proportion, even though each check was computed precisely. If I reviewed the member checks before the loads, I could spend the review verifying calculations that are based on an incorrect load.
+If the wind pressure is derived for the wrong exposure category, or the snow load omits drifting, or the seismic parameters were taken from the wrong site class, then every member check governed by that load is in error, even though each check was computed precisely. If I reviewed the member checks before the loads, I could spend the review verifying calculations that are based on an incorrect load.
 
-An error in a member design tends to affect one location and to be modest in size. An error in a load affects the whole structure and can be large. Examples are an open structure assigned the pressure coefficients of an enclosed building, a roof designed for balanced snow with no drift case, and a foundation designed with strength level loads against an allowable bearing pressure. Findings of this kind require substantial redesign of the affected part of the structure.
+An error in a member design tends to affect one location and to be modest in size. An error in a load affects the whole structure and can be large. Examples are an open structure assigned the pressure coefficients of an enclosed building, a roof designed for balanced snow with no drift case, and a foundation designed with strength level loads against an allowable bearing pressure. Findings of this kind change the design of the affected part of the structure.
 
 ## The analysis model and the structure
 

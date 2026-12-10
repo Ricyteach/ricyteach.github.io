@@ -8,7 +8,7 @@ related:
 service_page: "/shop-drawing-review/"
 ---
 
-A fabricator builds a product well, a general contractor or an owner asks for engineering confirmation, and the fabricator sends me a set of shop drawings. This is one of the most common engagements I take. The review does not make me responsible for the assembly, and I issue a stamped letter of review only after the fabricator has resolved every item that requires resolution.
+A fabricator builds a product well, a general contractor or an owner asks for engineering confirmation, and the fabricator sends me a set of shop drawings. This is one of the most common engagements I take. I am professionally responsible for the conclusions of my review, and I issue a stamped letter of review only after the fabricator has resolved every item that requires resolution.
 
 ## What the engagement is
 
