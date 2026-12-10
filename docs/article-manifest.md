@@ -2,6 +2,8 @@
 
 Publication order, slugs, dates, and link plan for the tautengr.com article series. Read `CLAUDE.md` in the repository root first. Every language rule in that file applies to every article in this manifest.
 
+Read `docs/writing-guide.md` before writing or editing any article. It describes the problems that the checker cannot catch, which an audit in December 2026 found in every article.
+
 The series publishes weekly on Mondays. Verify the published state against `_posts` before writing anything. This manifest records the plan, and the repository records what actually happened.
 
 Run `python3 docs/check-articles.py` from the repository root before finishing any article work. It verifies the mechanical rules and prints the two categories separately: findings are failures, notes are items for a person to judge.

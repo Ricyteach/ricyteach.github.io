@@ -57,6 +57,16 @@ PROHIBITED_SUBSTRINGS = [
     "growth engine",
     "workhorse",
     "bottleneck",
+    # Figures and closing-line phrases found by the December 2026 audit.
+    # See docs/writing-guide.md.
+    "only as good as",
+    "the hard part",
+    "the easy part",
+    "the whole point",
+    "the whole job",
+    "a story for another",
+    "along for the ride",
+    "worth its cost",
 ]
 
 # Large language models reach for the same small set of words and shapes. These
@@ -112,6 +122,9 @@ REVIEW_WORDS = [
     "foundation of", "cement", "amplify", "amplifies", "core", "key to",
     "pillar", "pillars", "seismic shift", "fault line", "groundwork",
     "scaffold", "scaffolding",
+    # Often used to set up a contrast reframe. Reported for review because
+    # it also has ordinary uses. See docs/writing-guide.md.
+    "rather than",
     # Deliberately absent: anchor, bridge, and framework. All three are
     # literal on this site often enough that flagging them produced nothing
     # but noise, twenty six times for anchor alone in one article.
