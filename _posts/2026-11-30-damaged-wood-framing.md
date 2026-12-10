@@ -8,7 +8,7 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-Deteriorated wood framing is a common reason owners in the Dayton, Springfield, and Columbus areas call me to an older building. The call usually comes after a landlord finds soft wood in a crawlspace, after an investor's contractor opens a wall to replace a window and finds that the bottom of the framing has decayed to loose fiber, or after a city inspector writes that a structural engineer must evaluate a damaged bearing wall before a repair permit will be issued. The owner nearly always wants to know how much is damaged, what caused the damage, and what has to be replaced.
+Deteriorated wood framing is a common reason owners in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington call me to an older building. The call usually comes after a landlord finds soft wood in a crawlspace, after an investor's contractor opens a wall to replace a window and finds that the bottom of the framing has decayed to loose fiber, or after a city inspector writes that a structural engineer must evaluate a damaged bearing wall before a repair permit will be issued. The owner nearly always wants to know how much is damaged, what caused the damage, and what has to be replaced.
 
 ## Where the damage concentrates
 

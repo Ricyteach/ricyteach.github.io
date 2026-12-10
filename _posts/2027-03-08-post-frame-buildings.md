@@ -59,4 +59,4 @@ Exposure category describes how open the surrounding terrain is to the wind, and
 
 ## Information to send
 
-Send the building dimensions, eave height, roof pitch, door and window sizes and locations, the intended use, the county, and any soil information. For a residence, include the floor plan. I can visit sites in the Dayton, Springfield, and Columbus areas.
+Send the building dimensions, eave height, roof pitch, door and window sizes and locations, the intended use, the county, and any soil information. For a residence, include the floor plan. I can visit sites in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington.

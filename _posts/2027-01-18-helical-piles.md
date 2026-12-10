@@ -46,4 +46,4 @@ Underpinning is one remedy for soil that cannot support the structure. The artic
 
 ## Information to send
 
-A contractor should send the plan dimensions of the house, the location and length of the wall, photographs of the footing in a test pit, the size and material of the footing, any geotechnical report, and the intended pile and bracket products. An owner should send photographs of the cracking and any report on the settlement. I visit sites in the Dayton, Springfield, and Columbus areas.
+A contractor should send the plan dimensions of the house, the location and length of the wall, photographs of the footing in a test pit, the size and material of the footing, any geotechnical report, and the intended pile and bracket products. An owner should send photographs of the cracking and any report on the settlement. I visit sites in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington.

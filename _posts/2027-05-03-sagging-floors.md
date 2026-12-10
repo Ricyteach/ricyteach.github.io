@@ -8,7 +8,7 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-A marble placed on the floor rolls to one side of the room. A door that once closed now swings open on its own, or its top corner rubs the frame. A buyer feels the floor dip near the middle of a room. Sloping and sagging floors are common in older houses in the Dayton, Springfield, and Columbus areas. The cause is usually in the framing or foundation below the floor, so I examine the framing and foundation below the room where the slope is noticed.
+A marble placed on the floor rolls to one side of the room. A door that once closed now swings open on its own, or its top corner rubs the frame. A buyer feels the floor dip near the middle of a room. Sloping and sagging floors are common in older houses in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington. The cause is usually in the framing or foundation below the floor, so I examine the framing and foundation below the room where the slope is noticed.
 
 ## Measure the slope
 
