@@ -20,7 +20,7 @@ The following behaviors have no real counterpart in routine hot-rolled work.
 
 Local buckling is the normal case in cold-formed design. The thin flat elements buckle early, so post-buckling behavior governs the capacity. The engineer accounts for it either by reducing the section to effective widths or, in the Direct Strength Method, by an elastic buckling analysis. I wrote separately about the third buckling mode, [distortional buckling](/articles/distortional-buckling-dsm/), which hot-rolled training does not cover.
 
-Web crippling is a limit state that the engineer has to check. A concentrated load or a reaction at a support can crush the thin web locally. Engineers essentially never design against this failure in a hot-rolled beam, but they routinely check it in cold-formed members at bearing points and load points.
+Web crippling is a limit state that the engineer has to check. A concentrated load or a reaction at a support can crush the thin web locally. AISC 360 also requires a web crippling check for a hot-rolled beam at concentrated loads and reactions, but the webs of rolled shapes are thick enough that the check seldom governs. In cold-formed members the check frequently governs at bearing points and load points.
 
 The cold work of forming changes the properties of the steel. Bending the corners raises the yield strength locally, and the specification permits the engineer to use the increased strength under the conditions that the specification states. Hot-rolled design has no equivalent allowance.
 

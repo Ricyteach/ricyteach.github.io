@@ -15,7 +15,7 @@ Ground improvement is the engineering of the soil before construction, so that a
 
 ## The common methods
 
-Stone columns and aggregate piers are the most common methods. The contractor installs closely spaced columns of compacted crushed stone in the soft soil, by vibratory methods or by ramming, and the result is a stiffer and stronger composite mass. The columns increase bearing capacity. They reduce settlement because the much stiffer stone supports a share of the load. Because stone drains freely, the columns can also reduce the potential for liquefaction by relieving pore pressure. Proprietary rammed aggregate pier systems are a refined version of the same method.
+Stone columns and aggregate piers are the most common methods. The contractor installs closely spaced columns of compacted crushed stone in the soft soil, by vibratory methods or by ramming, and the result is a stiffer and stronger composite mass. The columns increase bearing capacity. They reduce settlement because the much stiffer stone supports a share of the load. In loose sand, installing the columns also densifies the soil between them, and the free draining stone helps relieve the excess pore water pressure that develops during shaking, so the columns can reduce the potential for liquefaction. Proprietary rammed aggregate pier systems are a refined version of the same method.
 
 Geosynthetic reinforcement consists of layers of geogrid or geotextile placed inside engineered fill to distribute load and to provide tensile strength that the soil does not have by itself. Engineers use it to build mechanically stabilized earth walls, to span soft areas in a subgrade, and to create reinforced soil zones beneath foundations and embankments.
 
