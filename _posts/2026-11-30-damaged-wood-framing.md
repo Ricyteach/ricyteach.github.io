@@ -30,7 +30,7 @@ The result of the [condition assessment](/condition-assessment/) is a record of 
 
 Owners often ask whether the damage was caused by termites or by water. The two kinds of damage look different when the wood is opened. Termite damage tends to follow the grain in hollowed galleries, often with soil-like material inside and with mud tubes on the foundation. Decay produces wood that is soft, cracked across the grain into small blocks, or stringy and fibrous, depending on the type of fungus. Carpenter ants, which are common in Ohio and tunnel into wet wood, leave clean, smooth galleries and push sawdust out of the wood. More than one cause can be present in the same member, and old damage of either kind can be hard to distinguish.
 
-In the structural evaluation, I determine the capacity that remains in each member, regardless of the cause of the damage. Whether insects are active, and whether treatment is needed, is a question for a licensed pest control professional, and a structural report does not substitute for a pest inspection. My report identifies any evidence that is ambiguous.
+In the structural evaluation, I determine the capacity that remains in each member, regardless of the cause of the damage. Whether insects are active, and whether treatment is needed, is a question for a licensed pest control professional, and a structural report does not substitute for a pest inspection. I identify any ambiguous evidence in my report.
 
 ## The source of the water comes before the repair design
 
