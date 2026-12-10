@@ -22,7 +22,7 @@ When a flexible pipe deflects under load, it pushes outward against the soil at 
 
 You need this kind of analysis when the soil-structure interaction determines the result. In practice those cases are large-diameter culverts and pipes, deep fill heights, shallow cover under live load, unusual installation conditions, and any structure that is flexible enough to depend on side support. The analysis applies to corrugated metal, reinforced concrete, thermoplastic, and fiberglass pipe, and to metal and concrete arches.
 
-You probably do not need it for a small-diameter pipe under modest cover in standard conditions. For that pipe, established tables and simpler methods are adequate, and a full finite element model is more analysis than the problem requires. If I review your project and find that this analysis is not needed, I will tell you so.
+You probably do not need it for a small-diameter pipe under modest cover in standard conditions. For that pipe, established tables and simpler methods are adequate, and a full finite element model is more analysis than the problem requires. If I review your project and find that a simpler method is adequate, I will tell you before you pay for the analysis.
 
 ## Capabilities and limits of the program
 

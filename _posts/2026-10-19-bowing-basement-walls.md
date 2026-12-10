@@ -8,7 +8,7 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-Older houses and small apartment buildings in the Dayton, Springfield, and Columbus areas, where I make site visits, often have basement walls built of hollow concrete block. When one of those walls begins to lean or bow inward, a home inspector notices it, a buyer or an agent reads the word "bowing" in the report, and somebody calls a structural engineer, often with a purchase deadline approaching.
+Older houses and small apartment buildings in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington, where I make site visits, often have basement walls built of hollow concrete block. When one of those walls begins to lean or bow inward, a home inspector notices it, a buyer or an agent reads the word "bowing" in the report, and somebody calls a structural engineer, often with a purchase deadline approaching.
 
 ## Resistance of the wall to soil pressure
 

@@ -8,7 +8,7 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-A home inspection report, an insurance adjuster's note, or a notice from a city building department often contains some version of the same sentence: have this condition evaluated by a licensed structural engineer. The reader of that sentence may be a buyer in a contingency period, a seller with a listing date, an agent, or an investor rehabilitating a vacant building. Several of the inquiries I have received recently followed an inspection finding, an insurance question, or a city order. I am based in Dayton and make site visits in the Dayton, Springfield, and Columbus areas.
+A home inspection report, an insurance adjuster's note, or a notice from a city building department often contains some version of the same sentence: have this condition evaluated by a licensed structural engineer. The reader of that sentence may be a buyer in a contingency period, a seller with a listing date, an agent, or an investor rehabilitating a vacant building. Several of the inquiries I have received recently followed an inspection finding, an insurance question, or a city order. I am based in Dayton and make site visits in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington.
 
 ## What the sentence means
 

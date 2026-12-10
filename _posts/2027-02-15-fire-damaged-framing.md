@@ -8,7 +8,7 @@ related:
 service_page: "/condition-assessment/"
 ---
 
-After a fire in a house or a small apartment building, the owner, the insurer, or the investor who has bought the building to rehabilitate it eventually has to decide which framing remains and which is removed. When the building is under a city order, the city often requires a structural engineer to evaluate the framing before it issues permits for the repair. I make site visits for these evaluations in the Dayton, Springfield, and Columbus areas.
+After a fire in a house or a small apartment building, the owner, the insurer, or the investor who has bought the building to rehabilitate it eventually has to decide which framing remains and which is removed. When the building is under a city order, the city often requires a structural engineer to evaluate the framing before it issues permits for the repair. I make site visits for these evaluations in western and central Ohio, eastern Indiana, Northern Kentucky, and central Kentucky, including Dayton, Cincinnati, Columbus, Springfield, Lima, and Lexington.
 
 ## How wood behaves in a fire
 
