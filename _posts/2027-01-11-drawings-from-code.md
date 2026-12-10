@@ -24,7 +24,7 @@ The method also suits drawing sets that have to be produced many times. A compan
 
 Generation from code does not suit work that requires layout judgment. Deciding how to divide a building into sheets, what to show in a section and what to omit, and how to arrange details so that a reviewer can follow them is the discipline of drafting, and those decisions cannot be reduced to parameters.
 
-Generation from code also does not suit a detail that is drawn once. Parameterizing a detail takes substantial effort, and for a single detail on a single project that effort exceeds the effort of drawing the detail. I use a drafting session for one-off work, and I expect to continue using one for that work.
+Generation from code also does not suit a detail that is drawn once. Parameterizing a detail takes substantial effort, and for a single detail on a single project that effort exceeds the effort of drawing the detail. I draw one-off work in a drafting session.
 
 It also does not suit irregular geometry. Existing conditions, field-measured structures, and renovations rarely have the regularity that makes generation worthwhile.
 
