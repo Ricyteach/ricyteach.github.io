@@ -50,6 +50,12 @@ The title of article 7 originally ended with a contrast pair. It was changed dur
 
 Articles 1 through 14 were edited in September 2026 to comply with the language rules in `CLAUDE.md`. They run shorter than the 700 to 1100 word target, between roughly 510 and 850 words. Lengthening them is optional and has not been done.
 
+## Off-schedule articles
+
+| Title | Slug | Date | Note |
+|---|---|---|---|
+| Visiting the Griffin Museum of Science and Industry: A Preview | /articles/museum-science-industry-preview/ | Dec 17, 2026 | Published on a Thursday at the owner's request, outside the Monday schedule. A full article follows after the visit on December 19, 2026. |
+
 ## Schedule
 
 Status values: **Written** (in `_posts` with this date), **To write** (a brief exists below but no article). New subjects added to the schedule start as To write.
